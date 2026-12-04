@@ -19,9 +19,7 @@ project:
   # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
   source_files:
     - "gate_c.v"
-    - "BUFG.v"
     - "FDCE.v"
-    - "IBUF.v"
     - "LUT1.v"
     - "LUT2.v"
     - "LUT3.v"
@@ -31,7 +29,6 @@ project:
     - "MUXF7.v"
     - "MUXF8.v"
     - "CARRY4.v"
-    - "OBUF.v"
     - "VCC.v"
     - "GND.v"
     - "top_nenet.v"
