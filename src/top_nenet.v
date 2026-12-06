@@ -18,72 +18,81 @@ module top_nenet
   wire arst_n_i;
   wire clk_i;
   wire clr_n_i;
-  wire curr_c_i_1__115_i_1_n_4;
-  wire curr_c_i_1__121_i_1_n_4;
-  wire curr_c_i_1__1248_i_1_n_4;
-  wire curr_c_i_1__1281_i_1_n_4;
-  wire curr_c_i_1__1291_i_1_n_4;
-  wire curr_c_i_1__1301_i_1_n_4;
-  wire curr_c_i_1__136_i_1_n_4;
-  wire curr_c_i_1__1397_i_1_n_4;
-  wire curr_c_i_1__1401_i_1_n_4;
-  wire curr_c_i_1__1402_i_1_n_4;
-  wire curr_c_i_1__1405_i_1_n_4;
-  wire curr_c_i_1__169_i_1_n_4;
-  wire curr_c_i_1__184_i_1_n_4;
-  wire curr_c_i_1__19_i_1_n_4;
-  wire curr_c_i_1__203_i_1_n_4;
-  wire curr_c_i_1__212_i_1_n_4;
-  wire curr_c_i_1__320_i_1_n_4;
-  wire curr_c_i_1__462_i_1_n_4;
-  wire curr_c_i_1__470_i_1_n_4;
-  wire curr_c_i_1__556_i_1_n_4;
-  wire curr_c_i_1__564_i_1_n_4;
-  wire curr_c_i_1__63_i_1_n_4;
-  wire curr_c_i_1__684_i_1_n_4;
-  wire curr_c_i_1__742_i_1_n_4;
+  wire curr_c_i_1__1228_i_1_n_4;
+  wire curr_c_i_1__1241_i_1_n_4;
+  wire curr_c_i_1__1241_i_2_n_4;
+  wire curr_c_i_1__1247_i_1_n_4;
+  wire curr_c_i_1__1247_i_2_n_4;
+  wire curr_c_i_1__1254_i_1_n_4;
+  wire curr_c_i_1__1254_i_2_n_4;
+  wire curr_c_i_1__1346_i_1_n_4;
+  wire curr_c_i_1__1361_i_1_n_4;
   wire curr_c_i_2_n_4;
+  wire [3:3]data0;
+  wire [3:3]data0__0;
+  wire [3:3]data0__1;
+  wire [3:3]data0__2;
   wire [5:0]din_0_int_dr;
   wire [5:0]din_1_int_dr;
-  wire [5:1]din_2_int_dr;
-  wire [5:0]din_3_int_dr;
+  wire [5:0]din_2_int_dr;
+  wire [4:1]din_3_int_dr;
   wire [5:0]din_i;
   wire [7:0]dio_o;
+  wire \dio_o[0]_INST_0_i_10_n_4 ;
+  wire \dio_o[0]_INST_0_i_11_n_4 ;
+  wire \dio_o[0]_INST_0_i_12_n_4 ;
+  wire \dio_o[0]_INST_0_i_1_n_4 ;
+  wire \dio_o[0]_INST_0_i_2_n_4 ;
+  wire \dio_o[0]_INST_0_i_3_n_4 ;
+  wire \dio_o[0]_INST_0_i_4_n_4 ;
   wire \dio_o[0]_INST_0_i_5_n_4 ;
-  wire \dio_o[1]_INST_0_i_10_n_4 ;
-  wire \dio_o[1]_INST_0_i_11_n_4 ;
+  wire \dio_o[0]_INST_0_i_6_n_4 ;
+  wire \dio_o[0]_INST_0_i_7_n_4 ;
+  wire \dio_o[0]_INST_0_i_8_n_4 ;
+  wire \dio_o[0]_INST_0_i_9_n_4 ;
   wire \dio_o[1]_INST_0_i_1_n_4 ;
   wire \dio_o[1]_INST_0_i_2_n_4 ;
+  wire \dio_o[1]_INST_0_i_3_n_4 ;
   wire \dio_o[1]_INST_0_i_4_n_4 ;
   wire \dio_o[1]_INST_0_i_5_n_4 ;
   wire \dio_o[1]_INST_0_i_6_n_4 ;
   wire \dio_o[1]_INST_0_i_7_n_4 ;
-  wire \dio_o[1]_INST_0_i_9_n_4 ;
+  wire \dio_o[1]_INST_0_i_8_n_4 ;
   wire \dio_o[2]_INST_0_i_10_n_4 ;
+  wire \dio_o[2]_INST_0_i_11_n_4 ;
+  wire \dio_o[2]_INST_0_i_12_n_4 ;
   wire \dio_o[2]_INST_0_i_13_n_4 ;
   wire \dio_o[2]_INST_0_i_14_n_4 ;
   wire \dio_o[2]_INST_0_i_15_n_4 ;
   wire \dio_o[2]_INST_0_i_16_n_4 ;
-  wire \dio_o[2]_INST_0_i_17_n_4 ;
-  wire \dio_o[2]_INST_0_i_18_n_4 ;
-  wire \dio_o[2]_INST_0_i_19_n_4 ;
-  wire \dio_o[2]_INST_0_i_20_n_4 ;
-  wire \dio_o[2]_INST_0_i_21_n_4 ;
-  wire \dio_o[2]_INST_0_i_22_n_4 ;
+  wire \dio_o[2]_INST_0_i_1_n_4 ;
   wire \dio_o[2]_INST_0_i_2_n_4 ;
+  wire \dio_o[2]_INST_0_i_3_n_4 ;
   wire \dio_o[2]_INST_0_i_4_n_4 ;
   wire \dio_o[2]_INST_0_i_5_n_4 ;
   wire \dio_o[2]_INST_0_i_6_n_4 ;
   wire \dio_o[2]_INST_0_i_7_n_4 ;
   wire \dio_o[2]_INST_0_i_8_n_4 ;
   wire \dio_o[2]_INST_0_i_9_n_4 ;
-  wire \dio_o[3]_INST_0_i_1_n_4 ;
+  wire \dio_o[4]_INST_0_i_1_n_4 ;
+  wire \dio_o[4]_INST_0_i_2_n_4 ;
   wire \dio_o[4]_INST_0_i_3_n_4 ;
   wire \dio_o[4]_INST_0_i_4_n_4 ;
   wire \dio_o[5]_INST_0_i_10_n_4 ;
   wire \dio_o[5]_INST_0_i_11_n_4 ;
+  wire \dio_o[5]_INST_0_i_12_n_4 ;
+  wire \dio_o[5]_INST_0_i_13_n_4 ;
+  wire \dio_o[5]_INST_0_i_1_n_4 ;
+  wire \dio_o[5]_INST_0_i_2_n_4 ;
+  wire \dio_o[5]_INST_0_i_3_n_4 ;
+  wire \dio_o[5]_INST_0_i_4_n_4 ;
+  wire \dio_o[5]_INST_0_i_5_n_4 ;
   wire \dio_o[5]_INST_0_i_6_n_4 ;
+  wire \dio_o[5]_INST_0_i_7_n_4 ;
+  wire \dio_o[5]_INST_0_i_8_n_4 ;
+  wire \dio_o[5]_INST_0_i_9_n_4 ;
   wire \dio_o[6]_INST_0_i_10_n_4 ;
+  wire \dio_o[6]_INST_0_i_11_n_4 ;
   wire \dio_o[6]_INST_0_i_12_n_4 ;
   wire \dio_o[6]_INST_0_i_13_n_4 ;
   wire \dio_o[6]_INST_0_i_14_n_4 ;
@@ -91,38 +100,50 @@ module top_nenet
   wire \dio_o[6]_INST_0_i_16_n_4 ;
   wire \dio_o[6]_INST_0_i_17_n_4 ;
   wire \dio_o[6]_INST_0_i_18_n_4 ;
+  wire \dio_o[6]_INST_0_i_19_n_4 ;
+  wire \dio_o[6]_INST_0_i_1_n_4 ;
+  wire \dio_o[6]_INST_0_i_2_n_4 ;
+  wire \dio_o[6]_INST_0_i_3_n_4 ;
   wire \dio_o[6]_INST_0_i_4_n_4 ;
+  wire \dio_o[6]_INST_0_i_5_n_4 ;
   wire \dio_o[6]_INST_0_i_6_n_4 ;
+  wire \dio_o[6]_INST_0_i_7_n_4 ;
   wire \dio_o[6]_INST_0_i_8_n_4 ;
-  wire \dio_o[7]_INST_0_i_1_n_4 ;
-  wire done_0_int;
-  wire done_1_int;
-  wire done_2_int;
-  wire done_3_int;
-  wire [1:1]dout_0_0;
-  wire [1:1]dout_0_1;
-  wire [1:1]dout_0_2;
+  wire \dio_o[6]_INST_0_i_9_n_4 ;
+  wire [1:0]dout_0_0;
+  wire [1:0]dout_0_1;
+  wire [1:0]dout_0_2;
   wire [2:0]dout_0_reg;
-  wire [1:1]dout_1_0;
-  wire [1:1]dout_1_1;
-  wire [1:1]dout_1_2;
+  wire [1:0]dout_1_0;
+  wire [1:0]dout_1_1;
+  wire [1:0]dout_1_2;
   wire [2:0]dout_1_reg;
-  wire [1:1]dout_2_0;
-  wire [1:1]dout_2_1;
-  wire [1:1]dout_2_2;
+  wire [1:0]dout_2_0;
+  wire [1:0]dout_2_1;
+  wire [1:0]dout_2_2;
   wire [2:0]dout_2_reg;
-  wire [1:1]dout_3_0;
-  wire [1:1]dout_3_1;
-  wire [1:1]dout_3_2;
+  wire [1:0]dout_3_0;
+  wire [1:0]dout_3_1;
+  wire [1:0]dout_3_2;
   wire [2:0]dout_3_reg;
   wire [7:0]dout_o;
+  wire \dout_o[0]_INST_0_i_1_n_4 ;
   wire \dout_o[0]_INST_0_i_2_n_4 ;
   wire \dout_o[0]_INST_0_i_3_n_4 ;
+  wire \dout_o[0]_INST_0_i_4_n_4 ;
+  wire \dout_o[1]_INST_0_i_10_n_4 ;
+  wire \dout_o[1]_INST_0_i_11_n_4 ;
+  wire \dout_o[1]_INST_0_i_12_n_4 ;
+  wire \dout_o[1]_INST_0_i_1_n_4 ;
   wire \dout_o[1]_INST_0_i_2_n_4 ;
+  wire \dout_o[1]_INST_0_i_3_n_4 ;
   wire \dout_o[1]_INST_0_i_4_n_4 ;
+  wire \dout_o[1]_INST_0_i_5_n_4 ;
   wire \dout_o[1]_INST_0_i_6_n_4 ;
   wire \dout_o[1]_INST_0_i_7_n_4 ;
+  wire \dout_o[1]_INST_0_i_8_n_4 ;
   wire \dout_o[1]_INST_0_i_9_n_4 ;
+  wire \dout_o[2]_INST_0_i_10_n_4 ;
   wire \dout_o[2]_INST_0_i_11_n_4 ;
   wire \dout_o[2]_INST_0_i_12_n_4 ;
   wire \dout_o[2]_INST_0_i_13_n_4 ;
@@ -130,31 +151,55 @@ module top_nenet
   wire \dout_o[2]_INST_0_i_15_n_4 ;
   wire \dout_o[2]_INST_0_i_16_n_4 ;
   wire \dout_o[2]_INST_0_i_17_n_4 ;
+  wire \dout_o[2]_INST_0_i_1_n_4 ;
+  wire \dout_o[2]_INST_0_i_2_n_4 ;
   wire \dout_o[2]_INST_0_i_3_n_4 ;
   wire \dout_o[2]_INST_0_i_4_n_4 ;
+  wire \dout_o[2]_INST_0_i_5_n_4 ;
   wire \dout_o[2]_INST_0_i_6_n_4 ;
   wire \dout_o[2]_INST_0_i_7_n_4 ;
-  wire \dout_o[3]_INST_0_i_1_n_4 ;
+  wire \dout_o[2]_INST_0_i_8_n_4 ;
+  wire \dout_o[2]_INST_0_i_9_n_4 ;
   wire \dout_o[4]_INST_0_i_10_n_4 ;
   wire \dout_o[4]_INST_0_i_11_n_4 ;
   wire \dout_o[4]_INST_0_i_12_n_4 ;
   wire \dout_o[4]_INST_0_i_13_n_4 ;
+  wire \dout_o[4]_INST_0_i_14_n_4 ;
   wire \dout_o[4]_INST_0_i_15_n_4 ;
   wire \dout_o[4]_INST_0_i_1_n_4 ;
+  wire \dout_o[4]_INST_0_i_2_n_4 ;
+  wire \dout_o[4]_INST_0_i_3_n_4 ;
   wire \dout_o[4]_INST_0_i_4_n_4 ;
+  wire \dout_o[4]_INST_0_i_5_n_4 ;
+  wire \dout_o[4]_INST_0_i_6_n_4 ;
+  wire \dout_o[4]_INST_0_i_7_n_4 ;
+  wire \dout_o[4]_INST_0_i_8_n_4 ;
+  wire \dout_o[4]_INST_0_i_9_n_4 ;
   wire \dout_o[5]_INST_0_i_1_n_4 ;
+  wire \dout_o[5]_INST_0_i_2_n_4 ;
   wire \dout_o[5]_INST_0_i_3_n_4 ;
+  wire \dout_o[5]_INST_0_i_4_n_4 ;
+  wire \dout_o[5]_INST_0_i_5_n_4 ;
+  wire \dout_o[5]_INST_0_i_6_n_4 ;
   wire \dout_o[5]_INST_0_i_7_n_4 ;
+  wire \dout_o[6]_INST_0_i_10_n_4 ;
+  wire \dout_o[6]_INST_0_i_11_n_4 ;
+  wire \dout_o[6]_INST_0_i_12_n_4 ;
+  wire \dout_o[6]_INST_0_i_13_n_4 ;
   wire \dout_o[6]_INST_0_i_14_n_4 ;
   wire \dout_o[6]_INST_0_i_15_n_4 ;
   wire \dout_o[6]_INST_0_i_16_n_4 ;
   wire \dout_o[6]_INST_0_i_17_n_4 ;
   wire \dout_o[6]_INST_0_i_18_n_4 ;
+  wire \dout_o[6]_INST_0_i_1_n_4 ;
+  wire \dout_o[6]_INST_0_i_2_n_4 ;
   wire \dout_o[6]_INST_0_i_3_n_4 ;
   wire \dout_o[6]_INST_0_i_4_n_4 ;
+  wire \dout_o[6]_INST_0_i_5_n_4 ;
+  wire \dout_o[6]_INST_0_i_6_n_4 ;
   wire \dout_o[6]_INST_0_i_7_n_4 ;
   wire \dout_o[6]_INST_0_i_8_n_4 ;
-  wire \dout_o[7]_INST_0_i_1_n_4 ;
+  wire \dout_o[6]_INST_0_i_9_n_4 ;
   wire \i_cmb_dr_ff/gen_decode[0].i_gate/set_i ;
   wire \i_cmb_dr_ff/gen_decode[0].i_gate/set_i_907 ;
   wire \i_cmb_dr_ff/gen_decode[1].i_gate/set_i ;
@@ -403,17 +448,29 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_o/t11_436 ;
   wire \i_cmb_dr_ff/i_mux_dr_o/t11_676 ;
   wire \i_cmb_dr_ff/i_mux_dr_o/t11_971 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s20/i_m0_0/set_i ;
+  wire \i_cmb_dr_ff/i_mux_dr_s20/i_m0_1/set_i ;
   wire \i_cmb_dr_ff/i_mux_dr_s20/i_m0_1/set_i_1139 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s20/i_m0_1/set_i_572 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s20/i_m0_1/set_i_839 ;
   wire \i_cmb_dr_ff/i_mux_dr_s20/i_m1_0/set_i ;
   wire \i_cmb_dr_ff/i_mux_dr_s20/i_m1_0/set_i_218 ;
   wire \i_cmb_dr_ff/i_mux_dr_s20/i_m1_0/set_i_244 ;
   wire \i_cmb_dr_ff/i_mux_dr_s20/i_m1_0/set_i_318 ;
   wire \i_cmb_dr_ff/i_mux_dr_s20/i_m1_1/set_i ;
+  wire \i_cmb_dr_ff/i_mux_dr_s20/i_m1_1/set_i_219 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s20/i_m1_1/set_i_245 ;
   wire \i_cmb_dr_ff/i_mux_dr_s20/i_m1_1/set_i_319 ;
   wire \i_cmb_dr_ff/i_mux_dr_s20/i_m1_1/set_i_924 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s20/t00 ;
   wire \i_cmb_dr_ff/i_mux_dr_s20/t01 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s20/t01_1201 ;
   wire \i_cmb_dr_ff/i_mux_dr_s20/t01_1343 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s20/t01_225 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s20/t01_251 ;
   wire \i_cmb_dr_ff/i_mux_dr_s20/t01_325 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s20/t01_692 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s20/t01_990 ;
   wire \i_cmb_dr_ff/i_mux_dr_s20/t11 ;
   wire \i_cmb_dr_ff/i_mux_dr_s21/i_m0_1/set_i ;
   wire \i_cmb_dr_ff/i_mux_dr_s21/i_m1_1/set_i ;
@@ -431,6 +488,10 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s23/i_m0_1/set_i_1350 ;
   wire \i_cmb_dr_ff/i_mux_dr_s23/i_m0_1/set_i_573 ;
   wire \i_cmb_dr_ff/i_mux_dr_s23/i_m0_1/set_i_840 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s23/i_m1_0/set_i ;
+  wire \i_cmb_dr_ff/i_mux_dr_s23/i_m1_1/set_i ;
+  wire \i_cmb_dr_ff/i_mux_dr_s23/i_m1_1/set_i_568 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s23/i_m1_1/set_i_835 ;
   wire \i_cmb_dr_ff/i_mux_dr_s23/t00 ;
   wire \i_cmb_dr_ff/i_mux_dr_s23/t00_1205 ;
   wire \i_cmb_dr_ff/i_mux_dr_s23/t00_694 ;
@@ -439,6 +500,10 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s23/t01_1207 ;
   wire \i_cmb_dr_ff/i_mux_dr_s23/t01_696 ;
   wire \i_cmb_dr_ff/i_mux_dr_s23/t01_994 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s23/t10 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s23/t11 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s23/t11_1200 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s23/t11_989 ;
   wire \i_cmb_dr_ff/i_mux_dr_s24/i_m0_0/set_i ;
   wire \i_cmb_dr_ff/i_mux_dr_s24/i_m0_1/set_i ;
   wire \i_cmb_dr_ff/i_mux_dr_s24/i_m0_1/set_i_634 ;
@@ -582,8 +647,10 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s31/t00_291 ;
   wire \i_cmb_dr_ff/i_mux_dr_s31/t00_303 ;
   wire \i_cmb_dr_ff/i_mux_dr_s31/t00_363 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s31/t01 ;
   wire \i_cmb_dr_ff/i_mux_dr_s31/t01_144 ;
   wire \i_cmb_dr_ff/i_mux_dr_s31/t01_154 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s31/t01_195 ;
   wire \i_cmb_dr_ff/i_mux_dr_s31/t01_221 ;
   wire \i_cmb_dr_ff/i_mux_dr_s31/t01_247 ;
   wire \i_cmb_dr_ff/i_mux_dr_s31/t01_290 ;
@@ -642,11 +709,13 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s34/i_m0_1/set_i_65 ;
   wire \i_cmb_dr_ff/i_mux_dr_s34/i_m0_1/set_i_97 ;
   wire \i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i ;
+  wire \i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_121 ;
   wire \i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_137 ;
   wire \i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_176 ;
   wire \i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_198 ;
   wire \i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_271 ;
   wire \i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_293 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_345 ;
   wire \i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_365 ;
   wire \i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_430 ;
   wire \i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_59 ;
@@ -752,11 +821,13 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s35/t11_1333 ;
   wire \i_cmb_dr_ff/i_mux_dr_s35/t11_958 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i ;
+  wire \i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_120 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_123 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_175 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_178 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_270 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_273 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_344 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_347 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_438 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_63 ;
@@ -777,15 +848,19 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_122 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_177 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_272 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_282 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_346 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_429 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_58 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_86 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_118 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_131 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_173 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_188 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_268 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_342 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_357 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_434 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_61 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_90 ;
@@ -805,14 +880,18 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s36/t01_817 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/t01_876 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/t01_900 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s36/t10 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/t10_1122 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/t10_1336 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/t10_565 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/t10_825 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/t11 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/t11_1116 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s36/t11_1172 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/t11_1329 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s36/t11_664 ;
   wire \i_cmb_dr_ff/i_mux_dr_s36/t11_818 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s36/t11_959 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_112 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_128 ;
@@ -822,6 +901,7 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_189 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_261 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_280 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_284 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_335 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_354 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_358 ;
@@ -829,13 +909,16 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_114 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_126 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_133 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_169 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_181 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_190 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_264 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_276 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_285 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_338 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_350 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_359 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_445 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_67 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_99 ;
@@ -865,6 +948,7 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_437 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_62 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_91 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s37/t00 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/t00_1121 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/t00_1173 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/t00_1335 ;
@@ -872,9 +956,12 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s37/t00_960 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/t01 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/t01_1115 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s37/t01_1170 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/t01_1328 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/t01_557 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s37/t01_663 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/t01_814 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s37/t01_957 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/t10 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/t10_1196 ;
   wire \i_cmb_dr_ff/i_mux_dr_s37/t10_563 ;
@@ -912,6 +999,7 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_1065 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_1143 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_1154 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_1240 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_1250 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_1274 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_1278 ;
@@ -922,6 +1010,7 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_516 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_636 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_647 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_727 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_737 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_761 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_765 ;
@@ -935,6 +1024,7 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_1144 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_1155 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_1241 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_1251 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_1275 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_1279 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_21 ;
@@ -945,6 +1035,7 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_637 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_648 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_728 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_738 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_762 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_766 ;
   wire \i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_931 ;
@@ -1078,6 +1169,7 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_1230 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_1254 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_1258 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_1270 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_384 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_398 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_452 ;
@@ -1089,6 +1181,7 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_717 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_741 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_745 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_757 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_854 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_934 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i ;
@@ -1098,6 +1191,7 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_1058 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_1150 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_1231 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_1255 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_1259 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_1271 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_385 ;
@@ -1109,6 +1203,7 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_588 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_643 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_718 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_742 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_746 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_758 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_855 ;
@@ -1169,11 +1264,15 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s42/t00_1068 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/t00_1100 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/t00_1190 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s42/t00_1281 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/t00_1313 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/t00_446 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/t00_519 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/t00_543 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s42/t00_594 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s42/t00_600 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/t00_682 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s42/t00_768 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/t00_800 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/t00_917 ;
   wire \i_cmb_dr_ff/i_mux_dr_s42/t00_978 ;
@@ -1226,6 +1325,7 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_1256 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_22 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_376 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_390 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_450 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_480 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_482 ;
@@ -1252,17 +1352,20 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_1253 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_1257 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_25 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_377 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_391 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_451 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_481 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_483 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_497 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_580 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_644 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_656 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_716 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_730 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_740 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_744 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_847 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_938 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_950 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m1_0/set_i ;
@@ -1317,6 +1420,7 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m1_1/set_i_897 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m1_1/set_i_944 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/i_m1_1/set_i_972 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s43/t00 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/t00_1078 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/t00_1097 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/t00_1169 ;
@@ -1331,12 +1435,15 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s43/t01 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/t01_1080 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/t01_1098 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s43/t01_1166 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/t01_1293 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/t01_1311 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/t01_531 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/t01_541 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s43/t01_659 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/t01_780 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/t01_798 ;
+  wire \i_cmb_dr_ff/i_mux_dr_s43/t01_953 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/t10 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/t10_1077 ;
   wire \i_cmb_dr_ff/i_mux_dr_s43/t10_1111 ;
@@ -1589,16 +1696,32 @@ module top_nenet
   wire \i_cmb_dr_ff/i_mux_dr_s51/t11_791 ;
   wire \i_cmb_dr_ff/i_mux_dr_s51/t11_920 ;
   wire \i_cmb_dr_ff/i_mux_dr_s51/t11_963 ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i_235 ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i_309 ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_230 ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_304 ;
   wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ;
   wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1130 ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1209 ;
   wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1346 ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_698 ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_998 ;
   wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10 ;
   wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_1129 ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_1208 ;
   wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_1345 ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_697 ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_997 ;
   wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t00 ;
   wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t00_832 ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t01 ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t10 ;
   wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t11 ;
   wire \i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t11_833 ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/i_xor_01/set_i ;
+  wire \i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/i_xor_10/set_i ;
   wire \i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/t01 ;
   wire \i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/t10 ;
   wire \i_cmb_dr_ff/i_mux_gen_dr_s11/i_11.i_xor_dr/t00 ;
@@ -1721,19 +1844,23 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_0/set_i_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_0/set_i_15 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_0/set_i_8 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_1/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_1/set_i_0 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_1/set_i_13 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_1/set_i_9 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_0/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_0/set_i_10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_0/set_i_5 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_1/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_1/set_i_11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_1/set_i_12 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_1/set_i_14 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_1/set_i_4 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_o/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_o/i_m1_1/t11_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_o/t00_2 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_o/t01_0 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/set_i_5 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/t11 ;
@@ -1744,21 +1871,29 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/t00 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/t01 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s15/i_11.i_xor_dr/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/t00_2 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/t00_6 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4/t01_3 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4/t01_7 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_m0_0/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_m0_1/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_0/t10_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_1/t11_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_s20/i_m1_0/t10 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_s20/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_m0_1/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_m0_1/set_i_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_m0_1/set_i_2 ;
@@ -1773,6 +1908,8 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_s20/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_s21/i_m1_1/set_i_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_s21/i_m1_1/t11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/t00 ;
@@ -1813,6 +1950,8 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/t01 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/t00 ;
@@ -1822,13 +1961,16 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_3 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_7 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_m0_0/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_m0_1/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_0/t10_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_1/t11_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_s20/i_m1_0/t10 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_s20/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_m0_1/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_m0_1/set_i_0 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_m0_1/set_i_2 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_m0_1/set_i_3 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_m1_1/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_m1_1/set_i_1 ;
@@ -1840,10 +1982,15 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s20/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s21/i_m1_1/set_i_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s21/i_m1_1/t11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s12/i_11.i_xor_dr/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_m0_1/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_m0_1/set_i_0 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_m0_1/set_i_2 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_m0_1/set_i_3 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_m1_1/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_m1_1/set_i_1 ;
@@ -1855,6 +2002,10 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_s20/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_s21/i_m1_1/set_i_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_s21/i_m1_1/t11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s12/i_11.i_xor_dr/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m0_0/set_i ;
@@ -1893,6 +2044,8 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/t01 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/t00 ;
@@ -1923,6 +2076,8 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_s20/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_s21/i_m1_1/set_i_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_s21/i_m1_1/t11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/t00 ;
@@ -1931,19 +2086,23 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_0/set_i_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_0/set_i_15 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_0/set_i_8 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_1/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_1/set_i_0 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_1/set_i_13 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_1/set_i_9 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_0/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_0/set_i_10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_0/set_i_5 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_1/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_1/set_i_11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_1/set_i_12 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_1/set_i_14 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_1/set_i_4 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_o/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_o/i_m1_1/t11_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_o/t00_2 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_o/t01_0 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s21/i_m1_1/set_i_5 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s21/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s22/i_m1_1/t11 ;
@@ -1954,14 +2113,20 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/t00 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/t01 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s15/i_11.i_xor_dr/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_2 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_6 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/t01_3 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_8/t01_7 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_9/i_m0_0/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT4_9/i_m0_1/set_i ;
@@ -2012,6 +2177,7 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_0/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_0/set_i_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_0/set_i_6 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_1/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_1/set_i_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_1/set_i_7 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m1_0/set_i ;
@@ -2025,6 +2191,7 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t00_2 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t01_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s40/i_m1_0/t10 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s40/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s41/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s41/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s42/i_m1_0/t10 ;
@@ -2036,11 +2203,13 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/t00 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/t00_3 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_1/t01_2 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m0_0/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m0_0/set_i_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m0_0/set_i_6 ;
@@ -2161,6 +2330,8 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t00_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t01 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_gen_dr_s10/i_11.i_xor_dr/i_xor_01/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_gen_dr_s10/i_11.i_xor_dr/i_xor_10/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_0/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_0/set_i_12 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_0/set_i_16 ;
@@ -2270,6 +2441,7 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_0/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_0/set_i_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_0/set_i_6 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_1/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_1/set_i_1 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_1/set_i_7 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m1_0/set_i ;
@@ -2283,6 +2455,7 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t00_2 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t01_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s40/i_m1_0/t10 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s40/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s41/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s41/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s42/i_m1_0/t10 ;
@@ -2294,11 +2467,14 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/t00 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/t00_3 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_19/t01_2 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_0/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_0/set_i_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_0/set_i_4 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_1/set_i ;
@@ -2314,6 +2490,7 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_o/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_o/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_o/t01 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s40/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s40/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s41/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s41/i_m1_1/t11 ;
@@ -2325,11 +2502,13 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s43/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/i_m1_1/t11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/t01 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_0/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_0/set_i_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_0/set_i_4 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_1/set_i ;
@@ -2345,6 +2524,7 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_o/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_o/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_o/t01 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s40/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s40/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s41/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s41/i_m1_1/t11 ;
@@ -2356,6 +2536,7 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s43/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/i_m1_1/t11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s51/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s51/i_m1_1/t11 ;
@@ -2411,6 +2592,10 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t00_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t01 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_0/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_0/set_i_12 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_0/set_i_16 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_0/set_i_20 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_0/set_i_4 ;
@@ -2420,6 +2605,7 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_1/set_i_21 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_1/set_i_5 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_14 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_18 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_2 ;
@@ -2438,6 +2624,7 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s33/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s33/i_m1_1/t11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s35/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s35/i_m1_1/t11 ;
@@ -2445,6 +2632,7 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s37/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s37/i_m1_1/t11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s40/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s40/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s41/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s41/i_m1_1/t11 ;
@@ -2456,12 +2644,14 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s43/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/i_m1_1/t11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_6 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_25/i_mux_dr_o/t00 ;
@@ -2676,6 +2866,8 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t00_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t01 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_0/set_i ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_0/set_i_12 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_0/set_i_16 ;
@@ -2749,6 +2941,10 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t00_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t01 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_0/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_0/set_i_12 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_0/set_i_16 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_0/set_i_20 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_0/set_i_4 ;
@@ -2758,6 +2954,7 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_1/set_i_21 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_1/set_i_5 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_0 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_14 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_18 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_2 ;
@@ -2776,6 +2973,7 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s33/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s33/i_m1_1/t11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s35/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s35/i_m1_1/t11 ;
@@ -2783,6 +2981,7 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s36/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s37/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s37/i_m1_1/t11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s40/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s40/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s41/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s41/i_m1_1/t11 ;
@@ -2794,12 +2993,14 @@ module top_nenet
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s43/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/i_m1_1/t11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/i_m1_0/t10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/i_m1_1/t11 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/t00 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/t01 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_11 ;
+  wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_10 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_6 ;
   wire \i_cmb_dr_ff/nenet_cmb_LUT6_7/i_mux_dr_o/t00 ;
@@ -2872,1269 +3073,2099 @@ module top_nenet
   wire \i_d2b_3/i_ack[1].i_gate_c/set_i ;
   wire \i_d2b_3/i_ack[2].i_gate_c/set_i ;
   wire [0:0]\i_d2b_3/orsig_int ;
+  wire [1:1]p_0_in;
   wire [1:1]p_0_in__0;
   wire [0:0]p_0_in__1;
   wire [3:1]p_0_in__2;
   wire p_2_in;
-  wire [1:0]reg_sel_din_1;
+  wire \reg_sel_din_1_reg_n_4_[1] ;
   wire [1:0]reg_sel_din_2;
   wire [1:0]reg_sel_din_3;
-  wire [1:0]reg_sel_start_0;
-  wire [1:0]reg_sel_start_1;
-  wire [1:0]reg_sel_start_2;
-  wire [1:0]reg_sel_start_3;
   wire start_i;
-  wire top_nenet_net_100;
-  wire top_nenet_net_101;
-  wire top_nenet_net_105;
-  wire top_nenet_net_107;
-  wire top_nenet_net_108;
-  wire top_nenet_net_11;
-  wire top_nenet_net_110;
-  wire top_nenet_net_111;
-  wire top_nenet_net_112;
-  wire top_nenet_net_113;
-  wire top_nenet_net_114;
-  wire top_nenet_net_115;
-  wire top_nenet_net_116;
-  wire top_nenet_net_117;
-  wire top_nenet_net_118;
-  wire top_nenet_net_119;
-  wire top_nenet_net_12;
-  wire top_nenet_net_120;
-  wire top_nenet_net_121;
-  wire top_nenet_net_122;
-  wire top_nenet_net_123;
-  wire top_nenet_net_124;
-  wire top_nenet_net_126;
-  wire top_nenet_net_127;
-  wire top_nenet_net_128;
-  wire top_nenet_net_129;
-  wire top_nenet_net_13;
-  wire top_nenet_net_16;
-  wire top_nenet_net_17;
-  wire top_nenet_net_21;
-  wire top_nenet_net_22;
-  wire top_nenet_net_26;
-  wire top_nenet_net_27;
-  wire top_nenet_net_28;
-  wire top_nenet_net_29;
-  wire top_nenet_net_3;
-  wire top_nenet_net_30;
-  wire top_nenet_net_31;
-  wire top_nenet_net_32;
-  wire top_nenet_net_34;
-  wire top_nenet_net_35;
-  wire top_nenet_net_36;
-  wire top_nenet_net_37;
-  wire top_nenet_net_39;
-  wire top_nenet_net_40;
-  wire top_nenet_net_41;
-  wire top_nenet_net_42;
-  wire top_nenet_net_45;
-  wire top_nenet_net_46;
-  wire top_nenet_net_47;
-  wire top_nenet_net_48;
-  wire top_nenet_net_49;
-  wire top_nenet_net_5;
-  wire top_nenet_net_50;
-  wire top_nenet_net_51;
-  wire top_nenet_net_53;
-  wire top_nenet_net_55;
-  wire top_nenet_net_56;
-  wire top_nenet_net_57;
-  wire top_nenet_net_58;
-  wire top_nenet_net_59;
-  wire top_nenet_net_6;
-  wire top_nenet_net_60;
-  wire top_nenet_net_61;
-  wire top_nenet_net_62;
-  wire top_nenet_net_63;
-  wire top_nenet_net_64;
-  wire top_nenet_net_65;
-  wire top_nenet_net_66;
-  wire top_nenet_net_67;
-  wire top_nenet_net_69;
-  wire top_nenet_net_7;
-  wire top_nenet_net_70;
-  wire top_nenet_net_71;
-  wire top_nenet_net_72;
-  wire top_nenet_net_73;
-  wire top_nenet_net_74;
-  wire top_nenet_net_75;
-  wire top_nenet_net_76;
-  wire top_nenet_net_77;
-  wire top_nenet_net_78;
-  wire top_nenet_net_80;
-  wire top_nenet_net_81;
-  wire top_nenet_net_9;
-  wire top_nenet_net_92;
-  wire top_nenet_net_93;
-  wire top_nenet_net_94;
-  wire top_nenet_net_95;
-  wire top_nenet_net_96;
-  wire top_nenet_net_97;
-  wire top_nenet_net_98;
-  wire top_nenet_net_99;
   wire [11:0]weights_0;
   wire [23:0]weights_0_int_dr;
   wire \weights_0_shift[11]_i_1_n_4 ;
   wire [11:0]weights_1;
-  wire [23:1]weights_1_int_dr;
+  wire [23:0]weights_1_int_dr;
   wire [11:0]weights_2;
-  wire [23:1]weights_2_int_dr;
+  wire [23:0]weights_2_int_dr;
   wire [11:0]weights_3;
-  wire [23:1]weights_3_int_dr;
+  wire [23:0]weights_3_int_dr;
 
   VCC VCC
        (.P(\<const1> ));
-  (* SOFT_HLUTNM = "soft_lutpair23" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    curr_c_i_1
+       (.I0(\i_d2b_0/done_int_0 ),
+        .I1(dout_0_1[1]),
+        .I2(dout_0_1[0]),
+        .O(\i_d2b_0/i_ack[1].i_gate_c/set_i ));
+  LUT3 #(
+    .INIT(8'hA8)) 
+    curr_c_i_1__0
+       (.I0(\i_d2b_0/done_int_1 ),
+        .I1(dout_0_2[1]),
+        .I2(dout_0_2[0]),
+        .O(\i_d2b_0/i_ack[2].i_gate_c/set_i ));
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'hE)) 
+    curr_c_i_1__1
+       (.I0(dout_0_0[0]),
+        .I1(dout_0_0[1]),
+        .O(\i_d2b_0/orsig_int ));
+  LUT2 #(
+    .INIT(4'hE)) 
+    curr_c_i_1__10
+       (.I0(dout_3_0[0]),
+        .I1(dout_3_0[1]),
+        .O(\i_d2b_3/orsig_int ));
+  (* SOFT_HLUTNM = "soft_lutpair26" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
     curr_c_i_1__1005_i_1
-       (.I0(weights_1[1]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_1[1]),
         .O(weights_1_int_dr[3]));
-  (* SOFT_HLUTNM = "soft_lutpair64" *) 
+  (* SOFT_HLUTNM = "soft_lutpair41" *) 
   LUT2 #(
     .INIT(4'h2)) 
     curr_c_i_1__102_i_1
        (.I0(start_i),
         .I1(weights_0[9]),
         .O(weights_0_int_dr[18]));
-  (* SOFT_HLUTNM = "soft_lutpair51" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h8)) 
+    curr_c_i_1__11
+       (.I0(start_i),
+        .I1(weights_1[10]),
+        .O(weights_1_int_dr[21]));
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__1134_i_1
+       (.I0(start_i),
+        .I1(weights_0[10]),
+        .O(weights_0_int_dr[21]));
+  LUT2 #(
+    .INIT(4'h2)) 
+    curr_c_i_1__1136_i_1
+       (.I0(start_i),
+        .I1(weights_0[10]),
+        .O(weights_0_int_dr[20]));
+  (* SOFT_HLUTNM = "soft_lutpair60" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
     curr_c_i_1__115_i_1
-       (.I0(weights_2[9]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__115_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair63" *) 
+       (.I0(start_i),
+        .I1(weights_2[9]),
+        .O(weights_2_int_dr[18]));
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__1164_i_1
+       (.I0(start_i),
+        .I1(weights_2[10]),
+        .O(weights_2_int_dr[21]));
+  LUT2 #(
+    .INIT(4'h2)) 
+    curr_c_i_1__1166_i_1
+       (.I0(start_i),
+        .I1(weights_2[10]),
+        .O(weights_2_int_dr[20]));
+  (* SOFT_HLUTNM = "soft_lutpair40" *) 
   LUT2 #(
     .INIT(4'h2)) 
     curr_c_i_1__1173_i_1
        (.I0(start_i),
         .I1(weights_0[11]),
         .O(weights_0_int_dr[22]));
-  (* SOFT_HLUTNM = "soft_lutpair28" *) 
+  (* SOFT_HLUTNM = "soft_lutpair39" *) 
   LUT2 #(
     .INIT(4'h8)) 
     curr_c_i_1__1174_i_1
        (.I0(start_i),
         .I1(weights_0[11]),
         .O(weights_0_int_dr[23]));
-  (* SOFT_HLUTNM = "soft_lutpair17" *) 
+  (* SOFT_HLUTNM = "soft_lutpair59" *) 
   LUT2 #(
     .INIT(4'h2)) 
-    curr_c_i_1__1178_i_1
-       (.I0(weights_2[11]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(weights_2_int_dr[23]));
-  (* SOFT_HLUTNM = "soft_lutpair38" *) 
+    curr_c_i_1__1177_i_1
+       (.I0(start_i),
+        .I1(weights_2[11]),
+        .O(weights_2_int_dr[22]));
+  (* SOFT_HLUTNM = "soft_lutpair20" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h8)) 
+    curr_c_i_1__1178_i_1
+       (.I0(start_i),
+        .I1(weights_2[11]),
+        .O(weights_2_int_dr[23]));
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__1190_i_1
+       (.I0(start_i),
+        .I1(weights_3[10]),
+        .O(weights_3_int_dr[21]));
+  LUT2 #(
+    .INIT(4'h2)) 
+    curr_c_i_1__1192_i_1
+       (.I0(start_i),
+        .I1(weights_3[10]),
+        .O(weights_3_int_dr[20]));
+  LUT2 #(
+    .INIT(4'h2)) 
+    curr_c_i_1__12
+       (.I0(start_i),
+        .I1(weights_1[10]),
+        .O(weights_1_int_dr[20]));
+  (* SOFT_HLUTNM = "soft_lutpair75" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
     curr_c_i_1__121_i_1
-       (.I0(weights_3[0]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__121_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair33" *) 
+       (.I0(start_i),
+        .I1(weights_3[0]),
+        .O(weights_3_int_dr[0]));
+  (* SOFT_HLUTNM = "soft_lutpair43" *) 
   LUT2 #(
     .INIT(4'h8)) 
     curr_c_i_1__1223_i_1
        (.I0(start_i),
         .I1(weights_0[6]),
         .O(weights_0_int_dr[13]));
-  (* SOFT_HLUTNM = "soft_lutpair25" *) 
+  (* SOFT_HLUTNM = "soft_lutpair28" *) 
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'h8)) 
     curr_c_i_1__1225_i_1
-       (.I0(weights_1[6]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_1[6]),
         .O(weights_1_int_dr[13]));
-  (* SOFT_HLUTNM = "soft_lutpair20" *) 
+  (* SOFT_HLUTNM = "soft_lutpair23" *) 
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'h8)) 
     curr_c_i_1__1227_i_1
-       (.I0(weights_2[6]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_2[6]),
         .O(weights_2_int_dr[13]));
-  (* OPT_MODIFIED = "RETARGET" *) 
-  (* SOFT_HLUTNM = "soft_lutpair36" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    curr_c_i_1__1227_i_3
-       (.I0(\dio_o[2]_INST_0_i_7_n_4 ),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(din_2_int_dr[5]));
-  (* SOFT_HLUTNM = "soft_lutpair42" *) 
   LUT2 #(
     .INIT(4'h2)) 
+    curr_c_i_1__1227_i_2
+       (.I0(start_i),
+        .I1(\dio_o[2]_INST_0_i_8_n_4 ),
+        .O(din_2_int_dr[5]));
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__1228_i_1
+       (.I0(\dio_o[2]_INST_0_i_8_n_4 ),
+        .I1(start_i),
+        .O(curr_c_i_1__1228_i_1_n_4));
+  (* SOFT_HLUTNM = "soft_lutpair35" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
     curr_c_i_1__1229_i_1
-       (.I0(weights_3[6]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_3[6]),
         .O(weights_3_int_dr[13]));
-  (* SOFT_HLUTNM = "soft_lutpair62" *) 
+  (* SOFT_HLUTNM = "soft_lutpair34" *) 
   LUT2 #(
     .INIT(4'h8)) 
     curr_c_i_1__1235_i_1
-       (.I0(start_i),
-        .I1(din_i[1]),
+       (.I0(din_i[1]),
+        .I1(start_i),
         .O(din_0_int_dr[3]));
-  (* SOFT_HLUTNM = "soft_lutpair62" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__1235_i_2
+       (.I0(start_i),
+        .I1(din_i[0]),
+        .O(din_0_int_dr[1]));
+  (* SOFT_HLUTNM = "soft_lutpair39" *) 
   LUT2 #(
     .INIT(4'h2)) 
     curr_c_i_1__1236_i_1
        (.I0(start_i),
         .I1(din_i[1]),
         .O(din_0_int_dr[2]));
-  (* SOFT_HLUTNM = "soft_lutpair61" *) 
   LUT2 #(
     .INIT(4'h2)) 
+    curr_c_i_1__1236_i_2
+       (.I0(start_i),
+        .I1(din_i[0]),
+        .O(din_0_int_dr[0]));
+  (* SOFT_HLUTNM = "soft_lutpair38" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
     curr_c_i_1__1241_i_1
        (.I0(\dout_o[5]_INST_0_i_7_n_4 ),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
-        .O(din_1_int_dr[3]));
-  (* OPT_MODIFIED = "RETARGET" *) 
-  (* SOFT_HLUTNM = "soft_lutpair60" *) 
+        .I1(start_i),
+        .O(curr_c_i_1__1241_i_1_n_4));
   LUT2 #(
-    .INIT(4'h1)) 
-    curr_c_i_1__1241_i_3
-       (.I0(\dout_o[7]_INST_0_i_1_n_4 ),
-        .I1(\dout_o[4]_INST_0_i_10_n_4 ),
-        .O(din_1_int_dr[1]));
-  (* SOFT_HLUTNM = "soft_lutpair60" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    curr_c_i_1__1242_i_1
-       (.I0(\dout_o[7]_INST_0_i_1_n_4 ),
-        .I1(\dout_o[5]_INST_0_i_7_n_4 ),
-        .O(din_1_int_dr[2]));
-  (* SOFT_HLUTNM = "soft_lutpair52" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    curr_c_i_1__1247_i_1
-       (.I0(\dio_o[1]_INST_0_i_11_n_4 ),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(din_2_int_dr[3]));
-  (* SOFT_HLUTNM = "soft_lutpair52" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    curr_c_i_1__1248_i_1
-       (.I0(\dio_o[3]_INST_0_i_1_n_4 ),
-        .I1(\dio_o[1]_INST_0_i_11_n_4 ),
-        .O(curr_c_i_1__1248_i_1_n_4));
-  (* OPT_MODIFIED = "RETARGET RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair44" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    curr_c_i_1__1253_i_3
-       (.I0(\dio_o[7]_INST_0_i_1_n_4 ),
-        .I1(top_nenet_net_34),
-        .O(din_3_int_dr[3]));
-  (* OPT_MODIFIED = "RETARGET" *) 
-  (* SOFT_HLUTNM = "soft_lutpair34" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    curr_c_i_1__1253_i_4
-       (.I0(\dio_o[7]_INST_0_i_1_n_4 ),
-        .I1(\dio_o[4]_INST_0_i_4_n_4 ),
-        .O(din_3_int_dr[1]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair44" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    curr_c_i_1__1254_i_1
-       (.I0(top_nenet_net_34),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(din_3_int_dr[2]));
+    .INIT(4'h8)) 
+    curr_c_i_1__1241_i_2
+       (.I0(\dout_o[4]_INST_0_i_10_n_4 ),
+        .I1(start_i),
+        .O(curr_c_i_1__1241_i_2_n_4));
   (* SOFT_HLUTNM = "soft_lutpair38" *) 
   LUT2 #(
     .INIT(4'h2)) 
+    curr_c_i_1__1242_i_1
+       (.I0(start_i),
+        .I1(\dout_o[5]_INST_0_i_7_n_4 ),
+        .O(din_1_int_dr[2]));
+  LUT2 #(
+    .INIT(4'h2)) 
+    curr_c_i_1__1242_i_2
+       (.I0(start_i),
+        .I1(\dout_o[4]_INST_0_i_10_n_4 ),
+        .O(din_1_int_dr[0]));
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__1247_i_1
+       (.I0(\dio_o[1]_INST_0_i_7_n_4 ),
+        .I1(start_i),
+        .O(curr_c_i_1__1247_i_1_n_4));
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__1247_i_2
+       (.I0(\dio_o[0]_INST_0_i_8_n_4 ),
+        .I1(start_i),
+        .O(curr_c_i_1__1247_i_2_n_4));
+  (* SOFT_HLUTNM = "soft_lutpair22" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    curr_c_i_1__1248_i_1
+       (.I0(start_i),
+        .I1(\dio_o[1]_INST_0_i_7_n_4 ),
+        .O(din_2_int_dr[2]));
+  LUT2 #(
+    .INIT(4'h2)) 
+    curr_c_i_1__1248_i_2
+       (.I0(start_i),
+        .I1(\dio_o[0]_INST_0_i_8_n_4 ),
+        .O(din_2_int_dr[0]));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    curr_c_i_1__1253_i_1
+       (.I0(start_i),
+        .I1(\dio_o[5]_INST_0_i_10_n_4 ),
+        .O(din_3_int_dr[3]));
+  LUT2 #(
+    .INIT(4'h2)) 
+    curr_c_i_1__1253_i_2
+       (.I0(start_i),
+        .I1(\dio_o[4]_INST_0_i_4_n_4 ),
+        .O(din_3_int_dr[1]));
+  (* SOFT_HLUTNM = "soft_lutpair75" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__1254_i_1
+       (.I0(\dio_o[5]_INST_0_i_10_n_4 ),
+        .I1(start_i),
+        .O(curr_c_i_1__1254_i_1_n_4));
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__1254_i_2
+       (.I0(\dio_o[4]_INST_0_i_4_n_4 ),
+        .I1(start_i),
+        .O(curr_c_i_1__1254_i_2_n_4));
+  (* SOFT_HLUTNM = "soft_lutpair74" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
     curr_c_i_1__125_i_1
-       (.I0(weights_3[0]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_3[0]),
         .O(weights_3_int_dr[1]));
-  (* SOFT_HLUTNM = "soft_lutpair66" *) 
+  (* SOFT_HLUTNM = "soft_lutpair44" *) 
   LUT2 #(
     .INIT(4'h2)) 
     curr_c_i_1__1271_i_1
        (.I0(start_i),
         .I1(weights_0[6]),
         .O(weights_0_int_dr[12]));
-  (* SOFT_HLUTNM = "soft_lutpair78" *) 
+  (* SOFT_HLUTNM = "soft_lutpair53" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__1281_i_1
-       (.I0(weights_1[6]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__1281_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair77" *) 
+       (.I0(start_i),
+        .I1(weights_1[6]),
+        .O(weights_1_int_dr[12]));
+  (* SOFT_HLUTNM = "soft_lutpair61" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__1291_i_1
-       (.I0(weights_2[6]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__1291_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair46" *) 
+       (.I0(start_i),
+        .I1(weights_2[6]),
+        .O(weights_2_int_dr[12]));
+  (* SOFT_HLUTNM = "soft_lutpair70" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__1301_i_1
-       (.I0(weights_3[6]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__1301_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair41" *) 
+       (.I0(start_i),
+        .I1(weights_3[6]),
+        .O(weights_3_int_dr[12]));
+  (* SOFT_HLUTNM = "soft_lutpair72" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__130_i_1
-       (.I0(weights_3[3]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_3[3]),
         .O(weights_3_int_dr[6]));
-  (* SOFT_HLUTNM = "soft_lutpair63" *) 
+  (* SOFT_HLUTNM = "soft_lutpair40" *) 
   LUT2 #(
     .INIT(4'h8)) 
     curr_c_i_1__1327_i_1
        (.I0(start_i),
         .I1(weights_0[9]),
         .O(weights_0_int_dr[19]));
-  (* SOFT_HLUTNM = "soft_lutpair59" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    curr_c_i_1__1329_i_1
-       (.I0(weights_1[9]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
-        .O(weights_1_int_dr[19]));
-  (* SOFT_HLUTNM = "soft_lutpair41" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    curr_c_i_1__132_i_1
-       (.I0(weights_3[3]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(weights_3_int_dr[7]));
   (* SOFT_HLUTNM = "soft_lutpair51" *) 
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'h8)) 
+    curr_c_i_1__1329_i_1
+       (.I0(start_i),
+        .I1(weights_1[9]),
+        .O(weights_1_int_dr[19]));
+  (* SOFT_HLUTNM = "soft_lutpair17" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__132_i_1
+       (.I0(start_i),
+        .I1(weights_3[3]),
+        .O(weights_3_int_dr[7]));
+  (* SOFT_HLUTNM = "soft_lutpair59" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
     curr_c_i_1__1331_i_1
-       (.I0(weights_2[9]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_2[9]),
         .O(weights_2_int_dr[19]));
-  (* SOFT_HLUTNM = "soft_lutpair43" *) 
+  (* SOFT_HLUTNM = "soft_lutpair67" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__1333_i_1
+       (.I0(start_i),
+        .I1(weights_3[9]),
+        .O(weights_3_int_dr[19]));
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__1337_i_1
+       (.I0(din_i[2]),
+        .I1(start_i),
+        .O(din_0_int_dr[5]));
   LUT2 #(
     .INIT(4'h2)) 
-    curr_c_i_1__1333_i_1
-       (.I0(weights_3[9]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(weights_3_int_dr[19]));
-  (* OPT_MODIFIED = "RETARGET" *) 
-  (* SOFT_HLUTNM = "soft_lutpair37" *) 
+    curr_c_i_1__1338_i_1
+       (.I0(start_i),
+        .I1(din_i[2]),
+        .O(din_0_int_dr[4]));
   LUT2 #(
-    .INIT(4'h1)) 
-    curr_c_i_1__1345_i_2
-       (.I0(\dout_o[6]_INST_0_i_7_n_4 ),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
+    .INIT(4'h2)) 
+    curr_c_i_1__1345_i_1
+       (.I0(start_i),
+        .I1(\dout_o[6]_INST_0_i_4_n_4 ),
         .O(din_1_int_dr[5]));
-  (* SOFT_HLUTNM = "soft_lutpair74" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h8)) 
+    curr_c_i_1__1346_i_1
+       (.I0(\dout_o[6]_INST_0_i_4_n_4 ),
+        .I1(start_i),
+        .O(curr_c_i_1__1346_i_1_n_4));
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__1361_i_1
+       (.I0(\dio_o[6]_INST_0_i_7_n_4 ),
+        .I1(start_i),
+        .O(curr_c_i_1__1361_i_1_n_4));
+  LUT2 #(
+    .INIT(4'h2)) 
+    curr_c_i_1__1362_i_1
+       (.I0(start_i),
+        .I1(\dio_o[6]_INST_0_i_7_n_4 ),
+        .O(din_3_int_dr[4]));
+  (* SOFT_HLUTNM = "soft_lutpair67" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
     curr_c_i_1__136_i_1
-       (.I0(weights_3[9]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__136_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair70" *) 
+       (.I0(start_i),
+        .I1(weights_3[9]),
+        .O(weights_3_int_dr[18]));
+  (* SOFT_HLUTNM = "soft_lutpair49" *) 
   LUT2 #(
     .INIT(4'h2)) 
     curr_c_i_1__1393_i_1
        (.I0(start_i),
         .I1(weights_0[1]),
         .O(weights_0_int_dr[2]));
-  (* SOFT_HLUTNM = "soft_lutpair70" *) 
+  (* SOFT_HLUTNM = "soft_lutpair48" *) 
   LUT2 #(
     .INIT(4'h2)) 
     curr_c_i_1__1394_i_1
        (.I0(start_i),
         .I1(weights_0[2]),
         .O(weights_0_int_dr[4]));
-  (* SOFT_HLUTNM = "soft_lutpair61" *) 
+  (* SOFT_HLUTNM = "soft_lutpair57" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__1397_i_1
-       (.I0(weights_1[1]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__1397_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+       (.I0(start_i),
+        .I1(weights_1[1]),
+        .O(weights_1_int_dr[2]));
+  (* SOFT_HLUTNM = "soft_lutpair57" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__1398_i_1
-       (.I0(weights_1[2]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_1[2]),
         .O(weights_1_int_dr[4]));
-  (* SOFT_HLUTNM = "soft_lutpair77" *) 
+  (* SOFT_HLUTNM = "soft_lutpair65" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__1401_i_1
-       (.I0(\dio_o[3]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
         .I1(weights_2[1]),
-        .O(curr_c_i_1__1401_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair76" *) 
+        .O(weights_2_int_dr[2]));
+  (* SOFT_HLUTNM = "soft_lutpair64" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__1402_i_1
-       (.I0(\dio_o[3]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
         .I1(weights_2[2]),
-        .O(curr_c_i_1__1402_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair39" *) 
+        .O(weights_2_int_dr[4]));
+  (* SOFT_HLUTNM = "soft_lutpair74" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__1405_i_1
-       (.I0(weights_3[1]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__1405_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair40" *) 
+       (.I0(start_i),
+        .I1(weights_3[1]),
+        .O(weights_3_int_dr[2]));
+  (* SOFT_HLUTNM = "soft_lutpair73" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__1406_i_1
-       (.I0(weights_3[2]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_3[2]),
         .O(weights_3_int_dr[4]));
-  (* SOFT_HLUTNM = "soft_lutpair53" *) 
+  (* SOFT_HLUTNM = "soft_lutpair58" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__169_i_1
-       (.I0(weights_1[0]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__169_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair53" *) 
+       (.I0(start_i),
+        .I1(weights_1[0]),
+        .O(weights_1_int_dr[0]));
+  (* SOFT_HLUTNM = "soft_lutpair58" *) 
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'h8)) 
     curr_c_i_1__173_i_1
-       (.I0(weights_1[0]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_1[0]),
         .O(weights_1_int_dr[1]));
-  (* SOFT_HLUTNM = "soft_lutpair54" *) 
+  (* SOFT_HLUTNM = "soft_lutpair56" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__178_i_1
-       (.I0(weights_1[3]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_1[3]),
         .O(weights_1_int_dr[6]));
-  (* SOFT_HLUTNM = "soft_lutpair55" *) 
+  (* SOFT_HLUTNM = "soft_lutpair37" *) 
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'h8)) 
     curr_c_i_1__180_i_1
-       (.I0(weights_1[3]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_1[3]),
         .O(weights_1_int_dr[7]));
-  (* SOFT_HLUTNM = "soft_lutpair59" *) 
+  (* SOFT_HLUTNM = "soft_lutpair52" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__184_i_1
-       (.I0(weights_1[9]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__184_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair78" *) 
+       (.I0(start_i),
+        .I1(weights_1[9]),
+        .O(weights_1_int_dr[18]));
+  (* SOFT_HLUTNM = "soft_lutpair51" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__19_i_1
-       (.I0(weights_1[11]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__19_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair48" *) 
+       (.I0(start_i),
+        .I1(weights_1[11]),
+        .O(weights_1_int_dr[22]));
+  LUT3 #(
+    .INIT(8'hA8)) 
+    curr_c_i_1__2
+       (.I0(\i_d2b_1/done_int_0 ),
+        .I1(dout_1_1[1]),
+        .I2(dout_1_1[0]),
+        .O(\i_d2b_1/i_ack[1].i_gate_c/set_i ));
+  (* SOFT_HLUTNM = "soft_lutpair66" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__203_i_1
-       (.I0(weights_2[0]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__203_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair48" *) 
+       (.I0(start_i),
+        .I1(weights_2[0]),
+        .O(weights_2_int_dr[0]));
+  (* SOFT_HLUTNM = "soft_lutpair65" *) 
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'h8)) 
     curr_c_i_1__207_i_1
-       (.I0(weights_2[0]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_2[0]),
         .O(weights_2_int_dr[1]));
-  (* SOFT_HLUTNM = "soft_lutpair22" *) 
+  (* SOFT_HLUTNM = "soft_lutpair50" *) 
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'h8)) 
     curr_c_i_1__20_i_1
-       (.I0(weights_1[11]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_1[11]),
         .O(weights_1_int_dr[23]));
-  (* SOFT_HLUTNM = "soft_lutpair76" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    curr_c_i_1__212_i_1
-       (.I0(\dio_o[3]_INST_0_i_1_n_4 ),
-        .I1(weights_2[3]),
-        .O(curr_c_i_1__212_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair47" *) 
+  (* SOFT_HLUTNM = "soft_lutpair64" *) 
   LUT2 #(
     .INIT(4'h2)) 
+    curr_c_i_1__212_i_1
+       (.I0(start_i),
+        .I1(weights_2[3]),
+        .O(weights_2_int_dr[6]));
+  (* SOFT_HLUTNM = "soft_lutpair36" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
     curr_c_i_1__214_i_1
-       (.I0(weights_2[3]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_2[3]),
         .O(weights_2_int_dr[7]));
-  (* SOFT_HLUTNM = "soft_lutpair30" *) 
+  (* SOFT_HLUTNM = "soft_lutpair48" *) 
   LUT2 #(
     .INIT(4'h8)) 
     curr_c_i_1__231_i_1
        (.I0(start_i),
         .I1(weights_0[1]),
         .O(weights_0_int_dr[3]));
-  (* SOFT_HLUTNM = "soft_lutpair68" *) 
+  (* SOFT_HLUTNM = "soft_lutpair46" *) 
   LUT2 #(
     .INIT(4'h2)) 
     curr_c_i_1__238_i_1
        (.I0(start_i),
         .I1(weights_0[4]),
         .O(weights_0_int_dr[8]));
-  (* SOFT_HLUTNM = "soft_lutpair68" *) 
+  (* SOFT_HLUTNM = "soft_lutpair45" *) 
   LUT2 #(
     .INIT(4'h8)) 
     curr_c_i_1__242_i_1
        (.I0(start_i),
         .I1(weights_0[4]),
         .O(weights_0_int_dr[9]));
-  (* SOFT_HLUTNM = "soft_lutpair66" *) 
+  (* SOFT_HLUTNM = "soft_lutpair43" *) 
   LUT2 #(
     .INIT(4'h2)) 
     curr_c_i_1__246_i_1
        (.I0(start_i),
         .I1(weights_0[7]),
         .O(weights_0_int_dr[14]));
-  (* SOFT_HLUTNM = "soft_lutpair65" *) 
+  (* SOFT_HLUTNM = "soft_lutpair42" *) 
   LUT2 #(
     .INIT(4'h8)) 
     curr_c_i_1__248_i_1
        (.I0(start_i),
         .I1(weights_0[7]),
         .O(weights_0_int_dr[15]));
+  LUT3 #(
+    .INIT(8'hA8)) 
+    curr_c_i_1__3
+       (.I0(\i_d2b_1/done_int_1 ),
+        .I1(dout_1_2[1]),
+        .I2(dout_1_2[0]),
+        .O(\i_d2b_1/i_ack[2].i_gate_c/set_i ));
+  (* SOFT_HLUTNM = "soft_lutpair56" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__305_i_1
+       (.I0(start_i),
+        .I1(weights_1[2]),
+        .O(weights_1_int_dr[5]));
   (* SOFT_HLUTNM = "soft_lutpair54" *) 
   LUT2 #(
     .INIT(4'h2)) 
-    curr_c_i_1__305_i_1
-       (.I0(weights_1[2]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
-        .O(weights_1_int_dr[5]));
-  (* SOFT_HLUTNM = "soft_lutpair56" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
     curr_c_i_1__312_i_1
-       (.I0(weights_1[5]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_1[5]),
         .O(weights_1_int_dr[10]));
-  (* SOFT_HLUTNM = "soft_lutpair57" *) 
+  (* SOFT_HLUTNM = "soft_lutpair54" *) 
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'h8)) 
     curr_c_i_1__316_i_1
-       (.I0(weights_1[5]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_1[5]),
         .O(weights_1_int_dr[11]));
-  (* SOFT_HLUTNM = "soft_lutpair58" *) 
+  (* SOFT_HLUTNM = "soft_lutpair52" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__320_i_1
-       (.I0(weights_1[8]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__320_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair58" *) 
+       (.I0(start_i),
+        .I1(weights_1[8]),
+        .O(weights_1_int_dr[16]));
+  (* SOFT_HLUTNM = "soft_lutpair30" *) 
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'h8)) 
     curr_c_i_1__322_i_1
-       (.I0(weights_1[8]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_1[8]),
         .O(weights_1_int_dr[17]));
-  (* SOFT_HLUTNM = "soft_lutpair24" *) 
+  (* SOFT_HLUTNM = "soft_lutpair55" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__334_i_1
-       (.I0(weights_1[4]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_1[4]),
         .O(weights_1_int_dr[8]));
-  (* SOFT_HLUTNM = "soft_lutpair56" *) 
+  (* SOFT_HLUTNM = "soft_lutpair55" *) 
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'h8)) 
     curr_c_i_1__338_i_1
-       (.I0(weights_1[4]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_1[4]),
         .O(weights_1_int_dr[9]));
-  (* SOFT_HLUTNM = "soft_lutpair26" *) 
+  (* SOFT_HLUTNM = "soft_lutpair53" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__342_i_1
-       (.I0(weights_1[7]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_1[7]),
         .O(weights_1_int_dr[14]));
-  (* SOFT_HLUTNM = "soft_lutpair57" *) 
+  (* SOFT_HLUTNM = "soft_lutpair29" *) 
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'h8)) 
     curr_c_i_1__344_i_1
-       (.I0(weights_1[7]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_1[7]),
         .O(weights_1_int_dr[15]));
-  (* SOFT_HLUTNM = "soft_lutpair19" *) 
   LUT2 #(
-    .INIT(4'h2)) 
-    curr_c_i_1__455_i_1
-       (.I0(weights_2[1]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(weights_2_int_dr[3]));
-  (* SOFT_HLUTNM = "soft_lutpair75" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    curr_c_i_1__462_i_1
-       (.I0(\dio_o[3]_INST_0_i_1_n_4 ),
-        .I1(weights_2[4]),
-        .O(curr_c_i_1__462_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair18" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    curr_c_i_1__466_i_1
-       (.I0(weights_2[4]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(weights_2_int_dr[9]));
-  (* SOFT_HLUTNM = "soft_lutpair75" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    curr_c_i_1__470_i_1
-       (.I0(\dio_o[3]_INST_0_i_1_n_4 ),
-        .I1(weights_2[7]),
-        .O(curr_c_i_1__470_i_1_n_4));
+    .INIT(4'hE)) 
+    curr_c_i_1__4
+       (.I0(dout_1_0[0]),
+        .I1(dout_1_0[1]),
+        .O(\i_d2b_1/orsig_int ));
   (* SOFT_HLUTNM = "soft_lutpair21" *) 
   LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__455_i_1
+       (.I0(start_i),
+        .I1(weights_2[1]),
+        .O(weights_2_int_dr[3]));
+  (* SOFT_HLUTNM = "soft_lutpair63" *) 
+  LUT2 #(
     .INIT(4'h2)) 
+    curr_c_i_1__462_i_1
+       (.I0(start_i),
+        .I1(weights_2[4]),
+        .O(weights_2_int_dr[8]));
+  (* SOFT_HLUTNM = "soft_lutpair63" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__466_i_1
+       (.I0(start_i),
+        .I1(weights_2[4]),
+        .O(weights_2_int_dr[9]));
+  (* SOFT_HLUTNM = "soft_lutpair61" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    curr_c_i_1__470_i_1
+       (.I0(start_i),
+        .I1(weights_2[7]),
+        .O(weights_2_int_dr[14]));
+  (* SOFT_HLUTNM = "soft_lutpair24" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
     curr_c_i_1__472_i_1
-       (.I0(weights_2[7]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_2[7]),
         .O(weights_2_int_dr[15]));
-  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    curr_c_i_1__5
+       (.I0(\i_d2b_2/done_int_0 ),
+        .I1(dout_2_1[1]),
+        .I2(dout_2_1[0]),
+        .O(\i_d2b_2/i_ack[1].i_gate_c/set_i ));
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'h8)) 
     curr_c_i_1__549_i_1
-       (.I0(weights_2[2]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_2[2]),
         .O(weights_2_int_dr[5]));
-  (* SOFT_HLUTNM = "soft_lutpair49" *) 
+  (* SOFT_HLUTNM = "soft_lutpair62" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__556_i_1
-       (.I0(\dio_o[3]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
         .I1(weights_2[5]),
-        .O(curr_c_i_1__556_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair49" *) 
+        .O(weights_2_int_dr[10]));
+  (* SOFT_HLUTNM = "soft_lutpair62" *) 
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'h8)) 
     curr_c_i_1__560_i_1
-       (.I0(weights_2[5]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_2[5]),
         .O(weights_2_int_dr[11]));
-  (* SOFT_HLUTNM = "soft_lutpair50" *) 
+  (* SOFT_HLUTNM = "soft_lutpair60" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__564_i_1
-       (.I0(weights_2[8]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__564_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair50" *) 
+       (.I0(start_i),
+        .I1(weights_2[8]),
+        .O(weights_2_int_dr[16]));
+  (* SOFT_HLUTNM = "soft_lutpair25" *) 
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'h8)) 
     curr_c_i_1__566_i_1
-       (.I0(weights_2[8]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_2[8]),
         .O(weights_2_int_dr[17]));
-  (* SOFT_HLUTNM = "soft_lutpair74" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    curr_c_i_1__6
+       (.I0(\i_d2b_2/done_int_1 ),
+        .I1(dout_2_2[1]),
+        .I2(dout_2_2[0]),
+        .O(\i_d2b_2/i_ack[2].i_gate_c/set_i ));
+  (* SOFT_HLUTNM = "soft_lutpair66" *) 
   LUT2 #(
-    .INIT(4'h1)) 
+    .INIT(4'h2)) 
     curr_c_i_1__63_i_1
-       (.I0(weights_3[11]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__63_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair13" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    curr_c_i_1__64_i_1
-       (.I0(weights_3[11]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(weights_3_int_dr[23]));
-  (* SOFT_HLUTNM = "soft_lutpair39" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    curr_c_i_1__677_i_1
-       (.I0(weights_3[1]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(weights_3_int_dr[3]));
-  (* SOFT_HLUTNM = "soft_lutpair73" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    curr_c_i_1__684_i_1
-       (.I0(weights_3[4]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__684_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair14" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    curr_c_i_1__688_i_1
-       (.I0(weights_3[4]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(weights_3_int_dr[9]));
-  (* SOFT_HLUTNM = "soft_lutpair16" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    curr_c_i_1__692_i_1
-       (.I0(weights_3[7]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(weights_3_int_dr[14]));
-  (* SOFT_HLUTNM = "soft_lutpair43" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    curr_c_i_1__694_i_1
-       (.I0(weights_3[7]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(weights_3_int_dr[15]));
-  (* SOFT_HLUTNM = "soft_lutpair40" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    curr_c_i_1__727_i_1
-       (.I0(weights_3[2]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(weights_3_int_dr[5]));
+       (.I0(start_i),
+        .I1(weights_3[11]),
+        .O(weights_3_int_dr[22]));
   (* SOFT_HLUTNM = "soft_lutpair15" *) 
   LUT2 #(
-    .INIT(4'h1)) 
-    curr_c_i_1__734_i_1
-       (.I0(weights_3[5]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(weights_3_int_dr[10]));
-  (* SOFT_HLUTNM = "soft_lutpair42" *) 
+    .INIT(4'h8)) 
+    curr_c_i_1__64_i_1
+       (.I0(start_i),
+        .I1(weights_3[11]),
+        .O(weights_3_int_dr[23]));
+  (* SOFT_HLUTNM = "soft_lutpair16" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__677_i_1
+       (.I0(start_i),
+        .I1(weights_3[1]),
+        .O(weights_3_int_dr[3]));
+  (* SOFT_HLUTNM = "soft_lutpair72" *) 
   LUT2 #(
     .INIT(4'h2)) 
-    curr_c_i_1__738_i_1
-       (.I0(weights_3[5]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(weights_3_int_dr[11]));
+    curr_c_i_1__684_i_1
+       (.I0(start_i),
+        .I1(weights_3[4]),
+        .O(weights_3_int_dr[8]));
+  (* SOFT_HLUTNM = "soft_lutpair71" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__688_i_1
+       (.I0(start_i),
+        .I1(weights_3[4]),
+        .O(weights_3_int_dr[9]));
+  (* SOFT_HLUTNM = "soft_lutpair69" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    curr_c_i_1__692_i_1
+       (.I0(start_i),
+        .I1(weights_3[7]),
+        .O(weights_3_int_dr[14]));
+  (* SOFT_HLUTNM = "soft_lutpair69" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__694_i_1
+       (.I0(start_i),
+        .I1(weights_3[7]),
+        .O(weights_3_int_dr[15]));
+  LUT2 #(
+    .INIT(4'hE)) 
+    curr_c_i_1__7
+       (.I0(dout_2_0[0]),
+        .I1(dout_2_0[1]),
+        .O(\i_d2b_2/orsig_int ));
   (* SOFT_HLUTNM = "soft_lutpair73" *) 
   LUT2 #(
-    .INIT(4'h1)) 
-    curr_c_i_1__742_i_1
-       (.I0(weights_3[8]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(curr_c_i_1__742_i_1_n_4));
-  (* SOFT_HLUTNM = "soft_lutpair35" *) 
+    .INIT(4'h8)) 
+    curr_c_i_1__727_i_1
+       (.I0(start_i),
+        .I1(weights_3[2]),
+        .O(weights_3_int_dr[5]));
+  (* SOFT_HLUTNM = "soft_lutpair71" *) 
   LUT2 #(
     .INIT(4'h2)) 
+    curr_c_i_1__734_i_1
+       (.I0(start_i),
+        .I1(weights_3[5]),
+        .O(weights_3_int_dr[10]));
+  (* SOFT_HLUTNM = "soft_lutpair70" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    curr_c_i_1__738_i_1
+       (.I0(start_i),
+        .I1(weights_3[5]),
+        .O(weights_3_int_dr[11]));
+  (* SOFT_HLUTNM = "soft_lutpair68" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    curr_c_i_1__742_i_1
+       (.I0(start_i),
+        .I1(weights_3[8]),
+        .O(weights_3_int_dr[16]));
+  (* SOFT_HLUTNM = "soft_lutpair68" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
     curr_c_i_1__744_i_1
-       (.I0(weights_3[8]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
+       (.I0(start_i),
+        .I1(weights_3[8]),
         .O(weights_3_int_dr[17]));
-  (* SOFT_HLUTNM = "soft_lutpair69" *) 
+  (* SOFT_HLUTNM = "soft_lutpair47" *) 
   LUT2 #(
     .INIT(4'h8)) 
     curr_c_i_1__753_i_1
        (.I0(start_i),
         .I1(weights_0[2]),
         .O(weights_0_int_dr[5]));
-  (* SOFT_HLUTNM = "soft_lutpair67" *) 
+  (* SOFT_HLUTNM = "soft_lutpair45" *) 
   LUT2 #(
     .INIT(4'h2)) 
     curr_c_i_1__760_i_1
        (.I0(start_i),
         .I1(weights_0[5]),
         .O(weights_0_int_dr[10]));
-  (* SOFT_HLUTNM = "soft_lutpair67" *) 
+  (* SOFT_HLUTNM = "soft_lutpair44" *) 
   LUT2 #(
     .INIT(4'h8)) 
     curr_c_i_1__764_i_1
        (.I0(start_i),
         .I1(weights_0[5]),
         .O(weights_0_int_dr[11]));
-  (* SOFT_HLUTNM = "soft_lutpair65" *) 
+  (* SOFT_HLUTNM = "soft_lutpair42" *) 
   LUT2 #(
     .INIT(4'h2)) 
     curr_c_i_1__768_i_1
        (.I0(start_i),
         .I1(weights_0[8]),
         .O(weights_0_int_dr[16]));
-  (* SOFT_HLUTNM = "soft_lutpair64" *) 
+  (* SOFT_HLUTNM = "soft_lutpair41" *) 
   LUT2 #(
     .INIT(4'h8)) 
     curr_c_i_1__770_i_1
        (.I0(start_i),
         .I1(weights_0[8]),
         .O(weights_0_int_dr[17]));
-  (* SOFT_HLUTNM = "soft_lutpair71" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    curr_c_i_1__8
+       (.I0(\i_d2b_3/done_int_0 ),
+        .I1(dout_3_1[1]),
+        .I2(dout_3_1[0]),
+        .O(\i_d2b_3/i_ack[1].i_gate_c/set_i ));
+  (* SOFT_HLUTNM = "soft_lutpair50" *) 
   LUT2 #(
     .INIT(4'h2)) 
     curr_c_i_1__87_i_1
        (.I0(start_i),
         .I1(weights_0[0]),
         .O(weights_0_int_dr[0]));
-  (* SOFT_HLUTNM = "soft_lutpair71" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    curr_c_i_1__9
+       (.I0(\i_d2b_3/done_int_1 ),
+        .I1(dout_3_2[1]),
+        .I2(dout_3_2[0]),
+        .O(\i_d2b_3/i_ack[2].i_gate_c/set_i ));
+  (* SOFT_HLUTNM = "soft_lutpair49" *) 
   LUT2 #(
     .INIT(4'h8)) 
     curr_c_i_1__91_i_1
        (.I0(start_i),
         .I1(weights_0[0]),
         .O(weights_0_int_dr[1]));
-  (* SOFT_HLUTNM = "soft_lutpair69" *) 
+  (* SOFT_HLUTNM = "soft_lutpair47" *) 
   LUT2 #(
     .INIT(4'h2)) 
     curr_c_i_1__96_i_1
        (.I0(start_i),
         .I1(weights_0[3]),
         .O(weights_0_int_dr[6]));
-  (* SOFT_HLUTNM = "soft_lutpair31" *) 
+  (* SOFT_HLUTNM = "soft_lutpair46" *) 
   LUT2 #(
     .INIT(4'h8)) 
     curr_c_i_1__98_i_1
        (.I0(start_i),
         .I1(weights_0[3]),
         .O(weights_0_int_dr[7]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair7" *) 
-  LUT5 #(
-    .INIT(32'hF1111111)) 
-    \dio_o[1]_INST_0_i_1 
-       (.I0(\dio_o[1]_INST_0_i_7_n_4 ),
-        .I1(top_nenet_net_9),
-        .I2(\dio_o[2]_INST_0_i_4_n_4 ),
-        .I3(\dio_o[2]_INST_0_i_6_n_4 ),
-        .I4(\dio_o[2]_INST_0_i_5_n_4 ),
-        .O(\dio_o[1]_INST_0_i_1_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair6" *) 
-  LUT5 #(
-    .INIT(32'h3333BBF3)) 
-    \dio_o[1]_INST_0_i_10 
-       (.I0(din_i[5]),
-        .I1(p_0_in__2[3]),
-        .I2(dout_2_1),
-        .I3(p_0_in__2[2]),
-        .I4(p_0_in__2[1]),
-        .O(\dio_o[1]_INST_0_i_10_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair8" *) 
-  LUT5 #(
-    .INIT(32'h88808000)) 
-    \dio_o[1]_INST_0_i_2 
-       (.I0(p_0_in__2[2]),
-        .I1(p_0_in__2[1]),
-        .I2(\dio_o[2]_INST_0_i_6_n_4 ),
-        .I3(\dio_o[2]_INST_0_i_5_n_4 ),
-        .I4(\dio_o[2]_INST_0_i_4_n_4 ),
-        .O(\dio_o[1]_INST_0_i_2_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair7" *) 
-  LUT3 #(
-    .INIT(8'h96)) 
-    \dio_o[1]_INST_0_i_4 
-       (.I0(\dio_o[2]_INST_0_i_5_n_4 ),
-        .I1(\dio_o[2]_INST_0_i_4_n_4 ),
-        .I2(\dio_o[2]_INST_0_i_6_n_4 ),
-        .O(\dio_o[1]_INST_0_i_4_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair29" *) 
-  LUT3 #(
-    .INIT(8'hBF)) 
-    \dio_o[1]_INST_0_i_5 
-       (.I0(\dio_o[1]_INST_0_i_9_n_4 ),
+  LUT1 #(
+    .INIT(2'h1)) 
+    curr_c_i_2
+       (.I0(clr_n_i),
+        .O(curr_c_i_2_n_4));
+  LUT6 #(
+    .INIT(64'h00000000AAEAEEEA)) 
+    \dio_o[0]_INST_0 
+       (.I0(\dio_o[0]_INST_0_i_1_n_4 ),
         .I1(p_0_in__2[2]),
-        .I2(p_0_in__2[1]),
-        .O(\dio_o[1]_INST_0_i_5_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+        .I2(dout_1_1[1]),
+        .I3(p_0_in__2[1]),
+        .I4(\dio_o[0]_INST_0_i_2_n_4 ),
+        .I5(\dio_o[0]_INST_0_i_3_n_4 ),
+        .O(dio_o[0]));
   LUT5 #(
-    .INIT(32'hBBABBBBB)) 
-    \dio_o[1]_INST_0_i_6 
-       (.I0(p_2_in),
-        .I1(\dio_o[1]_INST_0_i_10_n_4 ),
-        .I2(p_0_in__2[1]),
-        .I3(p_0_in__2[2]),
-        .I4(\dio_o[1]_INST_0_i_11_n_4 ),
-        .O(\dio_o[1]_INST_0_i_6_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair9" *) 
-  LUT5 #(
-    .INIT(32'hBD2B42D4)) 
-    \dio_o[1]_INST_0_i_7 
-       (.I0(top_nenet_net_5),
-        .I1(\dio_o[2]_INST_0_i_10_n_4 ),
-        .I2(top_nenet_net_6),
-        .I3(weights_0[10]),
-        .I4(\dio_o[2]_INST_0_i_9_n_4 ),
-        .O(\dio_o[1]_INST_0_i_7_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair11" *) 
-  LUT5 #(
-    .INIT(32'hF7FFFFFF)) 
-    \dio_o[2]_INST_0_i_15 
-       (.I0(din_i[1]),
-        .I1(weights_0[4]),
-        .I2(\dout_o[3]_INST_0_i_1_n_4 ),
-        .I3(din_i[2]),
-        .I4(weights_0[7]),
-        .O(\dio_o[2]_INST_0_i_15_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair30" *) 
-  LUT3 #(
-    .INIT(8'hA8)) 
-    \dio_o[2]_INST_0_i_16 
-       (.I0(weights_0[1]),
-        .I1(\dout_o[3]_INST_0_i_1_n_4 ),
-        .I2(din_i[0]),
-        .O(\dio_o[2]_INST_0_i_16_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair11" *) 
-  LUT5 #(
-    .INIT(32'h0F080808)) 
-    \dio_o[2]_INST_0_i_17 
-       (.I0(din_i[1]),
-        .I1(weights_0[4]),
-        .I2(\dout_o[3]_INST_0_i_1_n_4 ),
-        .I3(din_i[2]),
-        .I4(weights_0[7]),
-        .O(\dio_o[2]_INST_0_i_17_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair32" *) 
-  LUT3 #(
-    .INIT(8'h08)) 
-    \dio_o[2]_INST_0_i_18 
-       (.I0(weights_0[8]),
-        .I1(din_i[2]),
-        .I2(\dout_o[3]_INST_0_i_1_n_4 ),
-        .O(\dio_o[2]_INST_0_i_18_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair10" *) 
-  LUT5 #(
-    .INIT(32'hC7C8C8C8)) 
-    \dio_o[2]_INST_0_i_19 
-       (.I0(din_i[0]),
-        .I1(weights_0[2]),
-        .I2(\dout_o[3]_INST_0_i_1_n_4 ),
-        .I3(din_i[1]),
-        .I4(weights_0[5]),
-        .O(\dio_o[2]_INST_0_i_19_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair8" *) 
-  LUT3 #(
-    .INIT(8'h17)) 
-    \dio_o[2]_INST_0_i_2 
-       (.I0(\dio_o[2]_INST_0_i_4_n_4 ),
-        .I1(\dio_o[2]_INST_0_i_5_n_4 ),
-        .I2(\dio_o[2]_INST_0_i_6_n_4 ),
-        .O(\dio_o[2]_INST_0_i_2_n_4 ));
+    .INIT(32'hBABBBAAA)) 
+    \dio_o[0]_INST_0_i_1 
+       (.I0(p_0_in__2[3]),
+        .I1(p_0_in__2[2]),
+        .I2(dout_2_0[1]),
+        .I3(p_0_in__2[1]),
+        .I4(dout_2_reg[0]),
+        .O(\dio_o[0]_INST_0_i_1_n_4 ));
   (* SOFT_HLUTNM = "soft_lutpair33" *) 
   LUT3 #(
-    .INIT(8'h08)) 
-    \dio_o[2]_INST_0_i_20 
-       (.I0(weights_0[6]),
-        .I1(din_i[2]),
-        .I2(\dout_o[3]_INST_0_i_1_n_4 ),
-        .O(\dio_o[2]_INST_0_i_20_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair31" *) 
-  LUT3 #(
-    .INIT(8'h08)) 
-    \dio_o[2]_INST_0_i_21 
+    .INIT(8'h80)) 
+    \dio_o[0]_INST_0_i_10 
        (.I0(weights_0[3]),
         .I1(din_i[1]),
-        .I2(\dout_o[3]_INST_0_i_1_n_4 ),
-        .O(\dio_o[2]_INST_0_i_21_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair32" *) 
+        .I2(start_i),
+        .O(\dio_o[0]_INST_0_i_10_n_4 ));
+  LUT6 #(
+    .INIT(64'h6996969669966996)) 
+    \dio_o[0]_INST_0_i_11 
+       (.I0(weights_0[10]),
+        .I1(\dio_o[0]_INST_0_i_12_n_4 ),
+        .I2(\dio_o[2]_INST_0_i_16_n_4 ),
+        .I3(weights_0[1]),
+        .I4(din_i[0]),
+        .I5(start_i),
+        .O(\dio_o[0]_INST_0_i_11_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair33" *) 
   LUT3 #(
-    .INIT(8'h08)) 
-    \dio_o[2]_INST_0_i_22 
-       (.I0(weights_0[7]),
-        .I1(din_i[2]),
-        .I2(\dout_o[3]_INST_0_i_1_n_4 ),
-        .O(\dio_o[2]_INST_0_i_22_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+    .INIT(8'h80)) 
+    \dio_o[0]_INST_0_i_12 
+       (.I0(weights_0[4]),
+        .I1(din_i[1]),
+        .I2(start_i),
+        .O(\dio_o[0]_INST_0_i_12_n_4 ));
+  LUT6 #(
+    .INIT(64'hFD4F4F04CC0C0C00)) 
+    \dio_o[0]_INST_0_i_2 
+       (.I0(\dio_o[0]_INST_0_i_4_n_4 ),
+        .I1(\dio_o[0]_INST_0_i_5_n_4 ),
+        .I2(\dio_o[2]_INST_0_i_5_n_4 ),
+        .I3(\dio_o[2]_INST_0_i_6_n_4 ),
+        .I4(\dio_o[2]_INST_0_i_7_n_4 ),
+        .I5(\dio_o[0]_INST_0_i_6_n_4 ),
+        .O(\dio_o[0]_INST_0_i_2_n_4 ));
+  LUT5 #(
+    .INIT(32'hBBABBBBB)) 
+    \dio_o[0]_INST_0_i_3 
+       (.I0(p_2_in),
+        .I1(\dio_o[0]_INST_0_i_7_n_4 ),
+        .I2(p_0_in__2[1]),
+        .I3(p_0_in__2[2]),
+        .I4(\dio_o[0]_INST_0_i_8_n_4 ),
+        .O(\dio_o[0]_INST_0_i_3_n_4 ));
+  LUT6 #(
+    .INIT(64'h6996696996969696)) 
+    \dio_o[0]_INST_0_i_4 
+       (.I0(weights_0[9]),
+        .I1(\dio_o[0]_INST_0_i_9_n_4 ),
+        .I2(\dio_o[0]_INST_0_i_10_n_4 ),
+        .I3(din_i[0]),
+        .I4(start_i),
+        .I5(weights_0[0]),
+        .O(\dio_o[0]_INST_0_i_4_n_4 ));
   (* SOFT_HLUTNM = "soft_lutpair9" *) 
   LUT5 #(
-    .INIT(32'hA220BAA2)) 
-    \dio_o[2]_INST_0_i_5 
-       (.I0(\dio_o[2]_INST_0_i_9_n_4 ),
-        .I1(\dio_o[2]_INST_0_i_10_n_4 ),
-        .I2(top_nenet_net_5),
-        .I3(weights_0[10]),
-        .I4(top_nenet_net_6),
-        .O(\dio_o[2]_INST_0_i_5_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair28" *) 
+    .INIT(32'h1781E87E)) 
+    \dio_o[0]_INST_0_i_5 
+       (.I0(\dio_o[2]_INST_0_i_10_n_4 ),
+        .I1(weights_0[10]),
+        .I2(\dio_o[2]_INST_0_i_11_n_4 ),
+        .I3(\dio_o[2]_INST_0_i_12_n_4 ),
+        .I4(\dio_o[2]_INST_0_i_13_n_4 ),
+        .O(\dio_o[0]_INST_0_i_5_n_4 ));
+  LUT6 #(
+    .INIT(64'hA96AA9A995A99595)) 
+    \dio_o[0]_INST_0_i_6 
+       (.I0(\dio_o[0]_INST_0_i_11_n_4 ),
+        .I1(\dio_o[0]_INST_0_i_9_n_4 ),
+        .I2(\dio_o[0]_INST_0_i_10_n_4 ),
+        .I3(din_0_int_dr[0]),
+        .I4(weights_0[0]),
+        .I5(weights_0[9]),
+        .O(\dio_o[0]_INST_0_i_6_n_4 ));
+  LUT5 #(
+    .INIT(32'h3333BBF3)) 
+    \dio_o[0]_INST_0_i_7 
+       (.I0(din_i[4]),
+        .I1(p_0_in__2[3]),
+        .I2(dout_2_0[1]),
+        .I3(p_0_in__2[2]),
+        .I4(p_0_in__2[1]),
+        .O(\dio_o[0]_INST_0_i_7_n_4 ));
+  LUT6 #(
+    .INIT(64'hFFCCF0AA00CCF0AA)) 
+    \dio_o[0]_INST_0_i_8 
+       (.I0(din_i[2]),
+        .I1(dout_1_reg[0]),
+        .I2(dout_3_reg[0]),
+        .I3(reg_sel_din_2[1]),
+        .I4(reg_sel_din_2[0]),
+        .I5(dout_0_reg[0]),
+        .O(\dio_o[0]_INST_0_i_8_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair31" *) 
   LUT3 #(
-    .INIT(8'h2B)) 
-    \dio_o[2]_INST_0_i_6 
-       (.I0(\dio_o[2]_INST_0_i_13_n_4 ),
-        .I1(weights_0[11]),
-        .I2(\dio_o[2]_INST_0_i_14_n_4 ),
-        .O(\dio_o[2]_INST_0_i_6_n_4 ));
+    .INIT(8'h80)) 
+    \dio_o[0]_INST_0_i_9 
+       (.I0(weights_0[6]),
+        .I1(din_i[2]),
+        .I2(start_i),
+        .O(\dio_o[0]_INST_0_i_9_n_4 ));
+  LUT6 #(
+    .INIT(64'h0000545555555455)) 
+    \dio_o[1]_INST_0 
+       (.I0(p_2_in),
+        .I1(\dio_o[1]_INST_0_i_1_n_4 ),
+        .I2(\dio_o[1]_INST_0_i_2_n_4 ),
+        .I3(\dio_o[1]_INST_0_i_3_n_4 ),
+        .I4(p_0_in__2[3]),
+        .I5(\dio_o[1]_INST_0_i_4_n_4 ),
+        .O(dio_o[1]));
   (* SOFT_HLUTNM = "soft_lutpair10" *) 
   LUT3 #(
     .INIT(8'h08)) 
+    \dio_o[1]_INST_0_i_1 
+       (.I0(dout_1_2[0]),
+        .I1(p_0_in__2[2]),
+        .I2(p_0_in__2[1]),
+        .O(\dio_o[1]_INST_0_i_1_n_4 ));
+  LUT6 #(
+    .INIT(64'h0A22000A22AA0A22)) 
+    \dio_o[1]_INST_0_i_2 
+       (.I0(\dio_o[2]_INST_0_i_1_n_4 ),
+        .I1(\dio_o[1]_INST_0_i_5_n_4 ),
+        .I2(\dio_o[1]_INST_0_i_6_n_4 ),
+        .I3(\dio_o[2]_INST_0_i_6_n_4 ),
+        .I4(\dio_o[2]_INST_0_i_5_n_4 ),
+        .I5(\dio_o[2]_INST_0_i_7_n_4 ),
+        .O(\dio_o[1]_INST_0_i_2_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair14" *) 
+  LUT4 #(
+    .INIT(16'hABFB)) 
+    \dio_o[1]_INST_0_i_3 
+       (.I0(p_0_in__2[2]),
+        .I1(dout_2_reg[1]),
+        .I2(p_0_in__2[1]),
+        .I3(dout_2_1[1]),
+        .O(\dio_o[1]_INST_0_i_3_n_4 ));
+  LUT5 #(
+    .INIT(32'hCC47FF47)) 
+    \dio_o[1]_INST_0_i_4 
+       (.I0(din_i[5]),
+        .I1(p_0_in__2[2]),
+        .I2(dout_2_1[1]),
+        .I3(p_0_in__2[1]),
+        .I4(\dio_o[1]_INST_0_i_7_n_4 ),
+        .O(\dio_o[1]_INST_0_i_4_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair9" *) 
+  LUT5 #(
+    .INIT(32'h7DDBDBBE)) 
+    \dio_o[1]_INST_0_i_5 
+       (.I0(\dio_o[2]_INST_0_i_13_n_4 ),
+        .I1(\dio_o[2]_INST_0_i_12_n_4 ),
+        .I2(\dio_o[2]_INST_0_i_11_n_4 ),
+        .I3(weights_0[10]),
+        .I4(\dio_o[2]_INST_0_i_10_n_4 ),
+        .O(\dio_o[1]_INST_0_i_5_n_4 ));
+  LUT6 #(
+    .INIT(64'h14429556566A1442)) 
+    \dio_o[1]_INST_0_i_6 
+       (.I0(\dio_o[2]_INST_0_i_13_n_4 ),
+        .I1(\dio_o[2]_INST_0_i_10_n_4 ),
+        .I2(weights_0[10]),
+        .I3(\dio_o[2]_INST_0_i_11_n_4 ),
+        .I4(\dio_o[1]_INST_0_i_8_n_4 ),
+        .I5(weights_0[9]),
+        .O(\dio_o[1]_INST_0_i_6_n_4 ));
+  LUT6 #(
+    .INIT(64'hFFCCF0AA00CCF0AA)) 
+    \dio_o[1]_INST_0_i_7 
+       (.I0(din_i[3]),
+        .I1(dout_1_reg[1]),
+        .I2(dout_3_reg[1]),
+        .I3(reg_sel_din_2[1]),
+        .I4(reg_sel_din_2[0]),
+        .I5(dout_0_reg[1]),
+        .O(\dio_o[1]_INST_0_i_7_n_4 ));
+  LUT6 #(
+    .INIT(64'h78878787A5A5A5A5)) 
+    \dio_o[1]_INST_0_i_8 
+       (.I0(weights_0[0]),
+        .I1(din_i[0]),
+        .I2(\dio_o[0]_INST_0_i_10_n_4 ),
+        .I3(weights_0[6]),
+        .I4(din_i[2]),
+        .I5(start_i),
+        .O(\dio_o[1]_INST_0_i_8_n_4 ));
+  LUT6 #(
+    .INIT(64'h0000045555550455)) 
+    \dio_o[2]_INST_0 
+       (.I0(p_2_in),
+        .I1(\dio_o[2]_INST_0_i_1_n_4 ),
+        .I2(\dio_o[2]_INST_0_i_2_n_4 ),
+        .I3(\dio_o[2]_INST_0_i_3_n_4 ),
+        .I4(p_0_in__2[3]),
+        .I5(\dio_o[2]_INST_0_i_4_n_4 ),
+        .O(dio_o[2]));
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \dio_o[2]_INST_0_i_1 
+       (.I0(p_0_in__2[1]),
+        .I1(p_0_in__2[2]),
+        .O(\dio_o[2]_INST_0_i_1_n_4 ));
+  LUT6 #(
+    .INIT(64'h877878783C3C3C3C)) 
+    \dio_o[2]_INST_0_i_10 
+       (.I0(din_i[0]),
+        .I1(weights_0[1]),
+        .I2(\dio_o[2]_INST_0_i_16_n_4 ),
+        .I3(weights_0[4]),
+        .I4(din_i[1]),
+        .I5(start_i),
+        .O(\dio_o[2]_INST_0_i_10_n_4 ));
+  LUT6 #(
+    .INIT(64'hFF80D50080008000)) 
+    \dio_o[2]_INST_0_i_11 
+       (.I0(start_i),
+        .I1(din_i[2]),
+        .I2(weights_0[6]),
+        .I3(\dio_o[0]_INST_0_i_10_n_4 ),
+        .I4(din_i[0]),
+        .I5(weights_0[0]),
+        .O(\dio_o[2]_INST_0_i_11_n_4 ));
+  LUT6 #(
+    .INIT(64'h69669999FFFFFFFF)) 
+    \dio_o[2]_INST_0_i_12 
+       (.I0(\dio_o[0]_INST_0_i_9_n_4 ),
+        .I1(\dio_o[0]_INST_0_i_10_n_4 ),
+        .I2(din_i[0]),
+        .I3(start_i),
+        .I4(weights_0[0]),
+        .I5(weights_0[9]),
+        .O(\dio_o[2]_INST_0_i_12_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair32" *) 
+  LUT3 #(
+    .INIT(8'h96)) 
+    \dio_o[2]_INST_0_i_13 
+       (.I0(\dio_o[2]_INST_0_i_14_n_4 ),
+        .I1(weights_0[11]),
+        .I2(\dio_o[2]_INST_0_i_15_n_4 ),
+        .O(\dio_o[2]_INST_0_i_13_n_4 ));
+  LUT6 #(
+    .INIT(64'h78878787F00FF00F)) 
+    \dio_o[2]_INST_0_i_14 
+       (.I0(weights_0[8]),
+        .I1(din_i[2]),
+        .I2(\dio_o[2]_INST_0_i_9_n_4 ),
+        .I3(weights_0[2]),
+        .I4(din_i[0]),
+        .I5(start_i),
+        .O(\dio_o[2]_INST_0_i_14_n_4 ));
+  LUT6 #(
+    .INIT(64'hFA8A8A8A80000000)) 
+    \dio_o[2]_INST_0_i_15 
+       (.I0(weights_0[1]),
+        .I1(din_i[0]),
+        .I2(start_i),
+        .I3(din_i[1]),
+        .I4(weights_0[4]),
+        .I5(\dio_o[2]_INST_0_i_16_n_4 ),
+        .O(\dio_o[2]_INST_0_i_15_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair31" *) 
+  LUT3 #(
+    .INIT(8'h80)) 
+    \dio_o[2]_INST_0_i_16 
+       (.I0(weights_0[7]),
+        .I1(din_i[2]),
+        .I2(start_i),
+        .O(\dio_o[2]_INST_0_i_16_n_4 ));
+  LUT3 #(
+    .INIT(8'hD4)) 
+    \dio_o[2]_INST_0_i_2 
+       (.I0(\dio_o[2]_INST_0_i_5_n_4 ),
+        .I1(\dio_o[2]_INST_0_i_6_n_4 ),
+        .I2(\dio_o[2]_INST_0_i_7_n_4 ),
+        .O(\dio_o[2]_INST_0_i_2_n_4 ));
+  LUT5 #(
+    .INIT(32'hF053FF53)) 
+    \dio_o[2]_INST_0_i_3 
+       (.I0(dout_2_2[1]),
+        .I1(dout_2_reg[2]),
+        .I2(p_0_in__2[1]),
+        .I3(p_0_in__2[2]),
+        .I4(dout_1_2[1]),
+        .O(\dio_o[2]_INST_0_i_3_n_4 ));
+  LUT5 #(
+    .INIT(32'hFC44FC77)) 
+    \dio_o[2]_INST_0_i_4 
+       (.I0(data0__2),
+        .I1(p_0_in__2[2]),
+        .I2(\dio_o[2]_INST_0_i_8_n_4 ),
+        .I3(p_0_in__2[1]),
+        .I4(dout_2_2[1]),
+        .O(\dio_o[2]_INST_0_i_4_n_4 ));
+  LUT6 #(
+    .INIT(64'h00707F7F7FFFFFFF)) 
+    \dio_o[2]_INST_0_i_5 
+       (.I0(din_i[2]),
+        .I1(weights_0[8]),
+        .I2(start_i),
+        .I3(din_i[0]),
+        .I4(weights_0[2]),
+        .I5(\dio_o[2]_INST_0_i_9_n_4 ),
+        .O(\dio_o[2]_INST_0_i_5_n_4 ));
+  LUT5 #(
+    .INIT(32'hFF7F1701)) 
+    \dio_o[2]_INST_0_i_6 
+       (.I0(\dio_o[2]_INST_0_i_10_n_4 ),
+        .I1(weights_0[10]),
+        .I2(\dio_o[2]_INST_0_i_11_n_4 ),
+        .I3(\dio_o[2]_INST_0_i_12_n_4 ),
+        .I4(\dio_o[2]_INST_0_i_13_n_4 ),
+        .O(\dio_o[2]_INST_0_i_6_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair32" *) 
+  LUT3 #(
+    .INIT(8'h2B)) 
+    \dio_o[2]_INST_0_i_7 
+       (.I0(weights_0[11]),
+        .I1(\dio_o[2]_INST_0_i_14_n_4 ),
+        .I2(\dio_o[2]_INST_0_i_15_n_4 ),
+        .O(\dio_o[2]_INST_0_i_7_n_4 ));
+  LUT6 #(
+    .INIT(64'h00330F55FF330F55)) 
     \dio_o[2]_INST_0_i_8 
+       (.I0(din_i[4]),
+        .I1(dout_1_reg[2]),
+        .I2(dout_3_reg[2]),
+        .I3(reg_sel_din_2[1]),
+        .I4(reg_sel_din_2[0]),
+        .I5(dout_0_reg[2]),
+        .O(\dio_o[2]_INST_0_i_8_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair34" *) 
+  LUT3 #(
+    .INIT(8'h80)) 
+    \dio_o[2]_INST_0_i_9 
        (.I0(weights_0[5]),
         .I1(din_i[1]),
-        .I2(\dout_o[3]_INST_0_i_1_n_4 ),
-        .O(\dio_o[2]_INST_0_i_8_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair6" *) 
+        .I2(start_i),
+        .O(\dio_o[2]_INST_0_i_9_n_4 ));
+  LUT6 #(
+    .INIT(64'h1515011514000000)) 
+    \dio_o[3]_INST_0 
+       (.I0(p_2_in),
+        .I1(p_0_in__2[2]),
+        .I2(p_0_in__2[1]),
+        .I3(p_0_in__2[3]),
+        .I4(start_i),
+        .I5(data0__2),
+        .O(dio_o[3]));
+  LUT6 #(
+    .INIT(64'h4444444444545554)) 
+    \dio_o[4]_INST_0 
+       (.I0(p_2_in),
+        .I1(\dio_o[4]_INST_0_i_1_n_4 ),
+        .I2(dout_1_1[1]),
+        .I3(p_0_in__2[1]),
+        .I4(\dio_o[4]_INST_0_i_2_n_4 ),
+        .I5(\dio_o[4]_INST_0_i_3_n_4 ),
+        .O(dio_o[4]));
+  LUT6 #(
+    .INIT(64'h0000000055F0F0CC)) 
+    \dio_o[4]_INST_0_i_1 
+       (.I0(\dio_o[4]_INST_0_i_4_n_4 ),
+        .I1(dout_3_reg[0]),
+        .I2(dout_3_0[1]),
+        .I3(p_0_in__2[1]),
+        .I4(p_0_in__2[3]),
+        .I5(p_0_in__2[2]),
+        .O(\dio_o[4]_INST_0_i_1_n_4 ));
+  LUT6 #(
+    .INIT(64'h00007171617171F7)) 
+    \dio_o[4]_INST_0_i_2 
+       (.I0(\dio_o[6]_INST_0_i_4_n_4 ),
+        .I1(\dio_o[6]_INST_0_i_5_n_4 ),
+        .I2(\dio_o[6]_INST_0_i_6_n_4 ),
+        .I3(\dio_o[5]_INST_0_i_6_n_4 ),
+        .I4(\dio_o[5]_INST_0_i_7_n_4 ),
+        .I5(\dio_o[5]_INST_0_i_5_n_4 ),
+        .O(\dio_o[4]_INST_0_i_2_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
   LUT2 #(
-    .INIT(4'h2)) 
+    .INIT(4'hB)) 
     \dio_o[4]_INST_0_i_3 
-       (.I0(p_0_in__2[2]),
-        .I1(p_0_in__2[3]),
+       (.I0(p_0_in__2[3]),
+        .I1(p_0_in__2[2]),
         .O(\dio_o[4]_INST_0_i_3_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair55" *) 
+  LUT6 #(
+    .INIT(64'h00330F55FF330F55)) 
+    \dio_o[4]_INST_0_i_4 
+       (.I0(din_i[3]),
+        .I1(dout_2_reg[0]),
+        .I2(dout_0_reg[0]),
+        .I3(reg_sel_din_3[1]),
+        .I4(reg_sel_din_3[0]),
+        .I5(dout_1_reg[0]),
+        .O(\dio_o[4]_INST_0_i_4_n_4 ));
+  LUT6 #(
+    .INIT(64'h0000545555555455)) 
+    \dio_o[5]_INST_0 
+       (.I0(p_2_in),
+        .I1(\dio_o[5]_INST_0_i_1_n_4 ),
+        .I2(\dio_o[5]_INST_0_i_2_n_4 ),
+        .I3(\dio_o[5]_INST_0_i_3_n_4 ),
+        .I4(p_0_in__2[3]),
+        .I5(\dio_o[5]_INST_0_i_4_n_4 ),
+        .O(dio_o[5]));
+  LUT6 #(
+    .INIT(64'hF80000000000F800)) 
+    \dio_o[5]_INST_0_i_1 
+       (.I0(\dio_o[5]_INST_0_i_5_n_4 ),
+        .I1(\dio_o[5]_INST_0_i_6_n_4 ),
+        .I2(\dio_o[5]_INST_0_i_7_n_4 ),
+        .I3(\dio_o[2]_INST_0_i_1_n_4 ),
+        .I4(\dio_o[6]_INST_0_i_6_n_4 ),
+        .I5(\dio_o[5]_INST_0_i_8_n_4 ),
+        .O(\dio_o[5]_INST_0_i_1_n_4 ));
+  LUT6 #(
+    .INIT(64'h00330F55FF330F55)) 
+    \dio_o[5]_INST_0_i_10 
+       (.I0(din_i[4]),
+        .I1(dout_2_reg[1]),
+        .I2(dout_0_reg[1]),
+        .I3(reg_sel_din_3[1]),
+        .I4(reg_sel_din_3[0]),
+        .I5(dout_1_reg[1]),
+        .O(\dio_o[5]_INST_0_i_10_n_4 ));
+  LUT6 #(
+    .INIT(64'h9A65659A659A659A)) 
+    \dio_o[5]_INST_0_i_11 
+       (.I0(weights_1[10]),
+        .I1(din_1_int_dr[2]),
+        .I2(weights_1[4]),
+        .I3(\dio_o[6]_INST_0_i_15_n_4 ),
+        .I4(\dout_o[4]_INST_0_i_10_n_4 ),
+        .I5(weights_1_int_dr[3]),
+        .O(\dio_o[5]_INST_0_i_11_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair37" *) 
   LUT2 #(
     .INIT(4'h2)) 
-    \dio_o[5]_INST_0_i_10 
+    \dio_o[5]_INST_0_i_12 
        (.I0(weights_1[3]),
         .I1(din_1_int_dr[2]),
-        .O(\dio_o[5]_INST_0_i_10_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair25" *) 
+        .O(\dio_o[5]_INST_0_i_12_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair28" *) 
   LUT3 #(
-    .INIT(8'h02)) 
-    \dio_o[5]_INST_0_i_11 
+    .INIT(8'h08)) 
+    \dio_o[5]_INST_0_i_13 
        (.I0(weights_1[6]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
-        .I2(\dout_o[6]_INST_0_i_7_n_4 ),
-        .O(\dio_o[5]_INST_0_i_11_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+        .I1(start_i),
+        .I2(\dout_o[6]_INST_0_i_4_n_4 ),
+        .O(\dio_o[5]_INST_0_i_13_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair10" *) 
+  LUT5 #(
+    .INIT(32'h0FCA00CA)) 
+    \dio_o[5]_INST_0_i_2 
+       (.I0(dout_3_reg[1]),
+        .I1(dout_3_1[1]),
+        .I2(p_0_in__2[1]),
+        .I3(p_0_in__2[2]),
+        .I4(dout_1_2[0]),
+        .O(\dio_o[5]_INST_0_i_2_n_4 ));
+  LUT6 #(
+    .INIT(64'h7F77FF7FFF7FFFFF)) 
+    \dio_o[5]_INST_0_i_3 
+       (.I0(p_0_in__2[1]),
+        .I1(p_0_in__2[2]),
+        .I2(\dio_o[5]_INST_0_i_9_n_4 ),
+        .I3(\dio_o[6]_INST_0_i_6_n_4 ),
+        .I4(\dio_o[6]_INST_0_i_5_n_4 ),
+        .I5(\dio_o[6]_INST_0_i_4_n_4 ),
+        .O(\dio_o[5]_INST_0_i_3_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT5 #(
+    .INIT(32'hFFCC4747)) 
+    \dio_o[5]_INST_0_i_4 
+       (.I0(start_i),
+        .I1(p_0_in__2[2]),
+        .I2(dout_3_1[1]),
+        .I3(\dio_o[5]_INST_0_i_10_n_4 ),
+        .I4(p_0_in__2[1]),
+        .O(\dio_o[5]_INST_0_i_4_n_4 ));
+  LUT6 #(
+    .INIT(64'h9555566656666AAA)) 
+    \dio_o[5]_INST_0_i_5 
+       (.I0(\dio_o[5]_INST_0_i_11_n_4 ),
+        .I1(weights_1[9]),
+        .I2(weights_1_int_dr[1]),
+        .I3(\dout_o[4]_INST_0_i_10_n_4 ),
+        .I4(\dio_o[5]_INST_0_i_12_n_4 ),
+        .I5(\dio_o[5]_INST_0_i_13_n_4 ),
+        .O(\dio_o[5]_INST_0_i_5_n_4 ));
+  LUT6 #(
+    .INIT(64'h9699696669666966)) 
+    \dio_o[5]_INST_0_i_6 
+       (.I0(weights_1[9]),
+        .I1(\dio_o[5]_INST_0_i_13_n_4 ),
+        .I2(din_1_int_dr[2]),
+        .I3(weights_1[3]),
+        .I4(\dout_o[4]_INST_0_i_10_n_4 ),
+        .I5(weights_1_int_dr[1]),
+        .O(\dio_o[5]_INST_0_i_6_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair6" *) 
   LUT5 #(
     .INIT(32'h2C32D3CD)) 
-    \dio_o[5]_INST_0_i_6 
-       (.I0(\dio_o[6]_INST_0_i_8_n_4 ),
-        .I1(top_nenet_net_105),
-        .I2(\dio_o[6]_INST_0_i_10_n_4 ),
+    \dio_o[5]_INST_0_i_7 
+       (.I0(\dio_o[6]_INST_0_i_11_n_4 ),
+        .I1(\dio_o[6]_INST_0_i_12_n_4 ),
+        .I2(\dio_o[6]_INST_0_i_13_n_4 ),
         .I3(weights_1[10]),
-        .I4(top_nenet_net_107),
-        .O(\dio_o[5]_INST_0_i_6_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair26" *) 
-  LUT3 #(
-    .INIT(8'h02)) 
-    \dio_o[6]_INST_0_i_14 
-       (.I0(weights_1[7]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
-        .I2(\dout_o[6]_INST_0_i_7_n_4 ),
-        .O(\dio_o[6]_INST_0_i_14_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair24" *) 
-  LUT3 #(
-    .INIT(8'hA8)) 
-    \dio_o[6]_INST_0_i_15 
-       (.I0(weights_1[4]),
-        .I1(\dout_o[5]_INST_0_i_7_n_4 ),
-        .I2(\dout_o[7]_INST_0_i_1_n_4 ),
-        .O(\dio_o[6]_INST_0_i_15_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair23" *) 
-  LUT3 #(
-    .INIT(8'h02)) 
-    \dio_o[6]_INST_0_i_16 
-       (.I0(weights_1[1]),
-        .I1(\dout_o[4]_INST_0_i_10_n_4 ),
-        .I2(\dout_o[7]_INST_0_i_1_n_4 ),
-        .O(\dio_o[6]_INST_0_i_16_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair37" *) 
-  LUT3 #(
-    .INIT(8'hEF)) 
-    \dio_o[6]_INST_0_i_17 
-       (.I0(\dout_o[7]_INST_0_i_1_n_4 ),
-        .I1(\dout_o[6]_INST_0_i_7_n_4 ),
-        .I2(weights_1[8]),
-        .O(\dio_o[6]_INST_0_i_17_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+        .I4(\dio_o[6]_INST_0_i_14_n_4 ),
+        .O(\dio_o[5]_INST_0_i_7_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair12" *) 
+  LUT4 #(
+    .INIT(16'h4DB2)) 
+    \dio_o[5]_INST_0_i_8 
+       (.I0(\dio_o[6]_INST_0_i_9_n_4 ),
+        .I1(weights_1[11]),
+        .I2(\dio_o[6]_INST_0_i_8_n_4 ),
+        .I3(\dio_o[6]_INST_0_i_5_n_4 ),
+        .O(\dio_o[5]_INST_0_i_8_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair6" *) 
   LUT5 #(
-    .INIT(32'hFBF40404)) 
-    \dio_o[6]_INST_0_i_18 
+    .INIT(32'h2012C10C)) 
+    \dio_o[5]_INST_0_i_9 
+       (.I0(\dio_o[6]_INST_0_i_11_n_4 ),
+        .I1(\dio_o[6]_INST_0_i_12_n_4 ),
+        .I2(\dio_o[6]_INST_0_i_13_n_4 ),
+        .I3(weights_1[10]),
+        .I4(\dio_o[6]_INST_0_i_14_n_4 ),
+        .O(\dio_o[5]_INST_0_i_9_n_4 ));
+  LUT5 #(
+    .INIT(32'h00455545)) 
+    \dio_o[6]_INST_0 
+       (.I0(p_2_in),
+        .I1(\dio_o[6]_INST_0_i_1_n_4 ),
+        .I2(\dio_o[6]_INST_0_i_2_n_4 ),
+        .I3(p_0_in__2[3]),
+        .I4(\dio_o[6]_INST_0_i_3_n_4 ),
+        .O(dio_o[6]));
+  LUT5 #(
+    .INIT(32'h0AFC0A0C)) 
+    \dio_o[6]_INST_0_i_1 
+       (.I0(dout_3_2[1]),
+        .I1(dout_3_reg[2]),
+        .I2(p_0_in__2[2]),
+        .I3(p_0_in__2[1]),
+        .I4(dout_1_2[1]),
+        .O(\dio_o[6]_INST_0_i_1_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+  LUT3 #(
+    .INIT(8'h80)) 
+    \dio_o[6]_INST_0_i_10 
        (.I0(\dout_o[4]_INST_0_i_10_n_4 ),
         .I1(weights_1[2]),
-        .I2(\dout_o[7]_INST_0_i_1_n_4 ),
+        .I2(start_i),
+        .O(\dio_o[6]_INST_0_i_10_n_4 ));
+  LUT6 #(
+    .INIT(64'h151500157F7F157F)) 
+    \dio_o[6]_INST_0_i_11 
+       (.I0(weights_1[9]),
+        .I1(weights_1_int_dr[1]),
+        .I2(\dout_o[4]_INST_0_i_10_n_4 ),
+        .I3(weights_1[3]),
+        .I4(din_1_int_dr[2]),
+        .I5(\dio_o[5]_INST_0_i_13_n_4 ),
+        .O(\dio_o[6]_INST_0_i_11_n_4 ));
+  LUT6 #(
+    .INIT(64'h0000800000000000)) 
+    \dio_o[6]_INST_0_i_12 
+       (.I0(weights_1[9]),
+        .I1(weights_1_int_dr[1]),
+        .I2(\dout_o[4]_INST_0_i_10_n_4 ),
+        .I3(weights_1[3]),
+        .I4(din_1_int_dr[2]),
+        .I5(\dio_o[5]_INST_0_i_13_n_4 ),
+        .O(\dio_o[6]_INST_0_i_12_n_4 ));
+  LUT6 #(
+    .INIT(64'h807F807F7F80807F)) 
+    \dio_o[6]_INST_0_i_13 
+       (.I0(start_i),
+        .I1(weights_1[1]),
+        .I2(\dout_o[4]_INST_0_i_10_n_4 ),
+        .I3(\dio_o[6]_INST_0_i_15_n_4 ),
+        .I4(weights_1[4]),
+        .I5(din_1_int_dr[2]),
+        .O(\dio_o[6]_INST_0_i_13_n_4 ));
+  LUT6 #(
+    .INIT(64'hD42B2BD42BD4D42B)) 
+    \dio_o[6]_INST_0_i_14 
+       (.I0(\dio_o[6]_INST_0_i_16_n_4 ),
+        .I1(\dio_o[6]_INST_0_i_15_n_4 ),
+        .I2(\dio_o[6]_INST_0_i_17_n_4 ),
+        .I3(\dio_o[6]_INST_0_i_18_n_4 ),
+        .I4(\dio_o[6]_INST_0_i_19_n_4 ),
+        .I5(weights_1[11]),
+        .O(\dio_o[6]_INST_0_i_14_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair29" *) 
+  LUT3 #(
+    .INIT(8'h08)) 
+    \dio_o[6]_INST_0_i_15 
+       (.I0(weights_1[7]),
+        .I1(start_i),
+        .I2(\dout_o[6]_INST_0_i_4_n_4 ),
+        .O(\dio_o[6]_INST_0_i_15_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair26" *) 
+  LUT3 #(
+    .INIT(8'h7F)) 
+    \dio_o[6]_INST_0_i_16 
+       (.I0(\dout_o[4]_INST_0_i_10_n_4 ),
+        .I1(weights_1[1]),
+        .I2(start_i),
+        .O(\dio_o[6]_INST_0_i_16_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair27" *) 
+  LUT3 #(
+    .INIT(8'h8A)) 
+    \dio_o[6]_INST_0_i_17 
+       (.I0(weights_1[4]),
+        .I1(\dout_o[5]_INST_0_i_7_n_4 ),
+        .I2(start_i),
+        .O(\dio_o[6]_INST_0_i_17_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair30" *) 
+  LUT3 #(
+    .INIT(8'hBF)) 
+    \dio_o[6]_INST_0_i_18 
+       (.I0(\dout_o[6]_INST_0_i_4_n_4 ),
+        .I1(weights_1[8]),
+        .I2(start_i),
+        .O(\dio_o[6]_INST_0_i_18_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+  LUT5 #(
+    .INIT(32'h7F8F8080)) 
+    \dio_o[6]_INST_0_i_19 
+       (.I0(weights_1[2]),
+        .I1(\dout_o[4]_INST_0_i_10_n_4 ),
+        .I2(start_i),
         .I3(\dout_o[5]_INST_0_i_7_n_4 ),
         .I4(weights_1[5]),
-        .O(\dio_o[6]_INST_0_i_18_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+        .O(\dio_o[6]_INST_0_i_19_n_4 ));
   LUT5 #(
-    .INIT(32'hDCFD00C0)) 
+    .INIT(32'h71FFFFFF)) 
+    \dio_o[6]_INST_0_i_2 
+       (.I0(\dio_o[6]_INST_0_i_4_n_4 ),
+        .I1(\dio_o[6]_INST_0_i_5_n_4 ),
+        .I2(\dio_o[6]_INST_0_i_6_n_4 ),
+        .I3(p_0_in__2[2]),
+        .I4(p_0_in__2[1]),
+        .O(\dio_o[6]_INST_0_i_2_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  LUT5 #(
+    .INIT(32'hCF44CF77)) 
+    \dio_o[6]_INST_0_i_3 
+       (.I0(data0__1),
+        .I1(p_0_in__2[2]),
+        .I2(\dio_o[6]_INST_0_i_7_n_4 ),
+        .I3(p_0_in__2[1]),
+        .I4(dout_3_2[1]),
+        .O(\dio_o[6]_INST_0_i_3_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair12" *) 
+  LUT3 #(
+    .INIT(8'hB2)) 
     \dio_o[6]_INST_0_i_4 
        (.I0(\dio_o[6]_INST_0_i_8_n_4 ),
-        .I1(top_nenet_net_105),
-        .I2(weights_1[10]),
-        .I3(\dio_o[6]_INST_0_i_10_n_4 ),
-        .I4(top_nenet_net_107),
+        .I1(weights_1[11]),
+        .I2(\dio_o[6]_INST_0_i_9_n_4 ),
         .O(\dio_o[6]_INST_0_i_4_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair22" *) 
-  LUT3 #(
-    .INIT(8'h8E)) 
+  LUT6 #(
+    .INIT(64'hBFFF00BFBFFFBFFF)) 
+    \dio_o[6]_INST_0_i_5 
+       (.I0(\dout_o[6]_INST_0_i_4_n_4 ),
+        .I1(weights_1[8]),
+        .I2(start_i),
+        .I3(\dio_o[6]_INST_0_i_10_n_4 ),
+        .I4(din_1_int_dr[2]),
+        .I5(weights_1[5]),
+        .O(\dio_o[6]_INST_0_i_5_n_4 ));
+  LUT5 #(
+    .INIT(32'h2302FF3F)) 
     \dio_o[6]_INST_0_i_6 
-       (.I0(\dio_o[6]_INST_0_i_12_n_4 ),
-        .I1(\dio_o[6]_INST_0_i_13_n_4 ),
-        .I2(weights_1[11]),
+       (.I0(\dio_o[6]_INST_0_i_11_n_4 ),
+        .I1(\dio_o[6]_INST_0_i_12_n_4 ),
+        .I2(weights_1[10]),
+        .I3(\dio_o[6]_INST_0_i_13_n_4 ),
+        .I4(\dio_o[6]_INST_0_i_14_n_4 ),
         .O(\dio_o[6]_INST_0_i_6_n_4 ));
+  LUT6 #(
+    .INIT(64'hCCAAFFF0CCAA00F0)) 
+    \dio_o[6]_INST_0_i_7 
+       (.I0(dout_0_reg[2]),
+        .I1(dout_1_reg[2]),
+        .I2(din_i[5]),
+        .I3(reg_sel_din_3[0]),
+        .I4(reg_sel_din_3[1]),
+        .I5(dout_2_reg[2]),
+        .O(\dio_o[6]_INST_0_i_7_n_4 ));
+  LUT6 #(
+    .INIT(64'hF440404040404040)) 
+    \dio_o[6]_INST_0_i_8 
+       (.I0(din_1_int_dr[2]),
+        .I1(weights_1[4]),
+        .I2(\dio_o[6]_INST_0_i_15_n_4 ),
+        .I3(\dout_o[4]_INST_0_i_10_n_4 ),
+        .I4(weights_1[1]),
+        .I5(start_i),
+        .O(\dio_o[6]_INST_0_i_8_n_4 ));
+  LUT6 #(
+    .INIT(64'h0808F708F7F708F7)) 
+    \dio_o[6]_INST_0_i_9 
+       (.I0(start_i),
+        .I1(weights_1[8]),
+        .I2(\dout_o[6]_INST_0_i_4_n_4 ),
+        .I3(weights_1[5]),
+        .I4(din_1_int_dr[2]),
+        .I5(\dio_o[6]_INST_0_i_10_n_4 ),
+        .O(\dio_o[6]_INST_0_i_9_n_4 ));
+  LUT6 #(
+    .INIT(64'h000000000EEA022A)) 
+    \dio_o[7]_INST_0 
+       (.I0(data0__1),
+        .I1(p_0_in__2[3]),
+        .I2(p_0_in__2[2]),
+        .I3(p_0_in__2[1]),
+        .I4(start_i),
+        .I5(p_2_in),
+        .O(dio_o[7]));
   FDCE \dout_0_reg_reg[0] 
-       (.C(done_0_int),
+       (.C(data0__0),
         .CE(\<const1> ),
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(dout_0_0),
+        .D(dout_0_0[1]),
         .Q(dout_0_reg[0]));
   FDCE \dout_0_reg_reg[1] 
-       (.C(done_0_int),
+       (.C(data0__0),
         .CE(\<const1> ),
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(dout_0_1),
+        .D(dout_0_1[1]),
         .Q(dout_0_reg[1]));
   FDCE \dout_0_reg_reg[2] 
-       (.C(done_0_int),
+       (.C(data0__0),
         .CE(\<const1> ),
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(dout_0_2),
+        .D(dout_0_2[1]),
         .Q(dout_0_reg[2]));
   FDCE \dout_1_reg_reg[0] 
-       (.C(done_1_int),
+       (.C(data0),
         .CE(\<const1> ),
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(dout_1_0),
+        .D(dout_1_0[1]),
         .Q(dout_1_reg[0]));
   FDCE \dout_1_reg_reg[1] 
-       (.C(done_1_int),
+       (.C(data0),
         .CE(\<const1> ),
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(dout_1_1),
+        .D(dout_1_1[1]),
         .Q(dout_1_reg[1]));
   FDCE \dout_1_reg_reg[2] 
-       (.C(done_1_int),
+       (.C(data0),
         .CE(\<const1> ),
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(dout_1_2),
+        .D(dout_1_2[1]),
         .Q(dout_1_reg[2]));
   FDCE \dout_2_reg_reg[0] 
-       (.C(done_2_int),
+       (.C(data0__2),
         .CE(\<const1> ),
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(dout_2_0),
+        .D(dout_2_0[1]),
         .Q(dout_2_reg[0]));
   FDCE \dout_2_reg_reg[1] 
-       (.C(done_2_int),
+       (.C(data0__2),
         .CE(\<const1> ),
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(dout_2_1),
+        .D(dout_2_1[1]),
         .Q(dout_2_reg[1]));
   FDCE \dout_2_reg_reg[2] 
-       (.C(done_2_int),
+       (.C(data0__2),
         .CE(\<const1> ),
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(dout_2_2),
+        .D(dout_2_2[1]),
         .Q(dout_2_reg[2]));
   FDCE \dout_3_reg_reg[0] 
-       (.C(done_3_int),
+       (.C(data0__1),
         .CE(\<const1> ),
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(dout_3_0),
+        .D(dout_3_0[1]),
         .Q(dout_3_reg[0]));
   FDCE \dout_3_reg_reg[1] 
-       (.C(done_3_int),
+       (.C(data0__1),
         .CE(\<const1> ),
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(dout_3_1),
+        .D(dout_3_1[1]),
         .Q(dout_3_reg[1]));
   FDCE \dout_3_reg_reg[2] 
-       (.C(done_3_int),
+       (.C(data0__1),
         .CE(\<const1> ),
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(dout_3_2),
+        .D(dout_3_2[1]),
         .Q(dout_3_reg[2]));
-  (* SOFT_HLUTNM = "soft_lutpair72" *) 
+  LUT6 #(
+    .INIT(64'h0000000060FF71FF)) 
+    \dout_o[0]_INST_0 
+       (.I0(p_0_in__2[1]),
+        .I1(p_0_in__2[2]),
+        .I2(din_i[0]),
+        .I3(p_0_in__2[3]),
+        .I4(\dout_o[0]_INST_0_i_1_n_4 ),
+        .I5(\dout_o[0]_INST_0_i_2_n_4 ),
+        .O(dout_o[0]));
+  LUT6 #(
+    .INIT(64'h171617007F171700)) 
+    \dout_o[0]_INST_0_i_1 
+       (.I0(\dout_o[2]_INST_0_i_6_n_4 ),
+        .I1(\dout_o[2]_INST_0_i_5_n_4 ),
+        .I2(\dout_o[2]_INST_0_i_4_n_4 ),
+        .I3(\dout_o[1]_INST_0_i_7_n_4 ),
+        .I4(\dout_o[1]_INST_0_i_6_n_4 ),
+        .I5(\dout_o[0]_INST_0_i_3_n_4 ),
+        .O(\dout_o[0]_INST_0_i_1_n_4 ));
   LUT2 #(
     .INIT(4'hE)) 
     \dout_o[0]_INST_0_i_2 
        (.I0(p_2_in),
-        .I1(\dout_o[0]_INST_0_i_3_n_4 ),
+        .I1(\dout_o[0]_INST_0_i_4_n_4 ),
         .O(\dout_o[0]_INST_0_i_2_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair72" *) 
+  LUT6 #(
+    .INIT(64'h6966969969666966)) 
+    \dout_o[0]_INST_0_i_3 
+       (.I0(weights_2[9]),
+        .I1(\dout_o[1]_INST_0_i_10_n_4 ),
+        .I2(din_2_int_dr[2]),
+        .I3(weights_2[3]),
+        .I4(din_2_int_dr[0]),
+        .I5(weights_2[0]),
+        .O(\dout_o[0]_INST_0_i_3_n_4 ));
+  LUT6 #(
+    .INIT(64'h0000015155550151)) 
+    \dout_o[0]_INST_0_i_4 
+       (.I0(p_0_in__2[3]),
+        .I1(dout_0_reg[0]),
+        .I2(p_0_in__2[2]),
+        .I3(dout_0_0[0]),
+        .I4(p_0_in__2[1]),
+        .I5(dout_0_0[1]),
+        .O(\dout_o[0]_INST_0_i_4_n_4 ));
+  LUT6 #(
+    .INIT(64'h000000000000FFF8)) 
+    \dout_o[1]_INST_0 
+       (.I0(\dout_o[1]_INST_0_i_1_n_4 ),
+        .I1(\dout_o[1]_INST_0_i_2_n_4 ),
+        .I2(\dout_o[1]_INST_0_i_3_n_4 ),
+        .I3(\dout_o[1]_INST_0_i_4_n_4 ),
+        .I4(\dout_o[1]_INST_0_i_5_n_4 ),
+        .I5(p_2_in),
+        .O(dout_o[1]));
   LUT2 #(
-    .INIT(4'hE)) 
-    \dout_o[1]_INST_0_i_2 
-       (.I0(p_2_in),
-        .I1(\dout_o[1]_INST_0_i_6_n_4 ),
-        .O(\dout_o[1]_INST_0_i_2_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
-  LUT5 #(
-    .INIT(32'h244DDBB2)) 
-    \dout_o[1]_INST_0_i_4 
-       (.I0(top_nenet_net_108),
-        .I1(\dout_o[2]_INST_0_i_7_n_4 ),
-        .I2(weights_2[10]),
-        .I3(top_nenet_net_110),
-        .I4(top_nenet_net_111),
-        .O(\dout_o[1]_INST_0_i_4_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair20" *) 
+    .INIT(4'h1)) 
+    \dout_o[1]_INST_0_i_1 
+       (.I0(\dout_o[1]_INST_0_i_6_n_4 ),
+        .I1(\dout_o[1]_INST_0_i_7_n_4 ),
+        .O(\dout_o[1]_INST_0_i_1_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair23" *) 
   LUT3 #(
-    .INIT(8'h02)) 
-    \dout_o[1]_INST_0_i_7 
+    .INIT(8'h08)) 
+    \dout_o[1]_INST_0_i_10 
        (.I0(weights_2[6]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .I2(\dio_o[2]_INST_0_i_7_n_4 ),
-        .O(\dout_o[1]_INST_0_i_7_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair47" *) 
+        .I1(start_i),
+        .I2(\dio_o[2]_INST_0_i_8_n_4 ),
+        .O(\dout_o[1]_INST_0_i_10_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair36" *) 
   LUT2 #(
     .INIT(4'h2)) 
-    \dout_o[1]_INST_0_i_9 
+    \dout_o[1]_INST_0_i_11 
        (.I0(weights_2[3]),
-        .I1(curr_c_i_1__1248_i_1_n_4),
+        .I1(din_2_int_dr[2]),
+        .O(\dout_o[1]_INST_0_i_11_n_4 ));
+  LUT6 #(
+    .INIT(64'hDD2DDD2D22D2DD2D)) 
+    \dout_o[1]_INST_0_i_12 
+       (.I0(weights_2[0]),
+        .I1(din_2_int_dr[0]),
+        .I2(weights_2[3]),
+        .I3(din_2_int_dr[2]),
+        .I4(weights_2_int_dr[13]),
+        .I5(\dio_o[2]_INST_0_i_8_n_4 ),
+        .O(\dout_o[1]_INST_0_i_12_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+  LUT5 #(
+    .INIT(32'h11101000)) 
+    \dout_o[1]_INST_0_i_2 
+       (.I0(p_0_in__2[2]),
+        .I1(p_0_in__2[1]),
+        .I2(\dout_o[2]_INST_0_i_6_n_4 ),
+        .I3(\dout_o[2]_INST_0_i_5_n_4 ),
+        .I4(\dout_o[2]_INST_0_i_4_n_4 ),
+        .O(\dout_o[1]_INST_0_i_2_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair13" *) 
+  LUT4 #(
+    .INIT(16'h60FF)) 
+    \dout_o[1]_INST_0_i_3 
+       (.I0(p_0_in__2[1]),
+        .I1(p_0_in__2[2]),
+        .I2(din_i[1]),
+        .I3(p_0_in__2[3]),
+        .O(\dout_o[1]_INST_0_i_3_n_4 ));
+  LUT6 #(
+    .INIT(64'h0200000002010102)) 
+    \dout_o[1]_INST_0_i_4 
+       (.I0(\dout_o[2]_INST_0_i_4_n_4 ),
+        .I1(p_0_in__2[1]),
+        .I2(p_0_in__2[2]),
+        .I3(\dout_o[2]_INST_0_i_5_n_4 ),
+        .I4(\dout_o[2]_INST_0_i_6_n_4 ),
+        .I5(\dout_o[1]_INST_0_i_8_n_4 ),
+        .O(\dout_o[1]_INST_0_i_4_n_4 ));
+  LUT6 #(
+    .INIT(64'h1100110511551105)) 
+    \dout_o[1]_INST_0_i_5 
+       (.I0(p_0_in__2[3]),
+        .I1(dout_0_1[1]),
+        .I2(dout_0_reg[1]),
+        .I3(p_0_in__2[1]),
+        .I4(p_0_in__2[2]),
+        .I5(dout_0_0[1]),
+        .O(\dout_o[1]_INST_0_i_5_n_4 ));
+  LUT6 #(
+    .INIT(64'hA96AA9A995A99595)) 
+    \dout_o[1]_INST_0_i_6 
+       (.I0(\dout_o[1]_INST_0_i_9_n_4 ),
+        .I1(\dout_o[1]_INST_0_i_10_n_4 ),
+        .I2(\dout_o[1]_INST_0_i_11_n_4 ),
+        .I3(din_2_int_dr[0]),
+        .I4(weights_2[0]),
+        .I5(weights_2[9]),
+        .O(\dout_o[1]_INST_0_i_6_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  LUT5 #(
+    .INIT(32'hBD2B42D4)) 
+    \dout_o[1]_INST_0_i_7 
+       (.I0(\dout_o[2]_INST_0_i_8_n_4 ),
+        .I1(\dout_o[2]_INST_0_i_7_n_4 ),
+        .I2(\dout_o[2]_INST_0_i_9_n_4 ),
+        .I3(weights_2[10]),
+        .I4(\dout_o[2]_INST_0_i_10_n_4 ),
+        .O(\dout_o[1]_INST_0_i_7_n_4 ));
+  LUT6 #(
+    .INIT(64'h829AA68218599A18)) 
+    \dout_o[1]_INST_0_i_8 
+       (.I0(\dout_o[2]_INST_0_i_10_n_4 ),
+        .I1(weights_2[10]),
+        .I2(\dout_o[2]_INST_0_i_9_n_4 ),
+        .I3(weights_2[9]),
+        .I4(\dout_o[1]_INST_0_i_12_n_4 ),
+        .I5(\dout_o[2]_INST_0_i_8_n_4 ),
+        .O(\dout_o[1]_INST_0_i_8_n_4 ));
+  LUT6 #(
+    .INIT(64'h659A9A65659A659A)) 
+    \dout_o[1]_INST_0_i_9 
+       (.I0(weights_2[10]),
+        .I1(din_2_int_dr[2]),
+        .I2(weights_2[4]),
+        .I3(\dout_o[2]_INST_0_i_14_n_4 ),
+        .I4(din_2_int_dr[0]),
+        .I5(weights_2[1]),
         .O(\dout_o[1]_INST_0_i_9_n_4 ));
+  LUT6 #(
+    .INIT(64'h000000000000AAAB)) 
+    \dout_o[2]_INST_0 
+       (.I0(\dout_o[2]_INST_0_i_1_n_4 ),
+        .I1(p_0_in__2[2]),
+        .I2(p_0_in__2[1]),
+        .I3(\dout_o[2]_INST_0_i_2_n_4 ),
+        .I4(\dout_o[2]_INST_0_i_3_n_4 ),
+        .I5(p_2_in),
+        .O(dout_o[2]));
+  (* SOFT_HLUTNM = "soft_lutpair11" *) 
+  LUT5 #(
+    .INIT(32'h33BBF333)) 
+    \dout_o[2]_INST_0_i_1 
+       (.I0(data0__0),
+        .I1(p_0_in__2[3]),
+        .I2(din_i[2]),
+        .I3(p_0_in__2[1]),
+        .I4(p_0_in__2[2]),
+        .O(\dout_o[2]_INST_0_i_1_n_4 ));
+  LUT6 #(
+    .INIT(64'hD42B2BD42BD4D42B)) 
+    \dout_o[2]_INST_0_i_10 
+       (.I0(\dout_o[2]_INST_0_i_13_n_4 ),
+        .I1(\dout_o[2]_INST_0_i_14_n_4 ),
+        .I2(\dout_o[2]_INST_0_i_15_n_4 ),
+        .I3(\dout_o[2]_INST_0_i_16_n_4 ),
+        .I4(\dout_o[2]_INST_0_i_17_n_4 ),
+        .I5(weights_2[11]),
+        .O(\dout_o[2]_INST_0_i_10_n_4 ));
+  LUT6 #(
+    .INIT(64'h04004F4404000400)) 
+    \dout_o[2]_INST_0_i_11 
+       (.I0(din_2_int_dr[2]),
+        .I1(weights_2[4]),
+        .I2(\dio_o[2]_INST_0_i_8_n_4 ),
+        .I3(weights_2_int_dr[15]),
+        .I4(din_2_int_dr[0]),
+        .I5(weights_2[1]),
+        .O(\dout_o[2]_INST_0_i_11_n_4 ));
+  LUT6 #(
+    .INIT(64'hDD2DDD2D22D2DD2D)) 
+    \dout_o[2]_INST_0_i_12 
+       (.I0(weights_2_int_dr[17]),
+        .I1(\dio_o[2]_INST_0_i_8_n_4 ),
+        .I2(weights_2[5]),
+        .I3(din_2_int_dr[2]),
+        .I4(weights_2[2]),
+        .I5(din_2_int_dr[0]),
+        .O(\dout_o[2]_INST_0_i_12_n_4 ));
   (* SOFT_HLUTNM = "soft_lutpair21" *) 
   LUT3 #(
-    .INIT(8'h02)) 
+    .INIT(8'h4F)) 
     \dout_o[2]_INST_0_i_13 
-       (.I0(weights_2[7]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .I2(\dio_o[2]_INST_0_i_7_n_4 ),
+       (.I0(\dio_o[0]_INST_0_i_8_n_4 ),
+        .I1(start_i),
+        .I2(weights_2[1]),
         .O(\dout_o[2]_INST_0_i_13_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair18" *) 
+  (* SOFT_HLUTNM = "soft_lutpair24" *) 
   LUT3 #(
-    .INIT(8'hA8)) 
+    .INIT(8'h08)) 
     \dout_o[2]_INST_0_i_14 
-       (.I0(weights_2[4]),
-        .I1(\dio_o[1]_INST_0_i_11_n_4 ),
-        .I2(\dio_o[3]_INST_0_i_1_n_4 ),
+       (.I0(weights_2[7]),
+        .I1(start_i),
+        .I2(\dio_o[2]_INST_0_i_8_n_4 ),
         .O(\dout_o[2]_INST_0_i_14_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair19" *) 
+  (* SOFT_HLUTNM = "soft_lutpair22" *) 
   LUT3 #(
-    .INIT(8'hA8)) 
+    .INIT(8'h8A)) 
     \dout_o[2]_INST_0_i_15 
-       (.I0(weights_2[1]),
-        .I1(\dio_o[0]_INST_0_i_5_n_4 ),
-        .I2(\dio_o[3]_INST_0_i_1_n_4 ),
+       (.I0(weights_2[4]),
+        .I1(\dio_o[1]_INST_0_i_7_n_4 ),
+        .I2(start_i),
         .O(\dout_o[2]_INST_0_i_15_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair36" *) 
+  (* SOFT_HLUTNM = "soft_lutpair25" *) 
   LUT3 #(
-    .INIT(8'hEF)) 
+    .INIT(8'hBF)) 
     \dout_o[2]_INST_0_i_16 
-       (.I0(\dio_o[3]_INST_0_i_1_n_4 ),
-        .I1(\dio_o[2]_INST_0_i_7_n_4 ),
-        .I2(weights_2[8]),
+       (.I0(\dio_o[2]_INST_0_i_8_n_4 ),
+        .I1(weights_2[8]),
+        .I2(start_i),
         .O(\dout_o[2]_INST_0_i_16_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
   LUT5 #(
-    .INIT(32'h3738C8C8)) 
+    .INIT(32'h73838C8C)) 
     \dout_o[2]_INST_0_i_17 
-       (.I0(\dio_o[0]_INST_0_i_5_n_4 ),
+       (.I0(\dio_o[0]_INST_0_i_8_n_4 ),
         .I1(weights_2[2]),
-        .I2(\dio_o[3]_INST_0_i_1_n_4 ),
-        .I3(\dio_o[1]_INST_0_i_11_n_4 ),
+        .I2(start_i),
+        .I3(\dio_o[1]_INST_0_i_7_n_4 ),
         .I4(weights_2[5]),
         .O(\dout_o[2]_INST_0_i_17_n_4 ));
   (* SOFT_HLUTNM = "soft_lutpair3" *) 
-  LUT2 #(
-    .INIT(4'hB)) 
+  LUT3 #(
+    .INIT(8'h17)) 
+    \dout_o[2]_INST_0_i_2 
+       (.I0(\dout_o[2]_INST_0_i_4_n_4 ),
+        .I1(\dout_o[2]_INST_0_i_5_n_4 ),
+        .I2(\dout_o[2]_INST_0_i_6_n_4 ),
+        .O(\dout_o[2]_INST_0_i_2_n_4 ));
+  LUT6 #(
+    .INIT(64'h0000015155550151)) 
     \dout_o[2]_INST_0_i_3 
-       (.I0(p_0_in__2[1]),
-        .I1(p_0_in__2[2]),
+       (.I0(p_0_in__2[3]),
+        .I1(dout_0_reg[2]),
+        .I2(p_0_in__2[2]),
+        .I3(dout_0_1[0]),
+        .I4(p_0_in__2[1]),
+        .I5(dout_0_2[1]),
         .O(\dout_o[2]_INST_0_i_3_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
   LUT5 #(
-    .INIT(32'h022BBFFF)) 
+    .INIT(32'hD4FD0040)) 
     \dout_o[2]_INST_0_i_4 
        (.I0(\dout_o[2]_INST_0_i_7_n_4 ),
-        .I1(top_nenet_net_108),
+        .I1(\dout_o[2]_INST_0_i_8_n_4 ),
         .I2(weights_2[10]),
-        .I3(top_nenet_net_110),
-        .I4(top_nenet_net_111),
+        .I3(\dout_o[2]_INST_0_i_9_n_4 ),
+        .I4(\dout_o[2]_INST_0_i_10_n_4 ),
         .O(\dout_o[2]_INST_0_i_4_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair17" *) 
+  LUT6 #(
+    .INIT(64'hFBFFB0BBFBFFFBFF)) 
+    \dout_o[2]_INST_0_i_5 
+       (.I0(\dio_o[2]_INST_0_i_8_n_4 ),
+        .I1(weights_2_int_dr[17]),
+        .I2(din_2_int_dr[0]),
+        .I3(weights_2[2]),
+        .I4(din_2_int_dr[2]),
+        .I5(weights_2[5]),
+        .O(\dout_o[2]_INST_0_i_5_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair20" *) 
   LUT3 #(
-    .INIT(8'h2B)) 
+    .INIT(8'hB2)) 
     \dout_o[2]_INST_0_i_6 
-       (.I0(weights_2[11]),
-        .I1(\dout_o[2]_INST_0_i_11_n_4 ),
+       (.I0(\dout_o[2]_INST_0_i_11_n_4 ),
+        .I1(weights_2[11]),
         .I2(\dout_o[2]_INST_0_i_12_n_4 ),
         .O(\dout_o[2]_INST_0_i_6_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair12" *) 
+  LUT6 #(
+    .INIT(64'h659A6565FFFFFFFF)) 
+    \dout_o[2]_INST_0_i_7 
+       (.I0(\dout_o[1]_INST_0_i_10_n_4 ),
+        .I1(din_2_int_dr[2]),
+        .I2(weights_2[3]),
+        .I3(din_2_int_dr[0]),
+        .I4(weights_2[0]),
+        .I5(weights_2[9]),
+        .O(\dout_o[2]_INST_0_i_7_n_4 ));
+  LUT6 #(
+    .INIT(64'h04004F4404000400)) 
+    \dout_o[2]_INST_0_i_8 
+       (.I0(\dio_o[2]_INST_0_i_8_n_4 ),
+        .I1(weights_2_int_dr[13]),
+        .I2(din_2_int_dr[2]),
+        .I3(weights_2[3]),
+        .I4(din_2_int_dr[0]),
+        .I5(weights_2[0]),
+        .O(\dout_o[2]_INST_0_i_8_n_4 ));
+  LUT6 #(
+    .INIT(64'hDD2DDD2D22D2DD2D)) 
+    \dout_o[2]_INST_0_i_9 
+       (.I0(weights_2[1]),
+        .I1(din_2_int_dr[0]),
+        .I2(weights_2_int_dr[15]),
+        .I3(\dio_o[2]_INST_0_i_8_n_4 ),
+        .I4(weights_2[4]),
+        .I5(din_2_int_dr[2]),
+        .O(\dout_o[2]_INST_0_i_9_n_4 ));
+  LUT6 #(
+    .INIT(64'h1455005514000000)) 
+    \dout_o[3]_INST_0 
+       (.I0(p_2_in),
+        .I1(p_0_in__2[2]),
+        .I2(p_0_in__2[1]),
+        .I3(p_0_in__2[3]),
+        .I4(start_i),
+        .I5(data0__0),
+        .O(dout_o[3]));
+  LUT6 #(
+    .INIT(64'h000000000000AAFE)) 
+    \dout_o[4]_INST_0 
+       (.I0(\dout_o[4]_INST_0_i_1_n_4 ),
+        .I1(\dout_o[4]_INST_0_i_2_n_4 ),
+        .I2(\dout_o[4]_INST_0_i_3_n_4 ),
+        .I3(\dout_o[4]_INST_0_i_4_n_4 ),
+        .I4(\dout_o[4]_INST_0_i_5_n_4 ),
+        .I5(p_2_in),
+        .O(dout_o[4]));
+  (* SOFT_HLUTNM = "soft_lutpair11" *) 
   LUT4 #(
     .INIT(16'h40FF)) 
     \dout_o[4]_INST_0_i_1 
@@ -4143,48 +5174,145 @@ module top_nenet
         .I2(din_i[2]),
         .I3(p_0_in__2[3]),
         .O(\dout_o[4]_INST_0_i_1_n_4 ));
-  (* OPT_MODIFIED = "RETARGET" *) 
-  (* SOFT_HLUTNM = "soft_lutpair45" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT6 #(
+    .INIT(64'hCCAAF0FFCCAAF000)) 
+    \dout_o[4]_INST_0_i_10 
+       (.I0(dout_2_reg[0]),
+        .I1(dout_3_reg[0]),
+        .I2(dout_0_reg[0]),
+        .I3(p_0_in),
+        .I4(\reg_sel_din_1_reg_n_4_[1] ),
+        .I5(din_i[1]),
+        .O(\dout_o[4]_INST_0_i_10_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair17" *) 
+  LUT3 #(
+    .INIT(8'h08)) 
     \dout_o[4]_INST_0_i_11 
        (.I0(weights_3[3]),
-        .I1(din_3_int_dr[3]),
+        .I1(start_i),
+        .I2(\dio_o[5]_INST_0_i_10_n_4 ),
         .O(\dout_o[4]_INST_0_i_11_n_4 ));
   (* SOFT_HLUTNM = "soft_lutpair0" *) 
   LUT3 #(
-    .INIT(8'h02)) 
+    .INIT(8'h08)) 
     \dout_o[4]_INST_0_i_12 
        (.I0(weights_3[2]),
-        .I1(\dio_o[4]_INST_0_i_4_n_4 ),
-        .I2(\dio_o[7]_INST_0_i_1_n_4 ),
+        .I1(start_i),
+        .I2(\dio_o[4]_INST_0_i_4_n_4 ),
         .O(\dout_o[4]_INST_0_i_12_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair15" *) 
+  (* SOFT_HLUTNM = "soft_lutpair18" *) 
   LUT3 #(
-    .INIT(8'h02)) 
+    .INIT(8'h08)) 
     \dout_o[4]_INST_0_i_13 
        (.I0(weights_3[5]),
-        .I1(top_nenet_net_34),
-        .I2(\dio_o[7]_INST_0_i_1_n_4 ),
+        .I1(start_i),
+        .I2(\dio_o[5]_INST_0_i_10_n_4 ),
         .O(\dout_o[4]_INST_0_i_13_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair46" *) 
+  LUT6 #(
+    .INIT(64'h9A9A659A65659A65)) 
+    \dout_o[4]_INST_0_i_14 
+       (.I0(weights_3[10]),
+        .I1(din_3_int_dr[4]),
+        .I2(weights_3[7]),
+        .I3(weights_3_int_dr[3]),
+        .I4(\dio_o[4]_INST_0_i_4_n_4 ),
+        .I5(\dout_o[6]_INST_0_i_15_n_4 ),
+        .O(\dout_o[4]_INST_0_i_14_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair35" *) 
   LUT2 #(
     .INIT(4'h2)) 
     \dout_o[4]_INST_0_i_15 
        (.I0(weights_3[6]),
-        .I1(top_nenet_net_57),
+        .I1(din_3_int_dr[4]),
         .O(\dout_o[4]_INST_0_i_15_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair27" *) 
+  LUT6 #(
+    .INIT(64'hFFFFFFFFFF280000)) 
+    \dout_o[4]_INST_0_i_2 
+       (.I0(\dout_o[4]_INST_0_i_6_n_4 ),
+        .I1(\dout_o[6]_INST_0_i_7_n_4 ),
+        .I2(\dout_o[4]_INST_0_i_7_n_4 ),
+        .I3(\dout_o[4]_INST_0_i_8_n_4 ),
+        .I4(\dout_o[4]_INST_0_i_9_n_4 ),
+        .I5(p_0_in__2[1]),
+        .O(\dout_o[4]_INST_0_i_2_n_4 ));
+  LUT6 #(
+    .INIT(64'h00FEFEFF000000FE)) 
+    \dout_o[4]_INST_0_i_3 
+       (.I0(\dout_o[4]_INST_0_i_9_n_4 ),
+        .I1(\dout_o[4]_INST_0_i_6_n_4 ),
+        .I2(\dout_o[4]_INST_0_i_8_n_4 ),
+        .I3(\dout_o[6]_INST_0_i_7_n_4 ),
+        .I4(\dout_o[6]_INST_0_i_5_n_4 ),
+        .I5(\dout_o[6]_INST_0_i_6_n_4 ),
+        .O(\dout_o[4]_INST_0_i_3_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair14" *) 
   LUT3 #(
-    .INIT(8'hEA)) 
+    .INIT(8'hBA)) 
     \dout_o[4]_INST_0_i_4 
        (.I0(p_0_in__2[2]),
-        .I1(p_0_in__2[1]),
-        .I2(\dout_o[4]_INST_0_i_10_n_4 ),
+        .I1(\dout_o[4]_INST_0_i_10_n_4 ),
+        .I2(p_0_in__2[1]),
         .O(\dout_o[4]_INST_0_i_4_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair12" *) 
+  LUT6 #(
+    .INIT(64'h0131013100300333)) 
+    \dout_o[4]_INST_0_i_5 
+       (.I0(dout_0_1[1]),
+        .I1(p_0_in__2[3]),
+        .I2(p_0_in__2[1]),
+        .I3(dout_1_0[1]),
+        .I4(dout_1_reg[0]),
+        .I5(p_0_in__2[2]),
+        .O(\dout_o[4]_INST_0_i_5_n_4 ));
+  LUT6 #(
+    .INIT(64'h59A659A6A65959A6)) 
+    \dout_o[4]_INST_0_i_6 
+       (.I0(weights_3[9]),
+        .I1(weights_3_int_dr[1]),
+        .I2(\dio_o[4]_INST_0_i_4_n_4 ),
+        .I3(\dout_o[4]_INST_0_i_11_n_4 ),
+        .I4(weights_3[6]),
+        .I5(din_3_int_dr[4]),
+        .O(\dout_o[4]_INST_0_i_6_n_4 ));
+  LUT6 #(
+    .INIT(64'hBFF4F4400BBFBFF4)) 
+    \dout_o[4]_INST_0_i_7 
+       (.I0(din_3_int_dr[4]),
+        .I1(weights_3[8]),
+        .I2(\dout_o[4]_INST_0_i_12_n_4 ),
+        .I3(\dout_o[4]_INST_0_i_13_n_4 ),
+        .I4(weights_3[11]),
+        .I5(\dout_o[6]_INST_0_i_9_n_4 ),
+        .O(\dout_o[4]_INST_0_i_7_n_4 ));
+  LUT6 #(
+    .INIT(64'h559566566656AA6A)) 
+    \dout_o[4]_INST_0_i_8 
+       (.I0(\dout_o[4]_INST_0_i_14_n_4 ),
+        .I1(weights_3[9]),
+        .I2(weights_3_int_dr[1]),
+        .I3(\dio_o[4]_INST_0_i_4_n_4 ),
+        .I4(\dout_o[4]_INST_0_i_11_n_4 ),
+        .I5(\dout_o[4]_INST_0_i_15_n_4 ),
+        .O(\dout_o[4]_INST_0_i_8_n_4 ));
+  LUT6 #(
+    .INIT(64'h45DF2045BA20DFBA)) 
+    \dout_o[4]_INST_0_i_9 
+       (.I0(\dout_o[6]_INST_0_i_11_n_4 ),
+        .I1(\dout_o[6]_INST_0_i_10_n_4 ),
+        .I2(weights_3[9]),
+        .I3(weights_3[10]),
+        .I4(\dout_o[6]_INST_0_i_12_n_4 ),
+        .I5(\dout_o[6]_INST_0_i_13_n_4 ),
+        .O(\dout_o[4]_INST_0_i_9_n_4 ));
+  LUT5 #(
+    .INIT(32'h000000AE)) 
+    \dout_o[5]_INST_0 
+       (.I0(\dout_o[5]_INST_0_i_1_n_4 ),
+        .I1(\dout_o[5]_INST_0_i_2_n_4 ),
+        .I2(\dout_o[5]_INST_0_i_3_n_4 ),
+        .I3(\dout_o[5]_INST_0_i_4_n_4 ),
+        .I4(p_2_in),
+        .O(dout_o[5]));
+  (* SOFT_HLUTNM = "soft_lutpair13" *) 
   LUT4 #(
     .INIT(16'h40FF)) 
     \dout_o[5]_INST_0_i_1 
@@ -4193,6 +5321,16 @@ module top_nenet
         .I2(din_i[3]),
         .I3(p_0_in__2[3]),
         .O(\dout_o[5]_INST_0_i_1_n_4 ));
+  LUT6 #(
+    .INIT(64'hFFFFFFFFC0ACACFA)) 
+    \dout_o[5]_INST_0_i_2 
+       (.I0(\dout_o[5]_INST_0_i_5_n_4 ),
+        .I1(\dout_o[5]_INST_0_i_6_n_4 ),
+        .I2(\dout_o[6]_INST_0_i_6_n_4 ),
+        .I3(\dout_o[6]_INST_0_i_5_n_4 ),
+        .I4(\dout_o[6]_INST_0_i_7_n_4 ),
+        .I5(p_0_in__2[1]),
+        .O(\dout_o[5]_INST_0_i_2_n_4 ));
   (* SOFT_HLUTNM = "soft_lutpair27" *) 
   LUT3 #(
     .INIT(8'hBA)) 
@@ -4201,68 +5339,233 @@ module top_nenet
         .I1(\dout_o[5]_INST_0_i_7_n_4 ),
         .I2(p_0_in__2[1]),
         .O(\dout_o[5]_INST_0_i_3_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair34" *) 
-  LUT3 #(
-    .INIT(8'hEF)) 
-    \dout_o[6]_INST_0_i_14 
-       (.I0(\dio_o[4]_INST_0_i_4_n_4 ),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .I2(weights_3[1]),
-        .O(\dout_o[6]_INST_0_i_14_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair16" *) 
+  LUT6 #(
+    .INIT(64'h0000015155550151)) 
+    \dout_o[5]_INST_0_i_4 
+       (.I0(p_0_in__2[3]),
+        .I1(dout_1_reg[1]),
+        .I2(p_0_in__2[2]),
+        .I3(dout_0_2[0]),
+        .I4(p_0_in__2[1]),
+        .I5(dout_1_1[1]),
+        .O(\dout_o[5]_INST_0_i_4_n_4 ));
+  LUT6 #(
+    .INIT(64'h1818411882821882)) 
+    \dout_o[5]_INST_0_i_5 
+       (.I0(\dout_o[6]_INST_0_i_13_n_4 ),
+        .I1(\dout_o[6]_INST_0_i_12_n_4 ),
+        .I2(weights_3[10]),
+        .I3(weights_3[9]),
+        .I4(\dout_o[6]_INST_0_i_10_n_4 ),
+        .I5(\dout_o[6]_INST_0_i_11_n_4 ),
+        .O(\dout_o[5]_INST_0_i_5_n_4 ));
+  LUT6 #(
+    .INIT(64'h55DBE755E755AAE7)) 
+    \dout_o[5]_INST_0_i_6 
+       (.I0(\dout_o[6]_INST_0_i_13_n_4 ),
+        .I1(weights_3[9]),
+        .I2(\dout_o[6]_INST_0_i_10_n_4 ),
+        .I3(\dout_o[6]_INST_0_i_12_n_4 ),
+        .I4(weights_3[10]),
+        .I5(\dout_o[6]_INST_0_i_11_n_4 ),
+        .O(\dout_o[5]_INST_0_i_6_n_4 ));
+  LUT6 #(
+    .INIT(64'hFFCCF0AA00CCF0AA)) 
+    \dout_o[5]_INST_0_i_7 
+       (.I0(din_i[2]),
+        .I1(dout_0_reg[1]),
+        .I2(dout_2_reg[1]),
+        .I3(\reg_sel_din_1_reg_n_4_[1] ),
+        .I4(p_0_in),
+        .I5(dout_3_reg[1]),
+        .O(\dout_o[5]_INST_0_i_7_n_4 ));
+  LUT6 #(
+    .INIT(64'h000000000000AAAE)) 
+    \dout_o[6]_INST_0 
+       (.I0(\dout_o[6]_INST_0_i_1_n_4 ),
+        .I1(\dout_o[6]_INST_0_i_2_n_4 ),
+        .I2(p_0_in__2[2]),
+        .I3(p_0_in__2[1]),
+        .I4(\dout_o[6]_INST_0_i_3_n_4 ),
+        .I5(p_2_in),
+        .O(dout_o[6]));
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
+  LUT5 #(
+    .INIT(32'h3377F333)) 
+    \dout_o[6]_INST_0_i_1 
+       (.I0(\dout_o[6]_INST_0_i_4_n_4 ),
+        .I1(p_0_in__2[3]),
+        .I2(data0),
+        .I3(p_0_in__2[2]),
+        .I4(p_0_in__2[1]),
+        .O(\dout_o[6]_INST_0_i_1_n_4 ));
+  LUT6 #(
+    .INIT(64'hBB4B44B4BB4BBB4B)) 
+    \dout_o[6]_INST_0_i_10 
+       (.I0(din_3_int_dr[4]),
+        .I1(weights_3[6]),
+        .I2(weights_3_int_dr[7]),
+        .I3(\dio_o[5]_INST_0_i_10_n_4 ),
+        .I4(\dio_o[4]_INST_0_i_4_n_4 ),
+        .I5(weights_3_int_dr[1]),
+        .O(\dout_o[6]_INST_0_i_10_n_4 ));
+  LUT6 #(
+    .INIT(64'h04004F4404000400)) 
+    \dout_o[6]_INST_0_i_11 
+       (.I0(din_3_int_dr[4]),
+        .I1(weights_3[6]),
+        .I2(\dio_o[5]_INST_0_i_10_n_4 ),
+        .I3(weights_3_int_dr[7]),
+        .I4(\dio_o[4]_INST_0_i_4_n_4 ),
+        .I5(weights_3_int_dr[1]),
+        .O(\dout_o[6]_INST_0_i_11_n_4 ));
+  LUT6 #(
+    .INIT(64'hBB4B44B4BB4BBB4B)) 
+    \dout_o[6]_INST_0_i_12 
+       (.I0(din_3_int_dr[4]),
+        .I1(weights_3[7]),
+        .I2(weights_3_int_dr[3]),
+        .I3(\dio_o[4]_INST_0_i_4_n_4 ),
+        .I4(\dio_o[5]_INST_0_i_10_n_4 ),
+        .I5(weights_3_int_dr[9]),
+        .O(\dout_o[6]_INST_0_i_12_n_4 ));
+  LUT6 #(
+    .INIT(64'hB24D4DB24DB2B24D)) 
+    \dout_o[6]_INST_0_i_13 
+       (.I0(\dout_o[6]_INST_0_i_14_n_4 ),
+        .I1(\dout_o[6]_INST_0_i_15_n_4 ),
+        .I2(\dout_o[6]_INST_0_i_16_n_4 ),
+        .I3(weights_3[11]),
+        .I4(\dout_o[6]_INST_0_i_17_n_4 ),
+        .I5(\dout_o[6]_INST_0_i_18_n_4 ),
+        .O(\dout_o[6]_INST_0_i_13_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair19" *) 
   LUT3 #(
     .INIT(8'h8A)) 
-    \dout_o[6]_INST_0_i_15 
+    \dout_o[6]_INST_0_i_14 
        (.I0(weights_3[7]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .I2(top_nenet_net_40),
+        .I1(\dio_o[6]_INST_0_i_7_n_4 ),
+        .I2(start_i),
+        .O(\dout_o[6]_INST_0_i_14_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair18" *) 
+  LUT3 #(
+    .INIT(8'hBF)) 
+    \dout_o[6]_INST_0_i_15 
+       (.I0(\dio_o[5]_INST_0_i_10_n_4 ),
+        .I1(weights_3[4]),
+        .I2(start_i),
         .O(\dout_o[6]_INST_0_i_15_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair14" *) 
+  (* SOFT_HLUTNM = "soft_lutpair16" *) 
   LUT3 #(
-    .INIT(8'h02)) 
+    .INIT(8'h08)) 
     \dout_o[6]_INST_0_i_16 
-       (.I0(weights_3[4]),
-        .I1(top_nenet_net_34),
-        .I2(\dio_o[7]_INST_0_i_1_n_4 ),
+       (.I0(weights_3[1]),
+        .I1(start_i),
+        .I2(\dio_o[4]_INST_0_i_4_n_4 ),
         .O(\dout_o[6]_INST_0_i_16_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair35" *) 
-  LUT3 #(
-    .INIT(8'h4F)) 
-    \dout_o[6]_INST_0_i_17 
-       (.I0(\dio_o[7]_INST_0_i_1_n_4 ),
-        .I1(top_nenet_net_40),
-        .I2(weights_3[8]),
-        .O(\dout_o[6]_INST_0_i_17_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair0" *) 
   LUT5 #(
-    .INIT(32'h040B0404)) 
-    \dout_o[6]_INST_0_i_18 
+    .INIT(32'h4B004400)) 
+    \dout_o[6]_INST_0_i_17 
        (.I0(\dio_o[4]_INST_0_i_4_n_4 ),
         .I1(weights_3[2]),
-        .I2(\dio_o[7]_INST_0_i_1_n_4 ),
-        .I3(top_nenet_net_34),
+        .I2(\dio_o[5]_INST_0_i_10_n_4 ),
+        .I3(start_i),
         .I4(weights_3[5]),
+        .O(\dout_o[6]_INST_0_i_17_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair19" *) 
+  LUT3 #(
+    .INIT(8'h4F)) 
+    \dout_o[6]_INST_0_i_18 
+       (.I0(\dio_o[6]_INST_0_i_7_n_4 ),
+        .I1(start_i),
+        .I2(weights_3[8]),
         .O(\dout_o[6]_INST_0_i_18_n_4 ));
-  (* SOFT_HLUTNM = "soft_lutpair29" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
+  LUT3 #(
+    .INIT(8'h4D)) 
+    \dout_o[6]_INST_0_i_2 
+       (.I0(\dout_o[6]_INST_0_i_5_n_4 ),
+        .I1(\dout_o[6]_INST_0_i_6_n_4 ),
+        .I2(\dout_o[6]_INST_0_i_7_n_4 ),
+        .O(\dout_o[6]_INST_0_i_2_n_4 ));
+  LUT6 #(
+    .INIT(64'h0000015155550151)) 
     \dout_o[6]_INST_0_i_3 
-       (.I0(done_1_int),
-        .I1(p_0_in__2[1]),
+       (.I0(p_0_in__2[3]),
+        .I1(dout_1_reg[2]),
+        .I2(p_0_in__2[2]),
+        .I3(dout_0_2[1]),
+        .I4(p_0_in__2[1]),
+        .I5(dout_1_2[1]),
         .O(\dout_o[6]_INST_0_i_3_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair13" *) 
+  LUT6 #(
+    .INIT(64'h00330F55FF330F55)) 
+    \dout_o[6]_INST_0_i_4 
+       (.I0(din_i[3]),
+        .I1(dout_0_reg[2]),
+        .I2(dout_2_reg[2]),
+        .I3(\reg_sel_din_1_reg_n_4_[1] ),
+        .I4(p_0_in),
+        .I5(dout_3_reg[2]),
+        .O(\dout_o[6]_INST_0_i_4_n_4 ));
+  (* SOFT_HLUTNM = "soft_lutpair15" *) 
   LUT3 #(
     .INIT(8'h2B)) 
-    \dout_o[6]_INST_0_i_4 
+    \dout_o[6]_INST_0_i_5 
        (.I0(weights_3[11]),
         .I1(\dout_o[6]_INST_0_i_8_n_4 ),
-        .I2(top_nenet_net_69),
-        .O(\dout_o[6]_INST_0_i_4_n_4 ));
+        .I2(\dout_o[6]_INST_0_i_9_n_4 ),
+        .O(\dout_o[6]_INST_0_i_5_n_4 ));
+  LUT6 #(
+    .INIT(64'hFBFFB0BBFBFFFBFF)) 
+    \dout_o[6]_INST_0_i_6 
+       (.I0(din_3_int_dr[4]),
+        .I1(weights_3[8]),
+        .I2(\dio_o[4]_INST_0_i_4_n_4 ),
+        .I3(weights_3_int_dr[5]),
+        .I4(\dio_o[5]_INST_0_i_10_n_4 ),
+        .I5(weights_3_int_dr[11]),
+        .O(\dout_o[6]_INST_0_i_6_n_4 ));
+  LUT6 #(
+    .INIT(64'h0DDF000DFFFFDFFF)) 
+    \dout_o[6]_INST_0_i_7 
+       (.I0(weights_3[9]),
+        .I1(\dout_o[6]_INST_0_i_10_n_4 ),
+        .I2(\dout_o[6]_INST_0_i_11_n_4 ),
+        .I3(weights_3[10]),
+        .I4(\dout_o[6]_INST_0_i_12_n_4 ),
+        .I5(\dout_o[6]_INST_0_i_13_n_4 ),
+        .O(\dout_o[6]_INST_0_i_7_n_4 ));
+  LUT6 #(
+    .INIT(64'hDD2DDD2D22D2DD2D)) 
+    \dout_o[6]_INST_0_i_8 
+       (.I0(weights_3[8]),
+        .I1(din_3_int_dr[4]),
+        .I2(weights_3_int_dr[11]),
+        .I3(\dio_o[5]_INST_0_i_10_n_4 ),
+        .I4(weights_3_int_dr[5]),
+        .I5(\dio_o[4]_INST_0_i_4_n_4 ),
+        .O(\dout_o[6]_INST_0_i_8_n_4 ));
+  LUT6 #(
+    .INIT(64'h002022F200200020)) 
+    \dout_o[6]_INST_0_i_9 
+       (.I0(weights_3_int_dr[3]),
+        .I1(\dio_o[4]_INST_0_i_4_n_4 ),
+        .I2(weights_3_int_dr[9]),
+        .I3(\dio_o[5]_INST_0_i_10_n_4 ),
+        .I4(din_3_int_dr[4]),
+        .I5(weights_3[7]),
+        .O(\dout_o[6]_INST_0_i_9_n_4 ));
+  LUT6 #(
+    .INIT(64'h1455005514000000)) 
+    \dout_o[7]_INST_0 
+       (.I0(p_2_in),
+        .I1(p_0_in__2[2]),
+        .I2(p_0_in__2[1]),
+        .I3(p_0_in__2[3]),
+        .I4(start_i),
+        .I5(data0),
+        .O(dout_o[7]));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -4282,6 +5585,42 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[2].i_gate/curr_c_i_1__353 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[2].i_gate/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_1 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[2].i_gate/curr_c_i_1__354 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[2].i_gate/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_1 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[2].i_gate/curr_c_i_1__375 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[2].i_gate/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_1 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t11_424 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t01_425 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[2].i_gate/curr_c_i_1__376 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[2].i_gate/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_1 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[2].i_gate/curr_c_reg 
@@ -4290,6 +5629,42 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[2].i_gate/minterm_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[3].i_gate/curr_c_i_1__351 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[3].i_gate/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[3].i_gate/curr_c_i_1__352 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[3].i_gate/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[3].i_gate/curr_c_i_1__373 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[3].i_gate/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t11_426 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t01_427 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[3].i_gate/curr_c_i_1__374 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[3].i_gate/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -4318,6 +5693,42 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[2].i_gate/curr_c_i_1__801 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[2].i_gate/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_1 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t11_920 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t01_921 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_9 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[2].i_gate/curr_c_i_1__802 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[2].i_gate/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_1 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t11_918 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t01_919 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[2].i_gate/curr_c_i_1__823 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[2].i_gate/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_1 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t11_963 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t01_964 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_5 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[2].i_gate/curr_c_i_1__824 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[2].i_gate/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_1 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t10_961 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t00_962 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_4 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[2].i_gate/curr_c_reg 
@@ -4326,6 +5737,42 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[2].i_gate/minterm_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[3].i_gate/curr_c_i_1__799 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[3].i_gate/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t11_918 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t01_919 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[3].i_gate/curr_c_i_1__800 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[3].i_gate/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t11_920 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t01_921 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[3].i_gate/curr_c_i_1__821 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[3].i_gate/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t11_967 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t01_968 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_7 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[3].i_gate/curr_c_i_1__822 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[3].i_gate/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t10_965 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t00_966 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_6 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -4374,6 +5821,15 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s42/t01_1191 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m1_1/set_i_12 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_lo[2].i_c/curr_c_i_1__919 
+       (.I0(\i_cmb_dr_ff/lo_2 ),
+        .I1(\i_cmb_dr_ff/lo_1 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s43/t11_1165 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s43/t01_1166 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair1" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -4393,6 +5849,15 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s42/t10_1167 ),
         .I3(\i_cmb_dr_ff/i_mux_dr_s42/t00_1190 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_lo[2].i_c/curr_c_i_1__922 
+       (.I0(\i_cmb_dr_ff/lo_2 ),
+        .I1(\i_cmb_dr_ff/lo_1 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s43/t10_1168 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s43/t00_1169 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m1_0/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -4433,6 +5898,24 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s42/t01_1191 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_lo[3].i_c/curr_c_i_1__916 
+       (.I0(\i_cmb_dr_ff/lo_3 ),
+        .I1(\i_cmb_dr_ff/lo_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s43/t11_1165 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s43/t01_1166 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_lo[3].i_c/curr_c_i_1__917 
+       (.I0(\i_cmb_dr_ff/lo_3 ),
+        .I1(\i_cmb_dr_ff/lo_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s43/t10_1168 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s43/t00_1169 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair3" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -4470,6 +5953,116 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/curr_c_i_1__1031 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s25/t11_1342 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s25/t01_1344 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/curr_c_i_1__1032 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s29/t11 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s27/t01_1341 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/curr_c_i_1__1033 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s25/t11_1342 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s20/t01_1343 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/curr_c_i_1__1034 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s25/t11_1342 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s27/t01_1341 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s32/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/curr_c_i_1__1035 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s27/t11_1340 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s20/t01_1343 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s32/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/curr_c_i_1__1036 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s27/t11_1340 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s27/t01_1341 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/curr_c_i_1__1037 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s29/t10 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s20/t01_1343 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/curr_c_i_1__1038 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s27/t11_1340 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s25/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/curr_c_i_1__7 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_o/t10_1188 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_o/t00_1187 ),
+        .O(\i_cmb_dr_ff/gen_lo[0].i_c/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/curr_c_i_1__8 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_o/t11_1184 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_o/t01_1183 ),
+        .O(\i_cmb_dr_ff/gen_lo[2].i_c/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/curr_c_reg 
@@ -4497,6 +6090,116 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/curr_c_i_1__10 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_o/t11_1184 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_o/t01_1183 ),
+        .O(\i_cmb_dr_ff/gen_lo[3].i_c/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/curr_c_i_1__1039 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s27/t11_1340 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s27/t01_1341 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/curr_c_i_1__1040 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s25/t11_1342 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s25/t01_1344 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/curr_c_i_1__1041 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s25/t11_1342 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s20/t01_1343 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/curr_c_i_1__1042 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s29/t11 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s27/t01_1341 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/curr_c_i_1__1043 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s29/t10 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s20/t01_1343 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/curr_c_i_1__1044 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s27/t11_1340 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s25/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/curr_c_i_1__9 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_o/t10_1188 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_o/t00_1187 ),
+        .O(\i_cmb_dr_ff/gen_lo[1].i_c/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/curr_c_i_1__973 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s25/t11_1342 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s27/t01_1341 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s30/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/curr_c_i_1__974 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s27/t11_1340 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s20/t01_1343 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s30/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/curr_c_reg 
@@ -4523,6 +6226,24 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hFFFE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_1/dout_0_2[0]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_0 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_4 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_2 ),
+        .O(dout_0_2[0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hFFFE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_1/dout_0_2[1]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_7 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_6 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_5 ),
+        .O(dout_0_2[1]));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -4695,6 +6416,160 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/curr_c_i_1__1047 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s37/t11_558 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s37/t01_557 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_1/set_i_35 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/curr_c_i_1__1048 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s37/t10_563 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s35/t01_562 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_0/set_i_34 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hEEEEEEEEEEEEEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/curr_c_i_1__33 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_444 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_443 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
+        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
+        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
+        .O(\i_cmb_dr_ff/gen_lo[2].i_c/set_i_27 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hEEEEEEEEEEEEEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/curr_c_i_1__34 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11_436 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01_435 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
+        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
+        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
+        .O(\i_cmb_dr_ff/gen_lo[3].i_c/set_i_26 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/curr_c_i_1__405 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s34/t10_556 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s37/t01_557 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/curr_c_i_1__406 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s36/t11 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s37/t01_557 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/curr_c_i_1__407 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s37/t11_558 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s34/t01_560 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_21 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/curr_c_i_1__408 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s37/t10_563 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s34/t00_566 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_20 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/curr_c_i_1__409 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s36/t10_565 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s35/t01_562 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/curr_c_i_1__410 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s34/t11_561 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s35/t01_562 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/curr_c_i_1__431 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s36/t11 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s35/t01_562 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/curr_c_i_1__432 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s32/t11 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s35/t01_562 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/curr_c_i_1__433 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s32/t10 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s37/t01_557 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/curr_c_i_1__434 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s36/t10_565 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s37/t01_557 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/curr_c_reg 
@@ -4703,6 +6578,182 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__1045 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s32/t11 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s36/t01_559 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_1/set_i_37 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__1046 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s32/t10 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s36/t00_564 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_0/set_i_36 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hEEEEEEEEEEEEEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__31 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_444 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_443 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .O(\i_cmb_dr_ff/gen_lo[0].i_c/set_i_29 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hEEEEEEEEEEEEEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__32 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11_436 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01_435 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .O(\i_cmb_dr_ff/gen_lo[1].i_c/set_i_28 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__399 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s37/t11_558 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s37/t01_557 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_25 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__400 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s37/t11_558 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s34/t01_560 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__401 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s37/t11_558 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s36/t01_559 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m0_1/set_i_24 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__402 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s37/t10_563 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s36/t00_564 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m0_0/set_i_23 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__403 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s37/t10_563 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s34/t00_566 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__404 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s37/t10_563 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s35/t01_562 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_22 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__425 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s36/t11 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s36/t01_559 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__426 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s34/t11_561 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s34/t01_560 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__427 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s34/t11_561 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s30/t01_551 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__428 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s34/t10_556 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s30/t00_550 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__429 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s34/t10_556 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s34/t00_566 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/curr_c_i_1__430 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s36/t10_565 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s36/t00_564 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -4739,6 +6790,24 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hFFFE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_3/dout_1_2[0]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_0 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_5 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_3 ),
+        .O(dout_1_2[0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hFFFE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_3/dout_1_2[1]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_7 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_6 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_4 ),
+        .O(dout_1_2[1]));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -4886,6 +6955,15 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s42/t01_683 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m1_1/set_i_50 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_lo[2].i_c/curr_c_i_1__591 
+       (.I0(\i_cmb_dr_ff/lo_2_68 ),
+        .I1(\i_cmb_dr_ff/lo_1_69 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s43/t11_658 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s43/t01_659 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m1_1/set_i_45 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair5" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -4905,6 +6983,15 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s42/t10_660 ),
         .I3(\i_cmb_dr_ff/i_mux_dr_s42/t00_682 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m1_0/set_i_43 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_lo[2].i_c/curr_c_i_1__594 
+       (.I0(\i_cmb_dr_ff/lo_2_68 ),
+        .I1(\i_cmb_dr_ff/lo_1_69 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s43/t10_661 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s43/t00_662 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m1_0/set_i_42 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -4945,6 +7032,24 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s42/t01_683 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_1/set_i_49 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_lo[3].i_c/curr_c_i_1__588 
+       (.I0(\i_cmb_dr_ff/lo_3_70 ),
+        .I1(\i_cmb_dr_ff/lo_0_71 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s43/t11_658 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s43/t01_659 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_1/set_i_48 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_lo[3].i_c/curr_c_i_1__589 
+       (.I0(\i_cmb_dr_ff/lo_3_70 ),
+        .I1(\i_cmb_dr_ff/lo_0_71 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s43/t10_661 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s43/t00_662 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_0/set_i_47 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair7" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -4982,6 +7087,116 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/curr_c_i_1__1055 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s24/t11_829 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s24/t01_831 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_62 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/curr_c_i_1__1056 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s28/t11 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s26/t01_828 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_61 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/curr_c_i_1__1057 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s24/t11_829 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s21/t01_830 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_1/set_i_60 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/curr_c_i_1__1058 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s24/t11_829 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s26/t01_828 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s32/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/curr_c_i_1__1059 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s26/t11_827 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s21/t01_830 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s32/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/curr_c_i_1__1060 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s26/t11_827 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s26/t01_828 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_59 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/curr_c_i_1__1061 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s28/t10 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s21/t01_830 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_58 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/curr_c_i_1__1062 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s26/t11_827 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s24/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/curr_c_i_1__53 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_o/t10_680 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_o/t00_679 ),
+        .O(\i_cmb_dr_ff/gen_lo[1].i_c/set_i_55 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/curr_c_i_1__54 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_o/t11_676 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_o/t01_675 ),
+        .O(\i_cmb_dr_ff/gen_lo[3].i_c/set_i_54 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/curr_c_reg 
@@ -5009,6 +7224,116 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/curr_c_i_1__1049 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s26/t11_827 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s26/t01_828 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_67 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/curr_c_i_1__1050 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s24/t11_829 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s24/t01_831 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_1/set_i_66 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/curr_c_i_1__1051 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s24/t11_829 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s21/t01_830 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/curr_c_i_1__1052 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s28/t11 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s26/t01_828 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_1/set_i_65 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/curr_c_i_1__1053 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s28/t10 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s21/t01_830 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_0/set_i_64 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/curr_c_i_1__1054 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s26/t11_827 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s24/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_63 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/curr_c_i_1__51 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_o/t10_680 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_o/t00_679 ),
+        .O(\i_cmb_dr_ff/gen_lo[0].i_c/set_i_57 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/curr_c_i_1__52 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_o/t11_676 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_o/t01_675 ),
+        .O(\i_cmb_dr_ff/gen_lo[2].i_c/set_i_56 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/curr_c_i_1__645 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s24/t11_829 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s26/t01_828 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s30/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/curr_c_i_1__646 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s26/t11_827 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s21/t01_830 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s30/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/curr_c_reg 
@@ -5035,6 +7360,24 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hFFFE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_5/dout_2_2[0]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_0 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_5 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_3 ),
+        .O(dout_2_2[0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hFFFE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_5/dout_2_2[1]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_7 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_6 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_4 ),
+        .O(dout_2_2[1]));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -5207,6 +7550,116 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/curr_c_i_1__1071 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s27/t11_1125 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s27/t01_1126 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_91 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/curr_c_i_1__1072 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s25/t11_1127 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s25/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_90 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/curr_c_i_1__1073 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s20/t11 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s25/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m1_1/set_i_89 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/curr_c_i_1__1074 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s27/t11_1125 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s29/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_1/set_i_88 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/curr_c_i_1__1075 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s20/t11 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s29/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_87 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/curr_c_i_1__1076 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s25/t10_1128 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s27/t01_1126 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_86 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/curr_c_i_1__77 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_o/t10_975 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_o/t00_974 ),
+        .O(\i_cmb_dr_ff/gen_lo[1].i_c/set_i_79 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/curr_c_i_1__78 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_o/t11_971 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_o/t01_970 ),
+        .O(\i_cmb_dr_ff/gen_lo[3].i_c/set_i_78 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/curr_c_i_1__871 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s27/t11_1125 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s25/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s30/i_m1_1/set_i_77 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/curr_c_i_1__872 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s20/t11 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s27/t01_1126 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s30/i_m1_0/set_i_76 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/curr_c_reg 
@@ -5215,6 +7668,116 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/curr_c_i_1__1063 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s25/t11_1127 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s25/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_99 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/curr_c_i_1__1064 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s27/t11_1125 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s29/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_1/set_i_98 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/curr_c_i_1__1065 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s20/t11 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s25/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_1/set_i_97 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/curr_c_i_1__1066 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s27/t11_1125 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s25/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s32/i_m0_1/set_i_96 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/curr_c_i_1__1067 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s20/t11 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s27/t01_1126 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s32/i_m0_0/set_i_95 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/curr_c_i_1__1068 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s27/t11_1125 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s27/t01_1126 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_0/set_i_94 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/curr_c_i_1__1069 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s20/t11 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s29/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_93 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/curr_c_i_1__1070 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_s25/t10_1128 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_s27/t01_1126 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_92 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/curr_c_i_1__75 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_o/t10_975 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_o/t00_974 ),
+        .O(\i_cmb_dr_ff/gen_lo[0].i_c/set_i_81 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT6 #(
+    .INIT(64'hFFFEFFFEFFFE0000)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/curr_c_i_1__76 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
+        .I4(\i_cmb_dr_ff/i_mux_dr_o/t11_971 ),
+        .I5(\i_cmb_dr_ff/i_mux_dr_o/t01_970 ),
+        .O(\i_cmb_dr_ff/gen_lo[2].i_c/set_i_80 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -5251,6 +7814,24 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hFFFE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_7/dout_3_2[0]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_0 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_4 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_2 ),
+        .O(dout_3_2[0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hFFFE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT3_7/dout_3_2[1]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_7 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_6 ),
+        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_5 ),
+        .O(dout_3_2[1]));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -5378,14 +7959,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_o/t01_0 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair8" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_o/i_m1_0/curr_c_i_1__103 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_o/i_m1_0/t10 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_o/t00_2 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s31/t11_249 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s31/t01 ),
         .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_111 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair9" *) 
@@ -5427,14 +8008,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_o/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair10" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_o/i_m1_1/curr_c_i_1__105 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_o/i_m1_1/t11_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_o/t01_0 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s30/t11_248 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s31/t01 ),
         .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_109 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair11" *) 
@@ -5476,89 +8057,136 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_o/i_m1_1/t11_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  (* SOFT_HLUTNM = "soft_lutpair12" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/curr_c_i_1__1337 
+       (.I0(din_0_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t01_3 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_121 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair13" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/curr_c_i_1__1338 
+       (.I0(din_0_int_dr[4]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t01_3 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_120 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair13" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/curr_c_i_1__1339 
-       (.I0(top_nenet_net_98),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_2 ),
+       (.I0(din_0_int_dr[4]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_1/set_i_119 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair12" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/curr_c_i_1__1340 
-       (.I0(top_nenet_net_97),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_2 ),
+       (.I0(din_0_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_118 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair14" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/curr_c_i_1__1367 
-       (.I0(top_nenet_net_97),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_6 ),
+       (.I0(din_0_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_115 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  (* SOFT_HLUTNM = "soft_lutpair14" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/curr_c_i_1__87 
+       (.I0(weights_0_int_dr[0]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t01_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/curr_c_i_1__90 
+       (.I0(weights_0_int_dr[0]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_1/set_i_12 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s20/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/curr_c_i_1__1235 
+       (.I0(din_0_int_dr[3]),
+        .I1(din_0_int_dr[1]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/set_i_5 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair15" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/curr_c_i_1__1275 
-       (.I0(top_nenet_net_98),
+       (.I0(din_0_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_0/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair16" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/curr_c_i_1__1276 
-       (.I0(top_nenet_net_97),
+       (.I0(din_0_int_dr[5]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m1_0/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair16" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/curr_c_i_1__1277 
-       (.I0(top_nenet_net_97),
+       (.I0(din_0_int_dr[5]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s33/i_m1_1/set_i_127 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair15" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/curr_c_i_1__1278 
-       (.I0(top_nenet_net_98),
+       (.I0(din_0_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_126 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair17" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/curr_c_i_1__1371 
-       (.I0(top_nenet_net_98),
+       (.I0(din_0_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_112 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair17" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/curr_c_i_1__1372 
-       (.I0(top_nenet_net_97),
+       (.I0(din_0_int_dr[5]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s33/i_m1_0/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair18" *) 
@@ -5597,50 +8225,56 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_2 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_1/set_i_13 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/t01_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair19" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/curr_c_i_1__1335 
-       (.I0(top_nenet_net_98),
+       (.I0(din_0_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_123 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair20" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/curr_c_i_1__1336 
-       (.I0(top_nenet_net_97),
+       (.I0(din_0_int_dr[5]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_122 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair20" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/curr_c_i_1__1341 
-       (.I0(top_nenet_net_97),
+       (.I0(din_0_int_dr[5]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_1/set_i_117 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair19" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/curr_c_i_1__1342 
-       (.I0(top_nenet_net_98),
+       (.I0(din_0_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_1/set_i_116 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair21" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/curr_c_i_1__1370 
-       (.I0(top_nenet_net_97),
+       (.I0(din_0_int_dr[5]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_0/set_i_113 ));
@@ -5654,6 +8288,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_2 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_0/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/curr_c_i_1__89 
+       (.I0(weights_0_int_dr[0]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t01_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_1/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/curr_c_reg 
@@ -5662,6 +8304,13 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m0_0/curr_c_i_1__1236 
+       (.I0(din_0_int_dr[2]),
+        .I1(din_0_int_dr[0]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m0_0/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -5672,6 +8321,13 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_6 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m0_1/curr_c_i_1__1234 
+       (.I0(din_0_int_dr[2]),
+        .I1(din_0_int_dr[1]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m0_1/curr_c_reg 
@@ -5681,62 +8337,63 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/t01_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m1_1/curr_c_i_1__1233 
+       (.I0(din_0_int_dr[3]),
+        .I1(din_0_int_dr[0]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m1_1/set_i_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair22" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m1_1/curr_c_i_1__1273 
-       (.I0(top_nenet_net_97),
+       (.I0(din_0_int_dr[5]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_129 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair23" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m1_1/curr_c_i_1__1274 
-       (.I0(top_nenet_net_98),
+       (.I0(din_0_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_128 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair23" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m1_1/curr_c_i_1__1279 
-       (.I0(top_nenet_net_98),
+       (.I0(din_0_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_1/set_i_125 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair22" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m1_1/curr_c_i_1__1280 
-       (.I0(top_nenet_net_97),
+       (.I0(din_0_int_dr[5]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m1_1/set_i_124 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair24" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m1_1/curr_c_i_1__1368 
-       (.I0(top_nenet_net_98),
+       (.I0(din_0_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_114 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair24" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m1_1/curr_c_i_1__1369 
-       (.I0(top_nenet_net_97),
+       (.I0(din_0_int_dr[5]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s33/i_m1_1/set_i ));
@@ -5779,12 +8436,37 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_1/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/i_m1_0/curr_c_i_1__96 
+       (.I0(weights_0_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/i_m1_0/curr_c_reg 
        (.C(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_0/set_i_5 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/i_m1_1/curr_c_i_1__95 
+       (.I0(weights_0_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_1/set_i_9 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -5813,6 +8495,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/i_m1_0/curr_c_i_1__98 
+       (.I0(weights_0_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_0/set_i_10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/i_m1_0/curr_c_reg 
@@ -5822,6 +8512,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/i_m1_1/curr_c_i_1__97 
+       (.I0(weights_0_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_1/set_i_11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/i_m1_1/curr_c_reg 
@@ -5830,6 +8528,56 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_i_1__1256 
+       (.I0(din_0_int_dr[1]),
+        .I1(din_0_int_dr[0]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1255 
+       (.I0(din_0_int_dr[0]),
+        .I1(din_0_int_dr[1]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair26" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1313 
+       (.I0(din_0_int_dr[2]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_1/set_i_13 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair26" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1314 
+       (.I0(din_0_int_dr[3]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_1/set_i_12 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair27" *) 
   LUT3 #(
@@ -5849,21 +8597,19 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s15/i_11.i_xor_dr/t11 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_1/set_i_14 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/curr_c_reg 
-       (.C(top_nenet_net_93),
+       (.C(din_0_int_dr[0]),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/t00 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_11/curr_c_reg 
-       (.C(top_nenet_net_92),
+       (.C(din_0_int_dr[1]),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -5897,14 +8643,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s27/t01_1203 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_1/set_i_143 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair29" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_0/curr_c_i_1__1078 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_0/t10_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/t00 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t01_1207 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t11_1200 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s23/t01_1207 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_1/set_i_142 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair30" *) 
@@ -5917,14 +8663,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s23/t00_1205 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_0/set_i_141 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair31" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_0/curr_c_i_1__1080 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_0/t10_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/t00 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s25/t10_1206 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t01_1201 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_0/set_i_140 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair28" *) 
@@ -5947,6 +8693,16 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s23/t01_1207 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s31/i_m0_0/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair29" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_0/curr_c_i_1__905 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t11_1200 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t01_1201 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_133 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair30" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -5966,14 +8722,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_0/t10_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair32" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_1/curr_c_i_1__1081 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_1/t11_0 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/t01 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t01_1207 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t11_1200 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s23/t01_1207 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_139 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair33" *) 
@@ -5986,14 +8742,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s27/t01_1203 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_1/set_i_138 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair34" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_1/curr_c_i_1__1083 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_1/t11_0 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/t01 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s25/t10_1206 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t01_1201 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_137 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair35" *) 
@@ -6026,6 +8782,16 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s23/t00_1205 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s31/i_m1_0/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair32" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_1/curr_c_i_1__907 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_1/t11_0 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t11_1200 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t01_1201 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_131 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair35" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -6045,6 +8811,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_o/i_m1_1/t11_0 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_s20/i_m1_0/curr_c_i_1__102 
+       (.I0(weights_0_int_dr[18]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_s20/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s21/t01_250 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_s20/i_m1_0/curr_c_reg 
@@ -6054,6 +8828,23 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_s20/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_s20/i_m1_1/curr_c_i_1__101 
+       (.I0(weights_0_int_dr[18]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s20/t01_251 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_s20/i_m1_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s20/i_m1_1/set_i_245 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_s20/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_s31/i_m0_0/curr_c_reg 
@@ -6062,6 +8853,29 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s31/t00 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_s31/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_m0_1/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s31/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_10/i_mux_dr_o/curr_c_i_1 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_net_33 [0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_10/i_mux_dr_o/curr_c_i_1__0 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_net_33 [1]));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -6081,6 +8895,15 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_o/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_10/i_mux_dr_o/i_m1_0/curr_c_i_1__1087 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/i_xor_10/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_10/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -6089,6 +8912,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_o/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_10/i_mux_dr_o/i_m1_1/curr_c_i_1__1086 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/i_xor_01/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -6153,6 +8985,42 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_0/curr_c_i_1__641 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t11_775 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t01_776 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_152 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_0/curr_c_i_1__642 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t10_773 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t00_774 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_151 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_0/curr_c_i_1__665 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t11_795 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t01_796 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_148 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_0/curr_c_i_1__666 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t10_793 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t00_794 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_147 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -6161,6 +9029,42 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_0/t10_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_1/curr_c_i_1__643 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t11_771 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t01_772 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_150 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_1/curr_c_i_1__644 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t10_769 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t00_770 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_149 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_1/curr_c_i_1__667 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t11_791 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t01_792 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_146 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_1/curr_c_i_1__668 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t10_789 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t00_790 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_145 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -6184,10 +9088,17 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_s20/i_m1_1/curr_c_i_1__115 
-       (.I0(curr_c_i_1__115_i_1_n_4),
+       (.I0(weights_2_int_dr[18]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_s20/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s20/t01 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_s20/i_m1_1/curr_c_i_1__1227 
+       (.I0(weights_2_int_dr[13]),
+        .I1(din_2_int_dr[5]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_s20/i_m1_1/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair36" *) 
   LUT3 #(
@@ -6220,10 +9131,17 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_s21/i_m1_1/curr_c_i_1__116 
-       (.I0(curr_c_i_1__115_i_1_n_4),
+       (.I0(weights_2_int_dr[18]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s21/t01 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_m0_1/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_s21/i_m1_1/curr_c_i_1__1228 
+       (.I0(weights_2_int_dr[13]),
+        .I1(curr_c_i_1__1228_i_1_n_4),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_s21/i_m1_1/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair37" *) 
   LUT3 #(
@@ -6279,21 +9197,34 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s31/t11_156 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_i_1__1244 
+       (.I0(din_2_int_dr[5]),
+        .I1(curr_c_i_1__1228_i_1_n_4),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_reg 
-       (.C(top_nenet_net_126),
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1243 
+       (.I0(curr_c_i_1__1228_i_1_n_4),
+        .I1(din_2_int_dr[5]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair38" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1291 
-       (.I0(curr_c_i_1__1291_i_1_n_4),
+       (.I0(weights_2_int_dr[12]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_m0_1/set_i_2 ));
@@ -6307,11 +9238,10 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s20/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_reg 
-       (.C(top_nenet_net_126),
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -6321,7 +9251,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/curr_c_i_1__1292 
-       (.I0(curr_c_i_1__1291_i_1_n_4),
+       (.I0(weights_2_int_dr[12]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/t00 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s12/i_11.i_xor_dr/t11 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_m0_1/set_i_3 ));
@@ -6335,11 +9265,10 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s12/i_11.i_xor_dr/t11 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s20/i_m1_0/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/curr_c_reg 
-       (.C(top_nenet_net_94),
+       (.C(curr_c_i_1__1228_i_1_n_4),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -6372,14 +9301,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_o/t01_0 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair40" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_o/i_m1_0/curr_c_i_1__137 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_o/i_m1_0/t10 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_o/t00_2 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s31/t11_223 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s31/t01_195 ),
         .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_164 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair41" *) 
@@ -6421,14 +9350,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_o/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair42" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_o/i_m1_1/curr_c_i_1__139 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_o/i_m1_1/t11_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_o/t01_0 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s30/t11_222 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s31/t01_195 ),
         .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_162 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair43" *) 
@@ -6474,57 +9403,60 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s20/i_m1_1/curr_c_i_1__121 
-       (.I0(curr_c_i_1__121_i_1_n_4),
+       (.I0(weights_3_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s20/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_3 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s20/i_m1_1/curr_c_i_1__124 
+       (.I0(weights_3_int_dr[0]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair44" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s20/i_m1_1/curr_c_i_1__1361 
-       (.I0(top_nenet_net_96),
+       (.I0(curr_c_i_1__1361_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s20/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_176 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair45" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s20/i_m1_1/curr_c_i_1__1362 
-       (.I0(top_nenet_net_57),
+       (.I0(din_3_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s20/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_175 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair45" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s20/i_m1_1/curr_c_i_1__1363 
-       (.I0(top_nenet_net_57),
+       (.I0(din_3_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s20/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_1/set_i_174 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair44" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s20/i_m1_1/curr_c_i_1__1364 
-       (.I0(top_nenet_net_96),
+       (.I0(curr_c_i_1__1361_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s20/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_173 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair46" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s20/i_m1_1/curr_c_i_1__1385 
-       (.I0(top_nenet_net_96),
+       (.I0(curr_c_i_1__1361_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s20/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_170 ));
@@ -6547,6 +9479,13 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_7 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s21/i_m1_1/curr_c_i_1__1253 
+       (.I0(din_3_int_dr[3]),
+        .I1(din_3_int_dr[1]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s21/i_m1_1/set_i_5 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair50" *) 
   LUT3 #(
     .INIT(8'hA8)) 
@@ -6556,62 +9495,56 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_6 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m1_0/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair47" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s21/i_m1_1/curr_c_i_1__1305 
-       (.I0(top_nenet_net_57),
+       (.I0(din_3_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_0/set_i_184 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair48" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s21/i_m1_1/curr_c_i_1__1306 
-       (.I0(top_nenet_net_96),
+       (.I0(curr_c_i_1__1361_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m1_0/set_i_183 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair48" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s21/i_m1_1/curr_c_i_1__1307 
-       (.I0(top_nenet_net_96),
+       (.I0(curr_c_i_1__1361_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s33/i_m1_1/set_i_182 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair47" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s21/i_m1_1/curr_c_i_1__1308 
-       (.I0(top_nenet_net_57),
+       (.I0(din_3_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_181 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair49" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s21/i_m1_1/curr_c_i_1__1389 
-       (.I0(top_nenet_net_57),
+       (.I0(din_3_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_166 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair49" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s21/i_m1_1/curr_c_i_1__1390 
-       (.I0(top_nenet_net_96),
+       (.I0(curr_c_i_1__1361_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s33/i_m1_0/set_i_165 ));
@@ -6647,57 +9580,60 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/curr_c_i_1__122 
-       (.I0(curr_c_i_1__121_i_1_n_4),
+       (.I0(weights_3_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_2 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m0_0/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/curr_c_i_1__123 
+       (.I0(weights_3_int_dr[0]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m0_1/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair51" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/curr_c_i_1__1359 
-       (.I0(top_nenet_net_57),
+       (.I0(din_3_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_178 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair52" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/curr_c_i_1__1360 
-       (.I0(top_nenet_net_96),
+       (.I0(curr_c_i_1__1361_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_177 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair52" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/curr_c_i_1__1365 
-       (.I0(top_nenet_net_96),
+       (.I0(curr_c_i_1__1361_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_1/set_i_172 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair51" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/curr_c_i_1__1366 
-       (.I0(top_nenet_net_57),
+       (.I0(din_3_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_1/set_i_171 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair53" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/curr_c_i_1__1388 
-       (.I0(top_nenet_net_96),
+       (.I0(curr_c_i_1__1361_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_0/set_i_167 ));
@@ -6711,6 +9647,13 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m0_0/curr_c_i_1__1254 
+       (.I0(curr_c_i_1__1254_i_1_n_4),
+        .I1(curr_c_i_1__1254_i_2_n_4),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m0_0/curr_c_reg 
@@ -6720,6 +9663,13 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_6 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m0_1/curr_c_i_1__1252 
+       (.I0(curr_c_i_1__1254_i_1_n_4),
+        .I1(din_3_int_dr[1]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m0_1/curr_c_reg 
@@ -6728,6 +9678,13 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_7 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m1_1/curr_c_i_1__1251 
+       (.I0(din_3_int_dr[3]),
+        .I1(curr_c_i_1__1254_i_2_n_4),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m1_1/set_i_3 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair57" *) 
   LUT3 #(
@@ -6747,62 +9704,56 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_7 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m1_1/set_i_4 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair54" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m1_1/curr_c_i_1__1303 
-       (.I0(top_nenet_net_96),
+       (.I0(curr_c_i_1__1361_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_186 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair55" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m1_1/curr_c_i_1__1304 
-       (.I0(top_nenet_net_57),
+       (.I0(din_3_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_185 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair55" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m1_1/curr_c_i_1__1309 
-       (.I0(top_nenet_net_57),
+       (.I0(din_3_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_1/set_i_180 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair54" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m1_1/curr_c_i_1__1310 
-       (.I0(top_nenet_net_96),
+       (.I0(curr_c_i_1__1361_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m1_1/set_i_179 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair56" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m1_1/curr_c_i_1__1386 
-       (.I0(top_nenet_net_57),
+       (.I0(din_3_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_169 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair56" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m1_1/curr_c_i_1__1387 
-       (.I0(top_nenet_net_96),
+       (.I0(curr_c_i_1__1361_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s33/i_m1_1/set_i_168 ));
@@ -6834,6 +9785,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s30/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s30/i_m1_0/curr_c_i_1__130 
+       (.I0(weights_3_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s30/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s30/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m0_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s30/i_m1_0/curr_c_reg 
@@ -6842,6 +9801,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s30/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s30/i_m1_1/curr_c_i_1__129 
+       (.I0(weights_3_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s30/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s30/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m0_1/set_i_9 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -6870,6 +9837,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/i_m1_0/curr_c_i_1__132 
+       (.I0(weights_3_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m1_0/set_i_10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/i_m1_0/curr_c_reg 
@@ -6878,6 +9853,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/i_m1_1/curr_c_i_1__131 
+       (.I0(weights_3_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m1_1/set_i_11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -6888,21 +9871,34 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_i_1__1262 
+       (.I0(din_3_int_dr[1]),
+        .I1(curr_c_i_1__1254_i_2_n_4),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_reg 
-       (.C(top_nenet_net_127),
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1261 
+       (.I0(curr_c_i_1__1254_i_2_n_4),
+        .I1(din_3_int_dr[1]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair58" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1325 
-       (.I0(din_3_int_dr[2]),
+       (.I0(curr_c_i_1__1254_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m0_1/set_i_13 ));
@@ -6916,11 +9912,10 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m1_1/set_i_12 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_reg 
-       (.C(top_nenet_net_127),
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -6930,7 +9925,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/curr_c_i_1__1323 
-       (.I0(din_3_int_dr[2]),
+       (.I0(curr_c_i_1__1254_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/t00 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s15/i_11.i_xor_dr/t11 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m0_0/set_i_15 ));
@@ -6944,11 +9939,10 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s15/i_11.i_xor_dr/t11 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m1_1/set_i_14 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/curr_c_reg 
-       (.C(top_nenet_net_95),
+       (.C(curr_c_i_1__1254_i_2_n_4),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -6991,14 +9985,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s27/t01_988 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_1/set_i_204 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair61" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_0/curr_c_i_1__1092 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_0/t10_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/t00 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t01_994 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t11_989 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s23/t01_994 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_1/set_i_203 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair62" *) 
@@ -7011,14 +10005,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s23/t00_992 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_0/set_i_202 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair63" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_0/curr_c_i_1__1094 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_0/t10_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/t00 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s25/t10_993 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t01_990 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_0/set_i_201 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair60" *) 
@@ -7041,6 +10035,16 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s23/t01_994 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s31/i_m0_0/set_i_193 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair61" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_0/curr_c_i_1__803 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t11_989 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t01_990 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_190 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair62" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -7060,14 +10064,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_0/t10_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair64" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_1/curr_c_i_1__1095 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_1/t11_0 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/t01 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t01_994 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t11_989 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s23/t01_994 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_200 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair65" *) 
@@ -7080,14 +10084,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s27/t01_988 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_1/set_i_199 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair66" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_1/curr_c_i_1__1097 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_1/t11_0 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/t01 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s25/t10_993 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t01_990 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_198 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair67" *) 
@@ -7120,6 +10124,16 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s23/t00_992 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s31/i_m1_0/set_i_191 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair64" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_1/curr_c_i_1__805 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_1/t11_0 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t11_989 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t01_990 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_188 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair67" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -7139,6 +10153,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_o/i_m1_1/t11_0 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_s20/i_m1_0/curr_c_i_1__136 
+       (.I0(weights_3_int_dr[18]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_s20/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s21/t01_224 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_s20/i_m1_0/curr_c_reg 
@@ -7148,6 +10170,23 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_s20/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_s20/i_m1_1/curr_c_i_1__135 
+       (.I0(weights_3_int_dr[18]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s20/t01_225 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_s20/i_m1_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s20/i_m1_1/set_i_219 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_s20/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_s31/i_m0_0/curr_c_reg 
@@ -7156,6 +10195,29 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s31/t00_196 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_s31/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_m0_1/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s31/t01_195 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_14/i_mux_dr_o/curr_c_i_1 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_206 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_207 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_net_46 [0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_14/i_mux_dr_o/curr_c_i_1__0 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_208 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_209 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_net_46 [1]));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -7175,6 +10237,15 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_o/t01_208 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_14/i_mux_dr_o/i_m1_0/curr_c_i_1__1101 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_207 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_206 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t11_209 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t01_208 ),
+        .O(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_14/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -7183,6 +10254,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_o/t10_207 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_14/i_mux_dr_o/i_m1_1/curr_c_i_1__1100 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11_209 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01_208 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t10_207 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t00_206 ),
+        .O(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -7247,6 +10327,42 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_0/curr_c_i_1__867 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t11_1075 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t01_1076 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_217 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_0/curr_c_i_1__868 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t10_1073 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t00_1074 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_216 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_0/curr_c_i_1__891 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t11_1095 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t01_1096 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_213 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_0/curr_c_i_1__892 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t10_1093 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t00_1094 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_212 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -7255,6 +10371,42 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_0/t10_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_1/curr_c_i_1__869 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t11_1071 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t01_1072 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_215 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_1/curr_c_i_1__870 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t10_1069 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t00_1070 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_214 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_1/curr_c_i_1__893 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t11_1091 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t01_1092 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_211 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_1/curr_c_i_1__894 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t10_1089 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t00_1090 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_210 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -7265,22 +10417,38 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair68" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s20/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_m0_1/set_i_2 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s20/t01_225 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   LUT2 #(
     .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s20/i_m1_1/curr_c_i_1__1229 
+       (.I0(weights_3_int_dr[13]),
+        .I1(curr_c_i_1__1361_i_1_n_4),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s20/i_m1_1/set_i_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair68" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s20/i_m1_1/curr_c_i_1__1333 
        (.I0(weights_3_int_dr[19]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s20/t01_225 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair68" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s20/i_m1_1/curr_c_i_1__149 
-       (.I0(curr_c_i_1__136_i_1_n_4),
+       (.I0(weights_3_int_dr[18]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s20/t01_225 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
@@ -7301,6 +10469,13 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s21/t01_224 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s21/i_m1_1/curr_c_i_1__1230 
+       (.I0(weights_3_int_dr[13]),
+        .I1(din_3_int_dr[4]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s21/i_m1_1/set_i_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair69" *) 
   LUT3 #(
     .INIT(8'hA8)) 
@@ -7314,7 +10489,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s21/i_m1_1/curr_c_i_1__150 
-       (.I0(curr_c_i_1__136_i_1_n_4),
+       (.I0(weights_3_int_dr[18]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s21/t01_224 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_m0_1/set_i_0 ));
@@ -7364,11 +10539,61 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s31/t11_223 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_i_1__1250 
+       (.I0(curr_c_i_1__1361_i_1_n_4),
+        .I1(din_3_int_dr[4]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1249 
+       (.I0(din_3_int_dr[4]),
+        .I1(curr_c_i_1__1361_i_1_n_4),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair70" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1301 
+       (.I0(weights_3_int_dr[12]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_m0_1/set_i_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair70" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__133 
+       (.I0(weights_3_int_dr[13]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s20/i_m1_1/set_i_219 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair71" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/curr_c_i_1__1302 
-       (.I0(curr_c_i_1__1301_i_1_n_4),
+       (.I0(weights_3_int_dr[12]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/t00 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s12/i_11.i_xor_dr/t11 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_m0_1/set_i_3 ));
@@ -7382,25 +10607,37 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s12/i_11.i_xor_dr/t11 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s20/i_m1_0/set_i_218 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/curr_c_reg 
-       (.C(top_nenet_net_57),
+       (.C(din_3_int_dr[4]),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/t00 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_11/curr_c_reg 
-       (.C(top_nenet_net_96),
+       (.C(curr_c_i_1__1361_i_1_n_4),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_gen_dr_s12/i_11.i_xor_dr/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_2/i_mux_dr_o/curr_c_i_1 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_231 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_232 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_net_7 [0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_2/i_mux_dr_o/curr_c_i_1__0 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_233 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_234 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_net_7 [1]));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -7420,6 +10657,15 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_o/t01_233 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_2/i_mux_dr_o/i_m1_0/curr_c_i_1__1107 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_232 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_231 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t11_234 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t01_233 ),
+        .O(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_230 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_2/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -7428,6 +10674,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_o/t10_232 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_2/i_mux_dr_o/i_m1_1/curr_c_i_1__1106 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11_234 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01_233 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t10_232 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t00_231 ),
+        .O(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i_235 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -7492,6 +10747,42 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_0/curr_c_i_1__969 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t11_1288 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t01_1289 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_243 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_0/curr_c_i_1__970 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t10_1286 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t00_1287 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_242 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_0/curr_c_i_1__993 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t11_1308 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t01_1309 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_239 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_0/curr_c_i_1__994 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t10_1306 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t00_1307 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_238 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -7500,6 +10791,42 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_0/t10_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_1/curr_c_i_1__971 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t11_1284 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t01_1285 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_241 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_1/curr_c_i_1__972 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t10_1282 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t00_1283 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_240 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_1/curr_c_i_1__995 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t11_1304 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t01_1305 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_237 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_1/curr_c_i_1__996 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t10_1302 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t00_1303 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_236 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -7510,22 +10837,38 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  (* SOFT_HLUTNM = "soft_lutpair72" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_s20/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_m0_1/set_i_2 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s20/t01_251 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   LUT2 #(
     .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_s20/i_m1_1/curr_c_i_1__1223 
+       (.I0(weights_0_int_dr[13]),
+        .I1(din_0_int_dr[5]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_s20/i_m1_1/set_i_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair72" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_s20/i_m1_1/curr_c_i_1__1327 
        (.I0(weights_0_int_dr[19]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s20/t01_251 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair72" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_s20/i_m1_1/curr_c_i_1__163 
        (.I0(weights_0_int_dr[18]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s20/t01_251 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
@@ -7545,6 +10888,13 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s21/t01_250 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_s21/i_m1_1/curr_c_i_1__1224 
+       (.I0(weights_0_int_dr[13]),
+        .I1(din_0_int_dr[4]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_s21/i_m1_1/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair73" *) 
   LUT3 #(
@@ -7609,6 +10959,56 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s31/t11_249 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_i_1__1232 
+       (.I0(din_0_int_dr[5]),
+        .I1(din_0_int_dr[4]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1231 
+       (.I0(din_0_int_dr[4]),
+        .I1(din_0_int_dr[5]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair74" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1271 
+       (.I0(weights_0_int_dr[12]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_m0_1/set_i_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair74" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__99 
+       (.I0(weights_0_int_dr[13]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s20/i_m1_1/set_i_245 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair75" *) 
   LUT3 #(
     .INIT(8'hA8)) 
@@ -7627,21 +11027,19 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s12/i_11.i_xor_dr/t11 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_m0_1/set_i_3 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/curr_c_reg 
-       (.C(top_nenet_net_98),
+       (.C(din_0_int_dr[4]),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/t00 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_11/curr_c_reg 
-       (.C(top_nenet_net_97),
+       (.C(din_0_int_dr[5]),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -7772,22 +11170,20 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_271 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair81" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s20/i_m1_1/curr_c_i_1__1346 
-       (.I0(top_nenet_net_100),
+       (.I0(curr_c_i_1__1346_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s20/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_270 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair81" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s20/i_m1_1/curr_c_i_1__1347 
-       (.I0(top_nenet_net_100),
+       (.I0(curr_c_i_1__1346_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s20/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_1/set_i_269 ));
@@ -7814,10 +11210,18 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s20/i_m1_1/curr_c_i_1__169 
-       (.I0(curr_c_i_1__169_i_1_n_4),
+       (.I0(weights_1_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s20/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t01_3 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s20/i_m1_1/curr_c_i_1__172 
+       (.I0(weights_1_int_dr[0]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t00_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m0_0/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -7828,12 +11232,18 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s20/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s21/i_m1_1/curr_c_i_1__1241 
+       (.I0(curr_c_i_1__1241_i_1_n_4),
+        .I1(curr_c_i_1__1241_i_2_n_4),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s21/i_m1_1/set_i_5 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair83" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s21/i_m1_1/curr_c_i_1__1285 
-       (.I0(top_nenet_net_100),
+       (.I0(curr_c_i_1__1346_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_0/set_i_279 ));
@@ -7856,22 +11266,20 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s33/i_m1_1/set_i_277 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair83" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s21/i_m1_1/curr_c_i_1__1288 
-       (.I0(top_nenet_net_100),
+       (.I0(curr_c_i_1__1346_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_276 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair85" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s21/i_m1_1/curr_c_i_1__1377 
-       (.I0(top_nenet_net_100),
+       (.I0(curr_c_i_1__1346_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_261 ));
@@ -7930,12 +11338,11 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t01_3 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair87" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s22/i_m1_1/curr_c_i_1__1343 
-       (.I0(top_nenet_net_100),
+       (.I0(curr_c_i_1__1346_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s22/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_273 ));
@@ -7958,12 +11365,11 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_1/set_i_267 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair87" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s22/i_m1_1/curr_c_i_1__1350 
-       (.I0(top_nenet_net_100),
+       (.I0(curr_c_i_1__1346_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s22/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_1/set_i_266 ));
@@ -7981,10 +11387,18 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s22/i_m1_1/curr_c_i_1__170 
-       (.I0(curr_c_i_1__169_i_1_n_4),
+       (.I0(weights_1_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s22/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t00_2 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m0_0/set_i_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s22/i_m1_1/curr_c_i_1__171 
+       (.I0(weights_1_int_dr[0]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s22/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t01_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m0_1/set_i_0 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -7995,6 +11409,13 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s22/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m0_0/curr_c_i_1__1242 
+       (.I0(din_1_int_dr[2]),
+        .I1(din_1_int_dr[0]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m0_0/curr_c_reg 
@@ -8003,6 +11424,13 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t00_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m0_1/curr_c_i_1__1240 
+       (.I0(din_1_int_dr[2]),
+        .I1(curr_c_i_1__1241_i_2_n_4),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -8013,6 +11441,13 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t01_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m1_1/curr_c_i_1__1239 
+       (.I0(curr_c_i_1__1241_i_1_n_4),
+        .I1(din_1_int_dr[0]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m1_1/set_i_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair90" *) 
   LUT3 #(
     .INIT(8'hA8)) 
@@ -8022,22 +11457,20 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_281 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair91" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m1_1/curr_c_i_1__1284 
-       (.I0(top_nenet_net_100),
+       (.I0(curr_c_i_1__1346_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_280 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair91" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m1_1/curr_c_i_1__1289 
-       (.I0(top_nenet_net_100),
+       (.I0(curr_c_i_1__1346_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_1/set_i_275 ));
@@ -8051,12 +11484,11 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m1_1/set_i_274 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair92" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m1_1/curr_c_i_1__1374 
-       (.I0(top_nenet_net_100),
+       (.I0(curr_c_i_1__1346_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_264 ));
@@ -8115,6 +11547,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s30/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s30/i_m1_0/curr_c_i_1__178 
+       (.I0(weights_1_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s30/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s30/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m0_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s30/i_m1_0/curr_c_reg 
@@ -8123,6 +11563,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s30/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s30/i_m1_1/curr_c_i_1__177 
+       (.I0(weights_1_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s30/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s30/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m0_1/set_i_9 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -8151,6 +11599,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/i_m1_0/curr_c_i_1__180 
+       (.I0(weights_1_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m1_0/set_i_10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/i_m1_0/curr_c_reg 
@@ -8159,6 +11615,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/i_m1_1/curr_c_i_1__179 
+       (.I0(weights_1_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m1_1/set_i_11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -8169,15 +11633,28 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_i_1__1258 
+       (.I0(curr_c_i_1__1241_i_2_n_4),
+        .I1(din_1_int_dr[0]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_reg 
-       (.C(top_nenet_net_128),
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1257 
+       (.I0(din_1_int_dr[0]),
+        .I1(curr_c_i_1__1241_i_2_n_4),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair94" *) 
   LUT3 #(
@@ -8192,16 +11669,15 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1318 
-       (.I0(din_1_int_dr[3]),
+       (.I0(curr_c_i_1__1241_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m1_1/set_i_12 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_reg 
-       (.C(top_nenet_net_128),
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -8220,16 +11696,15 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/curr_c_i_1__1316 
-       (.I0(din_1_int_dr[3]),
+       (.I0(curr_c_i_1__1241_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/t00 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s15/i_11.i_xor_dr/t11 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m1_1/set_i_14 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/curr_c_reg 
-       (.C(top_nenet_net_99),
+       (.C(din_1_int_dr[0]),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -8238,7 +11713,7 @@ module top_nenet
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_11/curr_c_reg 
-       (.C(din_1_int_dr[1]),
+       (.C(curr_c_i_1__1241_i_2_n_4),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -8262,14 +11737,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair96" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/i_m1_0/curr_c_i_1__1111 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/i_m1_0/t10_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/t00 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s25/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t00 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_1/set_i_299 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair97" *) 
@@ -8282,14 +11757,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s23/t01 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_1/set_i_298 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair98" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/i_m1_0/curr_c_i_1__1113 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/i_m1_0/t10_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/t00 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s23/t00 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_0/set_i_297 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair99" *) 
@@ -8332,6 +11807,16 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s27/t00 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_285 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair98" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/i_m1_0/curr_c_i_1__356 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_284 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -8351,14 +11836,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s23/t01 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_295 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair101" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/i_m1_1/curr_c_i_1__1116 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/i_m1_1/t11_0 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/t01 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s25/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t00 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_1/set_i_294 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair102" *) 
@@ -8371,14 +11856,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s27/t00 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_293 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair103" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/i_m1_1/curr_c_i_1__1118 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/i_m1_1/t11_0 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/t01 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s23/t00 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_0/set_i_292 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair101" *) 
@@ -8411,6 +11896,16 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s27/t00 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m1_0/set_i_283 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair103" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/i_m1_1/curr_c_i_1__358 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/i_m1_1/t11_0 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_282 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/i_m1_1/curr_c_reg 
@@ -8420,6 +11915,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_o/i_m1_1/t11_0 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_s20/i_m1_0/curr_c_i_1__184 
+       (.I0(weights_1_int_dr[18]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_s20/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s21/t01_324 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_s20/i_m1_0/curr_c_reg 
@@ -8428,6 +11931,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_s20/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_s20/i_m1_1/curr_c_i_1__183 
+       (.I0(weights_1_int_dr[18]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s20/t01_325 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -8456,6 +11967,20 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s31/t01_290 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_6/i_mux_dr_o/curr_c_i_1 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_305 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_306 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_net_20 [0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_6/i_mux_dr_o/curr_c_i_1__0 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_307 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_308 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_net_20 [1]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_6/i_mux_dr_o/i_m0_0/curr_c_reg 
@@ -8474,6 +11999,15 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_o/t01_307 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_6/i_mux_dr_o/i_m1_0/curr_c_i_1__1121 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_306 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_305 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t11_308 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t01_307 ),
+        .O(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_304 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_6/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -8482,6 +12016,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_o/t10_306 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_6/i_mux_dr_o/i_m1_1/curr_c_i_1__1120 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11_308 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01_307 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t10_306 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t00_305 ),
+        .O(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i_309 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -8546,6 +12089,42 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_0/curr_c_i_1__419 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t11_526 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t01_527 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_317 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_0/curr_c_i_1__420 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t10_524 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t00_525 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_316 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_0/curr_c_i_1__443 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t11_538 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t01_539 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_313 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_0/curr_c_i_1__444 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s50/t10_536 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s50/t00_537 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_312 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -8554,6 +12133,42 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_0/t10_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_1/curr_c_i_1__421 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t11_522 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t01_523 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_315 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_1/curr_c_i_1__422 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t10_520 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t00_521 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_314 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_1/curr_c_i_1__445 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t11_534 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t01_535 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_311 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_1/curr_c_i_1__446 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s51/t10_532 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s51/t00_533 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_310 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -8573,6 +12188,13 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s20/t01_325 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_s20/i_m1_1/curr_c_i_1__1225 
+       (.I0(weights_1_int_dr[13]),
+        .I1(din_1_int_dr[5]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_s20/i_m1_1/set_i_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair104" *) 
   LUT3 #(
     .INIT(8'hA8)) 
@@ -8586,7 +12208,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_s20/i_m1_1/curr_c_i_1__197 
-       (.I0(curr_c_i_1__184_i_1_n_4),
+       (.I0(weights_1_int_dr[18]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_s20/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s20/t01_325 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_m0_1/set_i ));
@@ -8609,6 +12231,13 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s21/t01_324 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_s21/i_m1_1/curr_c_i_1__1226 
+       (.I0(weights_1_int_dr[13]),
+        .I1(curr_c_i_1__1346_i_1_n_4),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_s21/i_m1_1/set_i_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair105" *) 
   LUT3 #(
     .INIT(8'hA8)) 
@@ -8622,7 +12251,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_s21/i_m1_1/curr_c_i_1__198 
-       (.I0(curr_c_i_1__184_i_1_n_4),
+       (.I0(weights_1_int_dr[18]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s21/t01_324 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_m0_1/set_i_0 ));
@@ -8672,21 +12301,34 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s31/t11_323 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_i_1__1238 
+       (.I0(din_1_int_dr[5]),
+        .I1(curr_c_i_1__1346_i_1_n_4),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_reg 
-       (.C(top_nenet_net_129),
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1237 
+       (.I0(curr_c_i_1__1346_i_1_n_4),
+        .I1(din_1_int_dr[5]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair106" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1281 
-       (.I0(curr_c_i_1__1281_i_1_n_4),
+       (.I0(weights_1_int_dr[12]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_m0_1/set_i_2 ));
@@ -8700,11 +12342,10 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s20/i_m1_1/set_i_319 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_reg 
-       (.C(top_nenet_net_129),
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -8714,7 +12355,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/curr_c_i_1__1282 
-       (.I0(curr_c_i_1__1281_i_1_n_4),
+       (.I0(weights_1_int_dr[12]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/t00 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s12/i_11.i_xor_dr/t11 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_m0_1/set_i_3 ));
@@ -8728,11 +12369,10 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s12/i_11.i_xor_dr/t11 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s20/i_m1_0/set_i_318 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_gen_dr_s12/i_11.i_xor_dr/i_xnor_00/curr_c_reg 
-       (.C(top_nenet_net_100),
+       (.C(curr_c_i_1__1346_i_1_n_4),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -8863,39 +12503,89 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_o/i_m1_1/t11_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  (* SOFT_HLUTNM = "soft_lutpair112" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/curr_c_i_1__1353 
+       (.I0(din_2_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t01_3 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_345 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair113" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/curr_c_i_1__1354 
+       (.I0(curr_c_i_1__1228_i_1_n_4),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t01_3 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_344 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair113" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/curr_c_i_1__1355 
-       (.I0(top_nenet_net_94),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_2 ),
+       (.I0(curr_c_i_1__1228_i_1_n_4),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_1/set_i_343 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair112" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/curr_c_i_1__1356 
        (.I0(din_2_int_dr[5]),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_2 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_342 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair114" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/curr_c_i_1__1379 
        (.I0(din_2_int_dr[5]),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_6 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_339 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  (* SOFT_HLUTNM = "soft_lutpair114" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/curr_c_i_1__203 
+       (.I0(weights_2_int_dr[0]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t01_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/curr_c_i_1__206 
+       (.I0(weights_2_int_dr[0]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_1/set_i_12 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s20/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s21/i_m1_1/curr_c_i_1__1247 
+       (.I0(curr_c_i_1__1247_i_1_n_4),
+        .I1(curr_c_i_1__1247_i_2_n_4),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s21/i_m1_1/set_i_5 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair115" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s21/i_m1_1/curr_c_i_1__1295 
-       (.I0(top_nenet_net_94),
+       (.I0(curr_c_i_1__1228_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_0/set_i_353 ));
@@ -8918,32 +12608,31 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s33/i_m1_1/set_i_351 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair115" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s21/i_m1_1/curr_c_i_1__1298 
-       (.I0(top_nenet_net_94),
+       (.I0(curr_c_i_1__1228_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s21/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_350 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair117" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s21/i_m1_1/curr_c_i_1__1383 
-       (.I0(top_nenet_net_94),
+       (.I0(curr_c_i_1__1228_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s21/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_335 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair117" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s21/i_m1_1/curr_c_i_1__1384 
        (.I0(din_2_int_dr[5]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s21/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s33/i_m1_0/set_i_334 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair118" *) 
@@ -8982,22 +12671,31 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_2 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s22/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_1/set_i_13 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t01_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair119" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s22/i_m1_1/curr_c_i_1__1351 
-       (.I0(top_nenet_net_94),
+       (.I0(curr_c_i_1__1228_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s22/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_347 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair120" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s22/i_m1_1/curr_c_i_1__1352 
        (.I0(din_2_int_dr[5]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s22/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t01_3 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_346 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair120" *) 
@@ -9009,12 +12707,11 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_1/set_i_341 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair119" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s22/i_m1_1/curr_c_i_1__1358 
-       (.I0(top_nenet_net_94),
+       (.I0(curr_c_i_1__1228_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s22/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_1/set_i_340 ));
@@ -9032,10 +12729,18 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s22/i_m1_1/curr_c_i_1__204 
-       (.I0(curr_c_i_1__203_i_1_n_4),
+       (.I0(weights_2_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s22/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_2 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_0/set_i_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s22/i_m1_1/curr_c_i_1__205 
+       (.I0(weights_2_int_dr[0]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s22/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t01_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_1/set_i_0 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -9046,6 +12751,13 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s22/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m0_0/curr_c_i_1__1248 
+       (.I0(din_2_int_dr[2]),
+        .I1(din_2_int_dr[0]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m0_0/curr_c_reg 
@@ -9054,6 +12766,13 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m0_1/curr_c_i_1__1246 
+       (.I0(din_2_int_dr[2]),
+        .I1(curr_c_i_1__1247_i_2_n_4),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -9064,6 +12783,13 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t01_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m1_1/curr_c_i_1__1245 
+       (.I0(curr_c_i_1__1247_i_1_n_4),
+        .I1(din_2_int_dr[0]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m1_1/set_i_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair122" *) 
   LUT3 #(
     .INIT(8'hA8)) 
@@ -9073,22 +12799,20 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_355 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair123" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m1_1/curr_c_i_1__1294 
-       (.I0(top_nenet_net_94),
+       (.I0(curr_c_i_1__1228_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t01_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_354 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair123" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m1_1/curr_c_i_1__1299 
-       (.I0(top_nenet_net_94),
+       (.I0(curr_c_i_1__1228_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_1/set_i_349 ));
@@ -9102,12 +12826,11 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m1_1/set_i_348 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair124" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m1_1/curr_c_i_1__1380 
-       (.I0(top_nenet_net_94),
+       (.I0(curr_c_i_1__1228_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_2 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_338 ));
@@ -9159,12 +12882,37 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_1/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/i_m1_0/curr_c_i_1__212 
+       (.I0(weights_2_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/i_m1_0/curr_c_reg 
        (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_0/set_i_5 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/i_m1_1/curr_c_i_1__211 
+       (.I0(weights_2_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_1/set_i_9 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -9193,6 +12941,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/i_m1_0/curr_c_i_1__214 
+       (.I0(weights_2_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_0/set_i_10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/i_m1_0/curr_c_reg 
@@ -9201,6 +12957,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/i_m1_1/curr_c_i_1__213 
+       (.I0(weights_2_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_1/set_i_11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -9211,11 +12975,61 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_i_1__1260 
+       (.I0(curr_c_i_1__1247_i_2_n_4),
+        .I1(din_2_int_dr[0]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1259 
+       (.I0(din_2_int_dr[0]),
+        .I1(curr_c_i_1__1247_i_2_n_4),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair126" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1321 
+       (.I0(din_2_int_dr[2]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_1/set_i_13 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair126" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1322 
+       (.I0(curr_c_i_1__1247_i_1_n_4),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_1/set_i_12 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_1 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair127" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/curr_c_i_1__1319 
-       (.I0(curr_c_i_1__1248_i_1_n_4),
+       (.I0(din_2_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/t00 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s15/i_11.i_xor_dr/t11 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_0/set_i_15 ));
@@ -9224,26 +13038,24 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/curr_c_i_1__1320 
-       (.I0(din_2_int_dr[3]),
+       (.I0(curr_c_i_1__1247_i_1_n_4),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/t00 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s15/i_11.i_xor_dr/t11 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_1/set_i_14 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/curr_c_reg 
-       (.C(top_nenet_net_46),
+       (.C(din_2_int_dr[0]),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_00/t00 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_gen_dr_s15/i_11.i_xor_dr/i_xnor_11/curr_c_reg 
-       (.C(top_nenet_net_101),
+       (.C(curr_c_i_1__1247_i_2_n_4),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -9297,14 +13109,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s27/t01 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_1/set_i_371 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair129" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/i_m1_0/curr_c_i_1__1126 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/i_m1_0/t10_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/t00 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t01_696 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s23/t01_696 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_1/set_i_370 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair130" *) 
@@ -9317,15 +13129,25 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s23/t00_694 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_0/set_i_369 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair131" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/i_m1_0/curr_c_i_1__1128 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/i_m1_0/t10_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/t00 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s25/t10_695 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t01_692 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_0/set_i_368 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair129" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/i_m1_0/curr_c_i_1__577 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t01_692 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_359 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair130" *) 
   LUT4 #(
@@ -9366,14 +13188,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s23/t00_694 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s31/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair132" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/i_m1_1/curr_c_i_1__1129 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/i_m1_1/t11_0 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/t01 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t01_696 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s23/t01_696 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_367 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair133" *) 
@@ -9386,14 +13208,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s27/t01 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_1/set_i_366 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair134" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/i_m1_1/curr_c_i_1__1131 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/i_m1_1/t11_0 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/t01 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s25/t10_695 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t01_692 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_365 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair135" *) 
@@ -9405,6 +13227,16 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s27/t11 ),
         .I3(\i_cmb_dr_ff/i_mux_dr_s23/t00_694 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_0/set_i_364 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair132" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/i_m1_1/curr_c_i_1__579 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/i_m1_1/t11_0 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s23/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s20/t01_692 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_357 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair135" *) 
   LUT4 #(
@@ -9425,6 +13257,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_o/i_m1_1/t11_0 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_s20/i_m1_0/curr_c_i_1__218 
+       (.I0(weights_2_int_dr[18]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_s20/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s21/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_s20/i_m1_0/curr_c_reg 
@@ -9433,6 +13273,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_s20/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_s20/i_m1_1/curr_c_i_1__217 
+       (.I0(weights_2_int_dr[18]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_s20/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s20/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -9489,24 +13337,32 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_gen_dr_s110/i_11.i_xor_dr/t11_1211 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s27/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair136" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/i_m1_0/curr_c_i_1__1134 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/i_m1_0/t10_3 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/t00_2 ),
-        .I2(top_nenet_net_118),
+        .I2(weights_0_int_dr[21]),
         .O(\i_cmb_dr_ff/i_mux_dr_s23/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  (* SOFT_HLUTNM = "soft_lutpair137" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/i_m1_0/curr_c_i_1__1135 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_1208 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1209 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s20/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair137" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/i_m1_0/curr_c_i_1__1136 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/i_m1_0/t10_3 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/t00_2 ),
-        .I2(top_nenet_net_116),
+        .I2(weights_0_int_dr[20]),
         .O(\i_cmb_dr_ff/i_mux_dr_s23/i_m0_0/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
@@ -9528,24 +13384,32 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_gen_dr_s110/i_11.i_xor_dr/t11_1211 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s27/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair138" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/i_m1_1/curr_c_i_1__1138 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/i_m1_1/t11_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/t01_0 ),
-        .I2(top_nenet_net_118),
+        .I2(weights_0_int_dr[21]),
         .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  (* SOFT_HLUTNM = "soft_lutpair139" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/i_m1_1/curr_c_i_1__1139 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_1208 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1209 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s23/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair139" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/i_m1_1/curr_c_i_1__1140 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/i_m1_1/t11_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/t01_0 ),
-        .I2(top_nenet_net_116),
+        .I2(weights_0_int_dr[20]),
         .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m1_0/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
@@ -9557,6 +13421,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_o/i_m1_1/t11_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s40/i_m1_0/curr_c_i_1__238 
+       (.I0(weights_0_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_594 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s40/i_m1_0/curr_c_reg 
@@ -9565,6 +13437,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s40/i_m1_1/curr_c_i_1__237 
+       (.I0(weights_0_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_593 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -9593,6 +13473,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s41/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s41/i_m1_0/curr_c_i_1__242 
+       (.I0(weights_0_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s41/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -9601,6 +13489,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s41/i_m1_1/curr_c_i_1__241 
+       (.I0(weights_0_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s41/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -9629,6 +13525,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s42/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s42/i_m1_0/curr_c_i_1__240 
+       (.I0(weights_0_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s42/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m0_0/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s42/i_m1_0/curr_c_reg 
@@ -9637,6 +13541,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s42/i_m1_1/curr_c_i_1__239 
+       (.I0(weights_0_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s42/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m0_1/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -9665,6 +13577,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s43/i_m1_0/curr_c_i_1__244 
+       (.I0(weights_0_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m1_0/set_i_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -9673,6 +13593,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s43/i_m1_1/curr_c_i_1__243 
+       (.I0(weights_0_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m1_1/set_i_3 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -9701,6 +13629,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s50/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s50/i_m1_0/curr_c_i_1__246 
+       (.I0(weights_0_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m0_0/set_i_4 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s50/i_m1_0/curr_c_reg 
@@ -9709,6 +13645,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s50/i_m1_1/curr_c_i_1__245 
+       (.I0(weights_0_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m0_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -9737,6 +13681,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s51/i_m1_0/curr_c_i_1__248 
+       (.I0(weights_0_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m1_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -9745,6 +13697,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s51/i_m1_1/curr_c_i_1__247 
+       (.I0(weights_0_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m1_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -9773,6 +13733,60 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t01_0 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/curr_c_i_1__1141 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t11_1198 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s34/t01_1199 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_385 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/curr_c_i_1__1142 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t10_1194 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s34/t00_1195 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_384 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/curr_c_i_1__159 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s31/t10_228 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s31/t00_229 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_383 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/curr_c_i_1__160 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s30/t10_226 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s30/t00_227 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_382 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/curr_c_i_1__909 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t11_1172 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t01_1170 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_377 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/curr_c_i_1__910 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s35/t11_1171 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t00_1173 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_376 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -9781,6 +13795,24 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/t10_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_1/curr_c_i_1__161 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s30/t10_226 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s30/t00_227 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_381 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_1/curr_c_i_1__162 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s31/t10_228 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s31/t00_229 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_380 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair140" *) 
   LUT4 #(
@@ -9802,15 +13834,33 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s35/t01_1197 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_378 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair140" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_1/curr_c_i_1__911 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_1/t11_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t01_0 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s37/t11_1192 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t01_1170 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_1/set_i_375 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_1/curr_c_i_1__912 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s35/t11_1171 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s35/t01_1197 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_374 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_1/curr_c_i_1__913 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t11_1172 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s35/t00_1193 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_373 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair141" *) 
   LUT4 #(
@@ -9831,6 +13881,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_1/t11_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s40/i_m1_0/curr_c_i_1__262 
+       (.I0(weights_0_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/t00_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s40/i_m1_0/curr_c_reg 
@@ -9840,6 +13898,31 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s40/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s40/i_m1_1/curr_c_i_1__261 
+       (.I0(weights_0_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/t01_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s40/i_m1_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_1251 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s40/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s41/i_m1_0/curr_c_i_1__266 
+       (.I0(weights_0_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/t00_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -9848,6 +13931,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s41/i_m1_1/curr_c_i_1__265 
+       (.I0(weights_0_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/t01_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -9869,12 +13960,37 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s42/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_1255 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_1/t01_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s42/i_m1_0/curr_c_i_1__264 
+       (.I0(weights_0_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/t00_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_0/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s42/i_m1_0/curr_c_reg 
        (.C(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_1246 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s42/i_m1_1/curr_c_i_1__263 
+       (.I0(weights_0_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/t01_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_1/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -9903,6 +14019,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s43/i_m1_0/curr_c_i_1__268 
+       (.I0(weights_0_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m1_0/set_i_4 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -9911,6 +14035,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s43/i_m1_1/curr_c_i_1__267 
+       (.I0(weights_0_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m1_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -9932,12 +14064,37 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_1/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/i_m1_0/curr_c_i_1__270 
+       (.I0(weights_0_int_dr[12]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/i_m1_0/curr_c_reg 
        (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m1_0/set_i ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/i_m1_1/curr_c_i_1__269 
+       (.I0(weights_0_int_dr[12]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -9966,6 +14123,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/i_m1_0/curr_c_i_1__272 
+       (.I0(weights_0_int_dr[13]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m1_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -9974,6 +14139,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/i_m1_1/curr_c_i_1__271 
+       (.I0(weights_0_int_dr[13]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m1_1/set_i_9 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -10002,6 +14175,60 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t01_0 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/curr_c_i_1__1143 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s34/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_399 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/curr_c_i_1__1144 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s34/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_398 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/curr_c_i_1__193 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s31/t10_302 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s31/t00_303 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_397 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/curr_c_i_1__194 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s30/t10_300 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s30/t00_301 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_396 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/curr_c_i_1__359 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s35/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_391 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/curr_c_i_1__360 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_390 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -10010,6 +14237,24 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/t10_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_1/curr_c_i_1__195 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s30/t10_300 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s30/t00_301 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_395 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_1/curr_c_i_1__196 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s31/t10_302 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s31/t00_303 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_394 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair142" *) 
   LUT4 #(
@@ -10041,14 +14286,32 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s37/t01 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_1/set_i_389 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_1/curr_c_i_1__362 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s35/t01_449 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_388 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_1/curr_c_i_1__363 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s35/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s35/t00_448 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_387 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair143" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_1/curr_c_i_1__364 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_1/t11_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t01_0 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s37/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t00 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_0/set_i_386 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
@@ -10060,6 +14323,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_1/t11_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s40/i_m1_0/curr_c_i_1__286 
+       (.I0(weights_1_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/t00_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s40/i_m1_0/curr_c_reg 
@@ -10068,6 +14339,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s40/i_m1_1/curr_c_i_1__285 
+       (.I0(weights_1_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/t01_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -10078,6 +14357,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s40/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s41/i_m1_0/curr_c_i_1__290 
+       (.I0(weights_1_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/t00_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -10086,6 +14373,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s41/i_m1_1/curr_c_i_1__289 
+       (.I0(weights_1_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/t01_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -10114,6 +14409,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_10/t01_2 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s42/i_m1_0/curr_c_i_1__288 
+       (.I0(weights_1_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/t00_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m0_0/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s42/i_m1_0/curr_c_reg 
@@ -10122,6 +14425,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s42/i_m1_1/curr_c_i_1__287 
+       (.I0(weights_1_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/t01_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m0_1/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -10150,6 +14461,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s43/i_m1_0/curr_c_i_1__292 
+       (.I0(weights_1_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m1_0/set_i_4 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -10158,6 +14477,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s43/i_m1_1/curr_c_i_1__291 
+       (.I0(weights_1_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m1_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -10186,6 +14513,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s50/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s50/i_m1_0/curr_c_i_1__294 
+       (.I0(weights_1_int_dr[12]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m0_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s50/i_m1_0/curr_c_reg 
@@ -10194,6 +14529,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s50/i_m1_1/curr_c_i_1__293 
+       (.I0(weights_1_int_dr[12]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m0_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -10222,6 +14565,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s51/i_m1_0/curr_c_i_1__296 
+       (.I0(weights_1_int_dr[13]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m1_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -10230,6 +14581,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s51/i_m1_1/curr_c_i_1__295 
+       (.I0(weights_1_int_dr[13]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m1_1/set_i_9 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -10262,7 +14621,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_o/i_m1_0/curr_c_i_1__19 
-       (.I0(curr_c_i_1__19_i_1_n_4),
+       (.I0(weights_1_int_dr[22]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_o/i_m1_0/t10_1 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_o/t00 ),
         .O(\i_cmb_dr_ff/gen_lo[0].i_c/set_i_415 ));
@@ -10316,14 +14675,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s43/t01 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_1/set_i_406 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair147" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_o/i_m1_0/curr_c_i_1__367 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_o/i_m1_0/t10_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_o/t00 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s43/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s43/t00 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_0/set_i_405 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair145" *) 
@@ -10349,7 +14708,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_o/i_m1_1/curr_c_i_1__21 
-       (.I0(curr_c_i_1__19_i_1_n_4),
+       (.I0(weights_1_int_dr[22]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_o/i_m1_1/t11_0 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_o/t01 ),
         .O(\i_cmb_dr_ff/gen_lo[2].i_c/set_i_413 ));
@@ -10413,14 +14772,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s42/t00_446 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m1_0/set_i_401 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair151" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_o/i_m1_1/curr_c_i_1__372 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_o/i_m1_1/t11_0 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_o/t01 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s43/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s43/t00 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m1_0/set_i_400 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
@@ -10576,6 +14935,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s37/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s40/i_m1_0/curr_c_i_1__312 
+       (.I0(weights_1_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_519 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s40/i_m1_0/curr_c_reg 
@@ -10584,6 +14951,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s40/i_m1_1/curr_c_i_1__311 
+       (.I0(weights_1_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_518 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -10612,6 +14987,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s41/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s41/i_m1_0/curr_c_i_1__316 
+       (.I0(weights_1_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s41/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m1_0/set_i_4 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -10620,6 +15003,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s41/i_m1_1/curr_c_i_1__315 
+       (.I0(weights_1_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s41/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m1_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -10648,6 +15039,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s42/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s42/i_m1_0/curr_c_i_1__314 
+       (.I0(weights_1_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s42/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m0_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s42/i_m1_0/curr_c_reg 
@@ -10656,6 +15055,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s42/i_m1_1/curr_c_i_1__313 
+       (.I0(weights_1_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s42/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m0_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -10684,6 +15091,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s43/i_m1_0/curr_c_i_1__318 
+       (.I0(weights_1_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m1_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -10692,6 +15107,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s43/i_m1_1/curr_c_i_1__317 
+       (.I0(weights_1_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m1_1/set_i_9 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -10720,6 +15143,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s50/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s50/i_m1_0/curr_c_i_1__320 
+       (.I0(weights_1_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m0_0/set_i_10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s50/i_m1_0/curr_c_reg 
@@ -10728,6 +15159,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s50/i_m1_1/curr_c_i_1__319 
+       (.I0(weights_1_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m0_1/set_i_11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -10756,6 +15195,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s51/i_m1_0/curr_c_i_1__322 
+       (.I0(weights_1_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m1_0/set_i_12 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -10764,6 +15211,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s51/i_m1_1/curr_c_i_1__321 
+       (.I0(weights_1_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m1_1/set_i_13 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -10796,7 +15251,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_o/i_m1_0/curr_c_i_1__1023 
-       (.I0(curr_c_i_1__19_i_1_n_4),
+       (.I0(weights_1_int_dr[22]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_o/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_o/t00 ),
         .O(\i_cmb_dr_ff/gen_decode[0].i_gate/set_i ));
@@ -10859,7 +15314,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_o/i_m1_1/curr_c_i_1__1025 
-       (.I0(curr_c_i_1__19_i_1_n_4),
+       (.I0(weights_1_int_dr[22]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_o/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_o/t01 ),
         .O(\i_cmb_dr_ff/gen_decode[2].i_gate/set_i ));
@@ -10918,6 +15373,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_o/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s40/i_m1_0/curr_c_i_1__334 
+       (.I0(weights_1_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s40/i_m1_0/curr_c_reg 
@@ -10926,6 +15389,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s40/i_m1_1/curr_c_i_1__333 
+       (.I0(weights_1_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -10936,6 +15407,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s40/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s41/i_m1_0/curr_c_i_1__338 
+       (.I0(weights_1_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -10944,6 +15423,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s41/i_m1_1/curr_c_i_1__337 
+       (.I0(weights_1_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -10972,6 +15459,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s42/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s42/i_m1_0/curr_c_i_1__336 
+       (.I0(weights_1_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m0_0/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s42/i_m1_0/curr_c_reg 
@@ -10980,6 +15475,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s42/i_m1_1/curr_c_i_1__335 
+       (.I0(weights_1_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m0_1/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -11008,6 +15511,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s43/i_m1_0/curr_c_i_1__340 
+       (.I0(weights_1_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m1_0/set_i_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -11016,6 +15527,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s43/i_m1_1/curr_c_i_1__339 
+       (.I0(weights_1_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m1_1/set_i_3 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -11044,6 +15563,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s50/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s50/i_m1_0/curr_c_i_1__342 
+       (.I0(weights_1_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m0_0/set_i_4 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s50/i_m1_0/curr_c_reg 
@@ -11052,6 +15579,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s50/i_m1_1/curr_c_i_1__341 
+       (.I0(weights_1_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m0_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -11080,6 +15615,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s51/i_m1_0/curr_c_i_1__344 
+       (.I0(weights_1_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m1_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -11088,6 +15631,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s51/i_m1_1/curr_c_i_1__343 
+       (.I0(weights_1_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m1_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -11116,6 +15667,42 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_0/curr_c_i_1__1122 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t10_306 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t00_305 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s28/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_0/curr_c_i_1__1124 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t11_308 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t01_307 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s28/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_0/curr_c_i_1__1145 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_11.i_xor_dr/t00 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_11.i_xor_dr/t11 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s26/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_0/curr_c_i_1__1146 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s24/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -11124,6 +15711,42 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_0/t10_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_1/curr_c_i_1__1119 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t10_306 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t00_305 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s24/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_1/curr_c_i_1__1123 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t11_308 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t01_307 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s24/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_1/curr_c_i_1__1147 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_11.i_xor_dr/t00 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_11.i_xor_dr/t11 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s26/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_1/curr_c_i_1__1148 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s21/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -11256,6 +15879,24 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s28/t00 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_0/set_i_439 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_dr_o/i_m1_0/curr_c_i_1__1154 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_444 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_443 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s24/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s26/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_438 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_dr_o/i_m1_0/curr_c_i_1__423 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_444 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_443 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s26/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s24/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s30/i_m0_1/set_i_421 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair164" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -11366,6 +16007,15 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_dr_s20/i_m0_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s20/i_m0_0/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s20/t00 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_dr_s23/i_m0_0/curr_c_reg 
        (.C(\i_cmb_dr_ff/i_mux_dr_s23/i_m0_0/set_i_1349 ),
         .CE(\<const1> ),
@@ -11381,6 +16031,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s23/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_dr_s23/i_m1_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s23/i_m1_0/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s23/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -11483,6 +16142,24 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_dr_s36/i_m1_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_282 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s36/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_dr_s37/i_m0_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_284 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s37/t00 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_dr_s37/i_m0_1/curr_c_reg 
        (.C(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_285 ),
         .CE(\<const1> ),
@@ -11543,6 +16220,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s42/t11_422 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_dr_s43/i_m0_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_390 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s43/t00 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -11643,25 +16329,55 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s51/t11_424 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_gen_dr_s10/i_11.i_xor_dr/i_xnor_00/curr_c_reg 
-       (.C(top_nenet_net_114),
+       (.C(weights_1_int_dr[20]),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t00 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_gen_dr_s10/i_11.i_xor_dr/i_xnor_11/curr_c_reg 
-       (.C(top_nenet_net_117),
+       (.C(weights_1_int_dr[21]),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_gen_dr_s10/i_11.i_xor_dr/i_xor_01/curr_c_i_1__1266 
+       (.I0(weights_1_int_dr[21]),
+        .I1(weights_1_int_dr[20]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_gen_dr_s10/i_11.i_xor_dr/i_xor_01/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_gen_dr_s10/i_11.i_xor_dr/i_xor_01/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_gen_dr_s10/i_11.i_xor_dr/i_xor_01/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_gen_dr_s10/i_11.i_xor_dr/i_xor_10/curr_c_i_1__1265 
+       (.I0(weights_1_int_dr[20]),
+        .I1(weights_1_int_dr[21]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_gen_dr_s10/i_11.i_xor_dr/i_xor_10/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_gen_dr_s10/i_11.i_xor_dr/i_xor_10/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_14/i_mux_gen_dr_s10/i_11.i_xor_dr/i_xor_10/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -11756,6 +16472,42 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s43/t10_554 ),
         .I3(\i_cmb_dr_ff/i_mux_dr_s41/t00_555 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_0/set_i_468 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/i_m1_0/curr_c_i_1__435 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t11_544 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s42/t01_545 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_1/set_i_463 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/i_m1_0/curr_c_i_1__436 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s40/t11_548 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s40/t01_549 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_1/set_i_462 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/i_m1_0/curr_c_i_1__437 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s40/t10_546 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s40/t00_547 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_0/set_i_461 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/i_m1_0/curr_c_i_1__438 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t10_542 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s42/t00_543 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_0/set_i_460 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -11909,6 +16661,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_11 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m1_0/set_i_476 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s33/i_m1_0/curr_c_i_1__382 
+       (.I0(weights_1_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s33/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_11 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s33/i_m1_0/curr_c_reg 
@@ -11936,6 +16696,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_10 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m1_1/set_i_477 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s33/i_m1_1/curr_c_i_1__381 
+       (.I0(weights_1_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s33/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_10 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s33/i_m1_1/curr_c_reg 
@@ -11949,7 +16717,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s34/i_m1_0/curr_c_i_1__1397 
-       (.I0(curr_c_i_1__1397_i_1_n_4),
+       (.I0(weights_1_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s34/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_508 ));
@@ -11967,7 +16735,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s34/i_m1_0/curr_c_i_1__273 
-       (.I0(curr_c_i_1__169_i_1_n_4),
+       (.I0(weights_1_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s34/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_499 ));
@@ -12012,7 +16780,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s34/i_m1_0/curr_c_i_1__999 
-       (.I0(curr_c_i_1__1397_i_1_n_4),
+       (.I0(weights_1_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s34/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_453 ));
@@ -12030,7 +16798,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s34/i_m1_1/curr_c_i_1__1000 
-       (.I0(curr_c_i_1__1397_i_1_n_4),
+       (.I0(weights_1_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s34/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_452 ));
@@ -12039,7 +16807,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s34/i_m1_1/curr_c_i_1__1395 
-       (.I0(curr_c_i_1__1397_i_1_n_4),
+       (.I0(weights_1_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s34/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_509 ));
@@ -12057,7 +16825,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s34/i_m1_1/curr_c_i_1__274 
-       (.I0(curr_c_i_1__169_i_1_n_4),
+       (.I0(weights_1_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s34/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_498 ));
@@ -12161,6 +16929,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_474 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s35/i_m1_0/curr_c_i_1__384 
+       (.I0(weights_1_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s35/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_7 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_0/set_i_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s35/i_m1_0/curr_c_reg 
@@ -12224,6 +17000,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_475 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s35/i_m1_1/curr_c_i_1__383 
+       (.I0(weights_1_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s35/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_6 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_1/set_i_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s35/i_m1_1/curr_c_reg 
@@ -12255,7 +17039,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_0/curr_c_i_1__1001 
-       (.I0(curr_c_i_1__1397_i_1_n_4),
+       (.I0(weights_1_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t01 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_451 ));
@@ -12264,7 +17048,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_0/curr_c_i_1__275 
-       (.I0(curr_c_i_1__169_i_1_n_4),
+       (.I0(weights_1_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_497 ));
@@ -12291,16 +17075,24 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_0/curr_c_i_1__324 
-       (.I0(curr_c_i_1__1397_i_1_n_4),
+       (.I0(weights_1_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_480 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_0/curr_c_i_1__378 
+       (.I0(weights_1_int_dr[4]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_7 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_0/set_i_4 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair197" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_0/curr_c_i_1__998 
-       (.I0(curr_c_i_1__1397_i_1_n_4),
+       (.I0(weights_1_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t00 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_0/set_i_454 ));
@@ -12318,7 +17110,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_1/curr_c_i_1__1002 
-       (.I0(curr_c_i_1__1397_i_1_n_4),
+       (.I0(weights_1_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t00 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_450 ));
@@ -12327,7 +17119,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_1/curr_c_i_1__276 
-       (.I0(curr_c_i_1__169_i_1_n_4),
+       (.I0(weights_1_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_496 ));
@@ -12354,16 +17146,24 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_1/curr_c_i_1__323 
-       (.I0(curr_c_i_1__1397_i_1_n_4),
+       (.I0(weights_1_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_481 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_1/curr_c_i_1__377 
+       (.I0(weights_1_int_dr[4]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_6 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair200" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_1/curr_c_i_1__997 
-       (.I0(curr_c_i_1__1397_i_1_n_4),
+       (.I0(weights_1_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t01 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_1/set_i_455 ));
@@ -12413,6 +17213,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_11 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_0/set_i_472 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s37/i_m1_0/curr_c_i_1__386 
+       (.I0(weights_1_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s37/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_11 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s37/i_m1_0/curr_c_reg 
@@ -12440,6 +17248,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_10 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_1/set_i_473 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s37/i_m1_1/curr_c_i_1__385 
+       (.I0(weights_1_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s37/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_10 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_1/set_i_9 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s37/i_m1_1/curr_c_reg 
@@ -12448,6 +17264,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s37/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s40/i_m1_0/curr_c_i_1__388 
+       (.I0(weights_1_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_519 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_0/set_i_12 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -12458,6 +17282,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s40/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s40/i_m1_1/curr_c_i_1__387 
+       (.I0(weights_1_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_518 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_1/set_i_13 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s40/i_m1_1/curr_c_reg 
@@ -12467,6 +17299,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s40/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s41/i_m1_0/curr_c_i_1__392 
+       (.I0(weights_1_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_519 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_0/set_i_14 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -12475,6 +17315,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s41/i_m1_1/curr_c_i_1__391 
+       (.I0(weights_1_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_518 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_1/set_i_15 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -12503,6 +17351,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s42/t01_518 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s42/i_m1_0/curr_c_i_1__390 
+       (.I0(weights_1_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_519 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_0/set_i_16 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s42/i_m1_0/curr_c_reg 
@@ -12511,6 +17367,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s42/i_m1_1/curr_c_i_1__389 
+       (.I0(weights_1_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_518 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_1/set_i_17 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -12539,6 +17403,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s43/i_m1_0/curr_c_i_1__394 
+       (.I0(weights_1_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_0/set_i_18 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -12547,6 +17419,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s43/i_m1_1/curr_c_i_1__393 
+       (.I0(weights_1_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_1/set_i_19 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -12575,6 +17455,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s50/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s50/i_m1_0/curr_c_i_1__396 
+       (.I0(weights_1_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_0/set_i_20 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s50/i_m1_0/curr_c_reg 
@@ -12583,6 +17471,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s50/i_m1_1/curr_c_i_1__395 
+       (.I0(weights_1_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_1/set_i_21 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -12611,6 +17507,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s51/i_m1_0/curr_c_i_1__398 
+       (.I0(weights_1_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_0/set_i_22 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -12620,6 +17524,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s51/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s51/i_m1_1/curr_c_i_1__397 
+       (.I0(weights_1_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_1/set_i_23 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s51/i_m1_1/curr_c_reg 
@@ -12628,6 +17540,20 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s51/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_16/i_mux_dr_o/dout_1_0[0]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_16/i_mux_dr_o/t00 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_16/i_mux_dr_o/t10 ),
+        .O(dout_1_0[0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_16/i_mux_dr_o/dout_1_0[1]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_16/i_mux_dr_o/t01 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_16/i_mux_dr_o/t11 ),
+        .O(dout_1_0[1]));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -12844,6 +17770,20 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s51/t11_522 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_17/i_mux_dr_o/dout_1_1[0]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_17/i_mux_dr_o/t00 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_17/i_mux_dr_o/t10 ),
+        .O(dout_1_1[0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_17/i_mux_dr_o/dout_1_1[1]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_17/i_mux_dr_o/t01 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_17/i_mux_dr_o/t11 ),
+        .O(dout_1_1[1]));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -13295,21 +18235,19 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s51/t11_534 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_17/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_reg 
-       (.C(top_nenet_net_123),
+       (.C(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i_309 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_17/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_reg 
-       (.C(top_nenet_net_123),
+       (.C(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_304 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -13361,24 +18299,32 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_gen_dr_s110/i_11.i_xor_dr/t11 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s27/i_m0_1/set_i_574 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair203" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/i_m1_0/curr_c_i_1__1164 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/i_m1_0/t10_3 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/t00_2 ),
-        .I2(top_nenet_net_119),
+        .I2(weights_2_int_dr[21]),
         .O(\i_cmb_dr_ff/i_mux_dr_s23/i_m0_1/set_i_573 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  (* SOFT_HLUTNM = "soft_lutpair204" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/i_m1_0/curr_c_i_1__1165 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_697 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_698 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s20/i_m0_1/set_i_572 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair204" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/i_m1_0/curr_c_i_1__1166 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/i_m1_0/t10_3 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/t00_2 ),
-        .I2(top_nenet_net_112),
+        .I2(weights_2_int_dr[20]),
         .O(\i_cmb_dr_ff/i_mux_dr_s23/i_m0_0/set_i_571 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
@@ -13400,24 +18346,32 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_gen_dr_s110/i_11.i_xor_dr/t11 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s27/i_m1_1/set_i_570 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair205" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/i_m1_1/curr_c_i_1__1168 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/i_m1_1/t11_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/t01_0 ),
-        .I2(top_nenet_net_119),
+        .I2(weights_2_int_dr[21]),
         .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m1_1/set_i_569 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  (* SOFT_HLUTNM = "soft_lutpair206" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/i_m1_1/curr_c_i_1__1169 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_697 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_698 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s23/i_m1_1/set_i_568 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair206" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/i_m1_1/curr_c_i_1__1170 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/i_m1_1/t11_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/t01_0 ),
-        .I2(top_nenet_net_112),
+        .I2(weights_2_int_dr[20]),
         .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m1_0/set_i_567 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
@@ -13429,6 +18383,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_o/i_m1_1/t11_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s40/i_m1_0/curr_c_i_1__462 
+       (.I0(weights_2_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_600 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s40/i_m1_0/curr_c_reg 
@@ -13437,6 +18399,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s40/i_m1_1/curr_c_i_1__461 
+       (.I0(weights_2_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_599 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -13465,6 +18435,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s41/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s41/i_m1_0/curr_c_i_1__466 
+       (.I0(weights_2_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s41/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -13473,6 +18451,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s41/i_m1_1/curr_c_i_1__465 
+       (.I0(weights_2_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s41/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -13501,6 +18487,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s42/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s42/i_m1_0/curr_c_i_1__464 
+       (.I0(weights_2_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s42/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m0_0/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s42/i_m1_0/curr_c_reg 
@@ -13509,6 +18503,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s42/i_m1_1/curr_c_i_1__463 
+       (.I0(weights_2_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s42/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m0_1/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -13537,6 +18539,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s43/i_m1_0/curr_c_i_1__468 
+       (.I0(weights_2_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m1_0/set_i_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -13545,6 +18555,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s43/i_m1_1/curr_c_i_1__467 
+       (.I0(weights_2_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m1_1/set_i_3 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -13573,6 +18591,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s50/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s50/i_m1_0/curr_c_i_1__470 
+       (.I0(weights_2_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m0_0/set_i_4 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s50/i_m1_0/curr_c_reg 
@@ -13581,6 +18607,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s50/i_m1_1/curr_c_i_1__469 
+       (.I0(weights_2_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m0_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -13609,6 +18643,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s51/i_m1_0/curr_c_i_1__472 
+       (.I0(weights_2_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m1_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -13617,6 +18659,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s51/i_m1_1/curr_c_i_1__471 
+       (.I0(weights_2_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m1_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -13645,6 +18695,60 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t01_0 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/curr_c_i_1__111 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s30/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s30/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_586 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/curr_c_i_1__112 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s31/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s31/t01_144 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_585 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/curr_c_i_1__1171 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t11_690 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s34/t01_691 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_588 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/curr_c_i_1__1172 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t10_686 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s34/t00_687 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_587 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/curr_c_i_1__581 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t11_664 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t01_663 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_580 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/curr_c_i_1__582 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s35/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t00_665 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_579 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -13653,6 +18757,24 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/t10_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_1/curr_c_i_1__113 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s31/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s31/t01_144 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_584 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_1/curr_c_i_1__114 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s30/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s30/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_583 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair207" *) 
   LUT4 #(
@@ -13674,15 +18796,33 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s35/t01_689 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_581 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair207" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_1/curr_c_i_1__583 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_1/t11_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t01_0 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s37/t11_684 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t01_663 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_1/set_i_578 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_1/curr_c_i_1__584 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s35/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s35/t01_689 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_577 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_1/curr_c_i_1__585 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t11_664 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s35/t00_685 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_576 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair208" *) 
   LUT4 #(
@@ -13703,6 +18843,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_1/t11_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s40/i_m1_0/curr_c_i_1__486 
+       (.I0(weights_2_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/t00_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s40/i_m1_0/curr_c_reg 
@@ -13712,6 +18860,31 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s40/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s40/i_m1_1/curr_c_i_1__485 
+       (.I0(weights_2_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/t01_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s40/i_m1_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_738 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s40/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s41/i_m1_0/curr_c_i_1__490 
+       (.I0(weights_2_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/t00_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -13720,6 +18893,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s41/i_m1_1/curr_c_i_1__489 
+       (.I0(weights_2_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/t01_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -13741,12 +18922,37 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s42/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_742 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_19/t01_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s42/i_m1_0/curr_c_i_1__488 
+       (.I0(weights_2_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/t00_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_0/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s42/i_m1_0/curr_c_reg 
        (.C(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_733 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s42/i_m1_1/curr_c_i_1__487 
+       (.I0(weights_2_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/t01_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_1/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -13775,6 +18981,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s43/i_m1_0/curr_c_i_1__492 
+       (.I0(weights_2_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m1_0/set_i_4 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -13783,6 +18997,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s43/i_m1_1/curr_c_i_1__491 
+       (.I0(weights_2_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m1_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -13804,12 +19026,37 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_1/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/i_m1_0/curr_c_i_1__494 
+       (.I0(weights_2_int_dr[12]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/i_m1_0/curr_c_reg 
        (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m1_0/set_i ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/i_m1_1/curr_c_i_1__493 
+       (.I0(weights_2_int_dr[12]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -13838,6 +19085,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/i_m1_0/curr_c_i_1__496 
+       (.I0(weights_2_int_dr[13]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m1_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -13846,6 +19101,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/i_m1_1/curr_c_i_1__495 
+       (.I0(weights_2_int_dr[13]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m1_1/set_i_9 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -13928,6 +19191,31 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_o/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s40/i_m1_0/curr_c_i_1__508 
+       (.I0(weights_0_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_594 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s40/i_m1_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_1240 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s40/i_m1_1/curr_c_i_1__507 
+       (.I0(weights_0_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_593 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s40/i_m1_1/curr_c_reg 
@@ -13937,6 +19225,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s40/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s41/i_m1_0/curr_c_i_1__512 
+       (.I0(weights_0_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_594 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -13945,6 +19241,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s41/i_m1_1/curr_c_i_1__511 
+       (.I0(weights_0_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_593 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -13957,12 +19261,29 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s42/i_m0_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_1270 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s42/t00_594 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s42/i_m0_1/curr_c_reg 
        (.C(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_1271 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s42/t01_593 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s42/i_m1_0/curr_c_i_1__510 
+       (.I0(weights_0_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_594 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_0/set_i_0 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -13972,6 +19293,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s42/i_m1_1/curr_c_i_1__509 
+       (.I0(weights_0_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_593 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_1/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14000,6 +19329,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s43/i_m1_0/curr_c_i_1__514 
+       (.I0(weights_0_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m1_0/set_i_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -14008,6 +19345,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s43/i_m1_1/curr_c_i_1__513 
+       (.I0(weights_0_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m1_1/set_i_3 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14020,12 +19365,29 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/i_m0_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_0/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/t00 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/i_m0_1/curr_c_reg 
        (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_1/set_i ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/i_m1_0/curr_c_i_1__516 
+       (.I0(weights_0_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_0/set_i_4 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14035,6 +19397,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/i_m1_1/curr_c_i_1__515 
+       (.I0(weights_0_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14063,6 +19433,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/i_m1_0/curr_c_i_1__518 
+       (.I0(weights_0_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m1_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -14071,6 +19449,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/i_m1_1/curr_c_i_1__517 
+       (.I0(weights_0_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m1_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14099,12 +19485,11 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_o/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair211" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_o/i_m1_0/curr_c_i_1__1177 
-       (.I0(top_nenet_net_115),
+       (.I0(weights_2_int_dr[22]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_o/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_o/t00 ),
         .O(\i_cmb_dr_ff/gen_lo[0].i_c/set_i_598 ));
@@ -14127,12 +19512,11 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_o/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair212" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_o/i_m1_1/curr_c_i_1__1179 
-       (.I0(top_nenet_net_115),
+       (.I0(weights_2_int_dr[22]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_o/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_o/t01 ),
         .O(\i_cmb_dr_ff/gen_lo[2].i_c/set_i_596 ));
@@ -14155,6 +19539,31 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_o/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s40/i_m1_0/curr_c_i_1__530 
+       (.I0(weights_2_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_600 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s40/i_m1_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_727 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s40/i_m1_1/curr_c_i_1__529 
+       (.I0(weights_2_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_599 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s40/i_m1_1/curr_c_reg 
@@ -14164,6 +19573,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s40/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s41/i_m1_0/curr_c_i_1__534 
+       (.I0(weights_2_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_600 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -14172,6 +19589,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s41/i_m1_1/curr_c_i_1__533 
+       (.I0(weights_2_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_599 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14184,12 +19609,29 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s42/i_m0_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_757 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s42/t00_600 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s42/i_m0_1/curr_c_reg 
        (.C(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_758 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s42/t01_599 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s42/i_m1_0/curr_c_i_1__532 
+       (.I0(weights_2_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_600 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_0/set_i_0 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14199,6 +19641,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s42/i_m1_1/curr_c_i_1__531 
+       (.I0(weights_2_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_599 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_1/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14227,6 +19677,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s43/i_m1_0/curr_c_i_1__536 
+       (.I0(weights_2_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m1_0/set_i_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -14235,6 +19693,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s43/i_m1_1/curr_c_i_1__535 
+       (.I0(weights_2_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m1_1/set_i_3 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14247,12 +19713,29 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/i_m0_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_0/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/t00 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/i_m0_1/curr_c_reg 
        (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_1/set_i ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/i_m1_0/curr_c_i_1__538 
+       (.I0(weights_2_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_0/set_i_4 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14262,6 +19745,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/i_m1_1/curr_c_i_1__537 
+       (.I0(weights_2_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14290,6 +19781,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s51/i_m1_0/curr_c_i_1__540 
+       (.I0(weights_2_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m1_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -14298,6 +19797,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s51/i_m1_1/curr_c_i_1__539 
+       (.I0(weights_2_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m1_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14640,6 +20147,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s37/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s40/i_m1_0/curr_c_i_1__556 
+       (.I0(weights_2_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_768 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s40/i_m1_0/curr_c_reg 
@@ -14648,6 +20163,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s40/i_m1_1/curr_c_i_1__555 
+       (.I0(weights_2_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_767 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14676,6 +20199,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s41/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s41/i_m1_0/curr_c_i_1__560 
+       (.I0(weights_2_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s41/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m1_0/set_i_4 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -14684,6 +20215,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s41/i_m1_1/curr_c_i_1__559 
+       (.I0(weights_2_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s41/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m1_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14712,6 +20251,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s42/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s42/i_m1_0/curr_c_i_1__558 
+       (.I0(weights_2_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s42/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m0_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s42/i_m1_0/curr_c_reg 
@@ -14720,6 +20267,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s42/i_m1_1/curr_c_i_1__557 
+       (.I0(weights_2_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s42/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m0_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14748,6 +20303,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s43/i_m1_0/curr_c_i_1__562 
+       (.I0(weights_2_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m1_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -14756,6 +20319,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s43/i_m1_1/curr_c_i_1__561 
+       (.I0(weights_2_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m1_1/set_i_9 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14784,6 +20355,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s50/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s50/i_m1_0/curr_c_i_1__564 
+       (.I0(weights_2_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m0_0/set_i_10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s50/i_m1_0/curr_c_reg 
@@ -14792,6 +20371,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s50/i_m1_1/curr_c_i_1__563 
+       (.I0(weights_2_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m0_1/set_i_11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14820,6 +20407,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s51/i_m1_0/curr_c_i_1__566 
+       (.I0(weights_2_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m1_0/set_i_12 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -14828,6 +20423,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s51/i_m1_1/curr_c_i_1__565 
+       (.I0(weights_2_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m1_1/set_i_13 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -14856,6 +20459,42 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_0/curr_c_i_1__1085 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s24/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_0/curr_c_i_1__1089 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s24/i_m0_1/set_i_634 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_0/curr_c_i_1__1181 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t00_832 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t11_833 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s26/i_m0_1/set_i_633 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_0/curr_c_i_1__1182 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s21/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -14864,6 +20503,42 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_0/t10_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_1/curr_c_i_1__1088 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s28/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_1/curr_c_i_1__1090 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t11 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s28/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_1/curr_c_i_1__1183 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t00_832 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t11_833 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s26/i_m1_1/set_i_632 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_1/curr_c_i_1__1184 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s24/i_m1_1/set_i_631 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -15026,6 +20701,15 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s35/t01_821 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_651 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_dr_o/i_m1_0/curr_c_i_1__647 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_680 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_679 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t11_818 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s36/t01_817 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_644 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair229" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -15065,6 +20749,15 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s34/t10_813 ),
         .I3(\i_cmb_dr_ff/i_mux_dr_s34/t00_826 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_640 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_dr_o/i_m1_0/curr_c_i_1__652 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_680 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_679 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t10_825 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s36/t00_824 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_639 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -15165,6 +20858,24 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s35/t01_821 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_638 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_dr_o/i_m1_1/curr_c_i_1__654 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11_676 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01_675 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s32/t11_816 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s35/t01_821 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_637 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_dr_o/i_m1_1/curr_c_i_1__655 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11_676 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01_675 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s32/t10_823 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t01_814 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_636 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair234" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -15186,6 +20897,15 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_dr_s20/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s20/i_m0_1/set_i_572 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s20/t01_692 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_dr_s23/i_m0_0/curr_c_reg 
        (.C(\i_cmb_dr_ff/i_mux_dr_s23/i_m0_0/set_i_571 ),
         .CE(\<const1> ),
@@ -15201,6 +20921,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s23/t01_696 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_dr_s23/i_m1_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s23/i_m1_1/set_i_568 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s23/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -15303,12 +21032,30 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_dr_s36/i_m1_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_357 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s36/t11_664 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_dr_s37/i_m0_0/curr_c_reg 
        (.C(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_358 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s37/t00_665 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_dr_s37/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_359 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s37/t01_663 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -15372,6 +21119,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s43/t00_662 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_dr_s43/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_580 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s43/t01_659 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -15463,21 +21219,51 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s51/t11_668 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_i_1__1268 
+       (.I0(weights_2_int_dr[21]),
+        .I1(weights_2_int_dr[20]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_698 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1267 
+       (.I0(weights_2_int_dr[20]),
+        .I1(weights_2_int_dr[21]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_697 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_gen_dr_s110/i_11.i_xor_dr/i_xnor_00/curr_c_reg 
-       (.C(top_nenet_net_112),
+       (.C(weights_2_int_dr[20]),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_gen_dr_s110/i_11.i_xor_dr/t00 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_23/i_mux_gen_dr_s110/i_11.i_xor_dr/i_xnor_11/curr_c_reg 
-       (.C(top_nenet_net_119),
+       (.C(weights_2_int_dr[21]),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -15576,6 +21362,42 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s43/t10_811 ),
         .I3(\i_cmb_dr_ff/i_mux_dr_s41/t00_812 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_0/set_i_711 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/i_m1_0/curr_c_i_1__657 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t11_801 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s42/t01_802 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_1/set_i_706 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/i_m1_0/curr_c_i_1__658 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s40/t11_805 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s40/t01_806 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_1/set_i_705 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/i_m1_0/curr_c_i_1__659 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s40/t10_803 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s40/t00_804 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_0/set_i_704 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/i_m1_0/curr_c_i_1__660 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t10_799 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s42/t00_800 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_0/set_i_703 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -15729,6 +21551,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_11 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m1_0/set_i_725 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s33/i_m1_0/curr_c_i_1__604 
+       (.I0(weights_2_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s33/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_11 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s33/i_m1_0/curr_c_reg 
@@ -15756,6 +21586,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_10 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m1_1/set_i_726 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s33/i_m1_1/curr_c_i_1__603 
+       (.I0(weights_2_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s33/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_10 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s33/i_m1_1/curr_c_reg 
@@ -15765,29 +21603,92 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s33/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair248" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/curr_c_i_1__1401 
+       (.I0(weights_2_int_dr[2]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_757 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair249" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/curr_c_i_1__1402 
+       (.I0(weights_2_int_dr[4]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair248" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/curr_c_i_1__449 
-       (.I0(curr_c_i_1__1401_i_1_n_4),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_6 ),
+       (.I0(weights_2_int_dr[2]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_746 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  (* SOFT_HLUTNM = "soft_lutpair250" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/curr_c_i_1__473 
+       (.I0(weights_2_int_dr[0]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_742 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair250" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/curr_c_i_1__477 
+       (.I0(weights_2_int_dr[1]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_738 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair251" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/curr_c_i_1__522 
+       (.I0(weights_2_int_dr[3]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_727 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair249" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/curr_c_i_1__543 
-       (.I0(curr_c_i_1__1402_i_1_n_4),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_6 ),
+       (.I0(weights_2_int_dr[4]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_718 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair251" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/curr_c_i_1__602 
+       (.I0(weights_2_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_345 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair252" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_1/curr_c_i_1__1399 
-       (.I0(curr_c_i_1__1401_i_1_n_4),
+       (.I0(weights_2_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_758 ));
@@ -15796,25 +21697,25 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_1/curr_c_i_1__1400 
-       (.I0(curr_c_i_1__1402_i_1_n_4),
+       (.I0(weights_2_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_6 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair252" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_1/curr_c_i_1__450 
-       (.I0(curr_c_i_1__1401_i_1_n_4),
+       (.I0(weights_2_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_745 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair254" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_1/curr_c_i_1__474 
-       (.I0(curr_c_i_1__203_i_1_n_4),
+       (.I0(weights_2_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_741 ));
@@ -15837,13 +21738,13 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_728 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair253" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_1/curr_c_i_1__544 
-       (.I0(curr_c_i_1__1402_i_1_n_4),
+       (.I0(weights_2_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s34/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_717 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair255" *) 
@@ -15882,22 +21783,22 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s35/t01_623 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_764 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair258" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s35/i_m1_0/curr_c_i_1__481 
        (.I0(weights_2_int_dr[1]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s35/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_734 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair258" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s35/i_m1_0/curr_c_i_1__526 
        (.I0(weights_2_int_dr[3]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s35/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_723 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair257" *) 
@@ -15917,6 +21818,14 @@ module top_nenet
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s35/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s35/t01_623 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_760 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s35/i_m1_0/curr_c_i_1__606 
+       (.I0(weights_2_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s35/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_2 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -15981,6 +21890,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s35/t00_624 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_759 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s35/i_m1_1/curr_c_i_1__605 
+       (.I0(weights_2_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s35/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_6 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_1/set_i_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s35/i_m1_1/curr_c_reg 
@@ -15989,6 +21906,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s35/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m0_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_344 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -16003,7 +21929,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_0/curr_c_i_1__448 
-       (.I0(curr_c_i_1__1401_i_1_n_4),
+       (.I0(weights_2_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t00_622 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_0/set_i_747 ));
@@ -16012,34 +21938,34 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_0/curr_c_i_1__451 
-       (.I0(curr_c_i_1__1401_i_1_n_4),
+       (.I0(weights_2_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t01_621 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_744 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair263" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_0/curr_c_i_1__475 
-       (.I0(curr_c_i_1__203_i_1_n_4),
+       (.I0(weights_2_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_740 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair263" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_0/curr_c_i_1__520 
-       (.I0(curr_c_i_1__1401_i_1_n_4),
+       (.I0(weights_2_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_729 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair264" *) 
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_0/curr_c_i_1__542 
-       (.I0(curr_c_i_1__1402_i_1_n_4),
+       (.I0(weights_2_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t00_622 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_0/set_i_719 ));
@@ -16048,10 +21974,18 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_0/curr_c_i_1__545 
-       (.I0(curr_c_i_1__1402_i_1_n_4),
+       (.I0(weights_2_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t01_621 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_716 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_0/curr_c_i_1__600 
+       (.I0(weights_2_int_dr[4]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_7 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_0/set_i_4 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -16066,7 +22000,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/curr_c_i_1__447 
-       (.I0(curr_c_i_1__1401_i_1_n_4),
+       (.I0(weights_2_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t01_621 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_1/set_i_748 ));
@@ -16075,7 +22009,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/curr_c_i_1__452 
-       (.I0(curr_c_i_1__1401_i_1_n_4),
+       (.I0(weights_2_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t00_622 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_743 ));
@@ -16084,7 +22018,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/curr_c_i_1__476 
-       (.I0(curr_c_i_1__203_i_1_n_4),
+       (.I0(weights_2_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_739 ));
@@ -16093,7 +22027,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/curr_c_i_1__519 
-       (.I0(curr_c_i_1__1401_i_1_n_4),
+       (.I0(weights_2_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_730 ));
@@ -16102,7 +22036,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/curr_c_i_1__541 
-       (.I0(curr_c_i_1__1402_i_1_n_4),
+       (.I0(weights_2_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t01_621 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_1/set_i_720 ));
@@ -16111,10 +22045,18 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/curr_c_i_1__546 
-       (.I0(curr_c_i_1__1402_i_1_n_4),
+       (.I0(weights_2_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t00_622 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_715 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/curr_c_i_1__599 
+       (.I0(weights_2_int_dr[4]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_6 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -16161,6 +22103,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_11 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_0/set_i_721 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s37/i_m1_0/curr_c_i_1__608 
+       (.I0(weights_2_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s37/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_11 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s37/i_m1_0/curr_c_reg 
@@ -16188,6 +22138,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_10 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_1/set_i_722 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s37/i_m1_1/curr_c_i_1__607 
+       (.I0(weights_2_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s37/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_10 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_1/set_i_9 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s37/i_m1_1/curr_c_reg 
@@ -16196,6 +22154,31 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s37/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s40/i_m1_0/curr_c_i_1__610 
+       (.I0(weights_2_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_768 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_0/set_i_12 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s40/i_m1_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_0 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s40/i_m1_1/curr_c_i_1__609 
+       (.I0(weights_2_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_767 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_1/set_i_13 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -16206,6 +22189,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s40/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s41/i_m1_0/curr_c_i_1__614 
+       (.I0(weights_2_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_768 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_14 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -16214,6 +22205,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s41/i_m1_1/curr_c_i_1__613 
+       (.I0(weights_2_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_767 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_1/set_i_15 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -16226,12 +22225,29 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s42/i_m0_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_0/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s42/t00_768 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s42/i_m0_1/curr_c_reg 
        (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_1/set_i ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s42/t01_767 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s42/i_m1_0/curr_c_i_1__612 
+       (.I0(weights_2_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_768 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_0/set_i_16 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -16241,6 +22257,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s42/i_m1_1/curr_c_i_1__611 
+       (.I0(weights_2_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_767 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_1/set_i_17 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -16269,6 +22293,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s43/i_m1_0/curr_c_i_1__616 
+       (.I0(weights_2_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_18 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -16277,6 +22309,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s43/i_m1_1/curr_c_i_1__615 
+       (.I0(weights_2_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_1/set_i_19 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -16289,12 +22329,29 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/i_m0_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_0/set_i_12 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/t00 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/i_m0_1/curr_c_reg 
        (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_1/set_i_13 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/i_m1_0/curr_c_i_1__618 
+       (.I0(weights_2_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_0/set_i_20 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -16304,6 +22361,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/i_m1_1/curr_c_i_1__617 
+       (.I0(weights_2_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_1/set_i_21 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -16332,6 +22397,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/i_m1_0/curr_c_i_1__620 
+       (.I0(weights_2_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_22 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -16341,6 +22414,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/i_m1_1/curr_c_i_1__619 
+       (.I0(weights_2_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_1/set_i_23 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/i_m1_1/curr_c_reg 
@@ -16349,6 +22430,20 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_25/i_mux_dr_o/dout_2_0[0]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_25/i_mux_dr_o/t00 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_25/i_mux_dr_o/t10 ),
+        .O(dout_2_0[0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_25/i_mux_dr_o/dout_2_0[1]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_25/i_mux_dr_o/t01 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_25/i_mux_dr_o/t11 ),
+        .O(dout_2_0[1]));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -16565,6 +22660,20 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s51/t11_771 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_26/i_mux_dr_o/dout_2_1[0]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_26/i_mux_dr_o/t00 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_26/i_mux_dr_o/t10 ),
+        .O(dout_2_1[0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_26/i_mux_dr_o/dout_2_1[1]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_26/i_mux_dr_o/t01 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_26/i_mux_dr_o/t11 ),
+        .O(dout_2_1[1]));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -17034,21 +23143,19 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t11_833 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_26/i_mux_gen_dr_s11/i_00.i_xor_dr/i_xor_01/curr_c_reg 
-       (.C(top_nenet_net_124),
+       (.C(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/i_xor_01/set_i ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_26/i_mux_gen_dr_s11/i_00.i_xor_dr/i_xor_10/curr_c_reg 
-       (.C(top_nenet_net_124),
+       (.C(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/i_xor_10/set_i ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -17082,24 +23189,32 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_gen_dr_s110/i_11.i_xor_dr/t11_996 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s27/i_m0_1/set_i_841 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair270" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/i_m1_0/curr_c_i_1__1190 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/i_m1_0/t10_3 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/t00_2 ),
-        .I2(top_nenet_net_120),
+        .I2(weights_3_int_dr[21]),
         .O(\i_cmb_dr_ff/i_mux_dr_s23/i_m0_1/set_i_840 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  (* SOFT_HLUTNM = "soft_lutpair271" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/i_m1_0/curr_c_i_1__1191 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_997 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_998 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s20/i_m0_1/set_i_839 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair271" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/i_m1_0/curr_c_i_1__1192 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/i_m1_0/t10_3 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/t00_2 ),
-        .I2(top_nenet_net_113),
+        .I2(weights_3_int_dr[20]),
         .O(\i_cmb_dr_ff/i_mux_dr_s23/i_m0_0/set_i_838 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
@@ -17121,24 +23236,32 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_gen_dr_s110/i_11.i_xor_dr/t11_996 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s27/i_m1_1/set_i_837 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair272" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/i_m1_1/curr_c_i_1__1194 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/i_m1_1/t11_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/t01_0 ),
-        .I2(top_nenet_net_120),
+        .I2(weights_3_int_dr[21]),
         .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m1_1/set_i_836 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  (* SOFT_HLUTNM = "soft_lutpair273" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/i_m1_1/curr_c_i_1__1195 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_997 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_998 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s23/i_m1_1/set_i_835 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair273" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/i_m1_1/curr_c_i_1__1196 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/i_m1_1/t11_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/t01_0 ),
-        .I2(top_nenet_net_113),
+        .I2(weights_3_int_dr[20]),
         .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m1_0/set_i_834 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
@@ -17150,6 +23273,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_o/i_m1_1/t11_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s40/i_m1_0/curr_c_i_1__684 
+       (.I0(weights_3_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_917 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s40/i_m1_0/curr_c_reg 
@@ -17158,6 +23289,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s40/i_m1_1/curr_c_i_1__683 
+       (.I0(weights_3_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_916 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -17186,6 +23325,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s41/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s41/i_m1_0/curr_c_i_1__688 
+       (.I0(weights_3_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s41/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -17194,6 +23341,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s41/i_m1_1/curr_c_i_1__687 
+       (.I0(weights_3_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s41/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -17222,6 +23377,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s42/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s42/i_m1_0/curr_c_i_1__686 
+       (.I0(weights_3_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s42/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m0_0/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s42/i_m1_0/curr_c_reg 
@@ -17230,6 +23393,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s42/i_m1_1/curr_c_i_1__685 
+       (.I0(weights_3_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s42/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m0_1/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -17258,6 +23429,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s43/i_m1_0/curr_c_i_1__690 
+       (.I0(weights_3_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m1_0/set_i_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -17266,6 +23445,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s43/i_m1_1/curr_c_i_1__689 
+       (.I0(weights_3_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m1_1/set_i_3 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -17294,6 +23481,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s50/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s50/i_m1_0/curr_c_i_1__692 
+       (.I0(weights_3_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m0_0/set_i_4 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s50/i_m1_0/curr_c_reg 
@@ -17302,6 +23497,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s50/i_m1_1/curr_c_i_1__691 
+       (.I0(weights_3_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m0_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -17330,6 +23533,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s51/i_m1_0/curr_c_i_1__694 
+       (.I0(weights_3_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m1_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -17338,6 +23549,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s51/i_m1_1/curr_c_i_1__693 
+       (.I0(weights_3_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m1_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -17366,6 +23585,60 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t01_0 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/curr_c_i_1__1197 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t11_981 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s34/t01_982 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_855 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/curr_c_i_1__1198 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t10_985 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s34/t00_986 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_854 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/curr_c_i_1__145 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s31/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s31/t00_205 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_853 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/curr_c_i_1__146 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s30/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s30/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_852 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/curr_c_i_1__807 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t11_959 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t01_957 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_847 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/curr_c_i_1__808 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s35/t11_958 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t00_960 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_846 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -17374,6 +23647,24 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/t10_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_1/curr_c_i_1__147 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s30/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s30/t00 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_851 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_1/curr_c_i_1__148 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s31/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s31/t00_205 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_850 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair274" *) 
   LUT4 #(
@@ -17395,15 +23686,33 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s35/t00_984 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_848 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair275" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_1/curr_c_i_1__809 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_1/t11_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t01_0 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s37/t11_983 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t01_957 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_1/set_i_845 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_1/curr_c_i_1__810 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s35/t11_958 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s35/t01_980 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_844 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_1/curr_c_i_1__811 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t11_959 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s35/t00_984 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_843 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair274" *) 
   LUT4 #(
@@ -17424,6 +23733,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_1/t11_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s40/i_m1_0/curr_c_i_1__708 
+       (.I0(weights_3_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/t00_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s40/i_m1_0/curr_c_reg 
@@ -17432,6 +23749,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s40/i_m1_1/curr_c_i_1__707 
+       (.I0(weights_3_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/t01_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -17442,6 +23767,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s40/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s41/i_m1_0/curr_c_i_1__712 
+       (.I0(weights_3_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/t00_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -17450,6 +23783,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s41/i_m1_1/curr_c_i_1__711 
+       (.I0(weights_3_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/t01_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -17478,6 +23819,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_28/t01_2 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s42/i_m1_0/curr_c_i_1__710 
+       (.I0(weights_3_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/t00_3 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m0_0/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s42/i_m1_0/curr_c_reg 
@@ -17486,6 +23835,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s42/i_m1_1/curr_c_i_1__709 
+       (.I0(weights_3_int_dr[6]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/t01_2 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m0_1/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -17514,6 +23871,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s43/i_m1_0/curr_c_i_1__714 
+       (.I0(weights_3_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m1_0/set_i_4 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -17522,6 +23887,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s43/i_m1_1/curr_c_i_1__713 
+       (.I0(weights_3_int_dr[7]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m1_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -17550,6 +23923,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s50/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s50/i_m1_0/curr_c_i_1__716 
+       (.I0(weights_3_int_dr[12]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m0_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s50/i_m1_0/curr_c_reg 
@@ -17558,6 +23939,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s50/i_m1_1/curr_c_i_1__715 
+       (.I0(weights_3_int_dr[12]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m0_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -17586,6 +23975,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s51/i_m1_0/curr_c_i_1__718 
+       (.I0(weights_3_int_dr[13]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m1_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -17594,6 +23991,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s51/i_m1_1/curr_c_i_1__717 
+       (.I0(weights_3_int_dr[13]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m1_1/set_i_9 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -17626,7 +24031,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_o/i_m1_0/curr_c_i_1__63 
-       (.I0(curr_c_i_1__63_i_1_n_4),
+       (.I0(weights_3_int_dr[22]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_o/i_m1_0/t10_1 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_o/t00 ),
         .O(\i_cmb_dr_ff/gen_lo[0].i_c/set_i_871 ));
@@ -17670,14 +24075,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s42/t01_977 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_1/set_i_863 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair278" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_o/i_m1_0/curr_c_i_1__814 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_o/i_m1_0/t10_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_o/t00 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s43/t11_952 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s43/t01_953 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_1/set_i_862 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair279" *) 
@@ -17713,7 +24118,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_o/i_m1_1/curr_c_i_1__65 
-       (.I0(curr_c_i_1__63_i_1_n_4),
+       (.I0(weights_3_int_dr[22]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_o/i_m1_1/t11_0 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_o/t01 ),
         .O(\i_cmb_dr_ff/gen_lo[2].i_c/set_i_869 ));
@@ -17747,14 +24152,14 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s42/t00_978 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m1_1/set_i_864 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair282" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_o/i_m1_1/curr_c_i_1__817 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_o/i_m1_1/t11_0 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_o/t01 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s43/t11_952 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s43/t01_953 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m1_1/set_i_859 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair280" *) 
@@ -17940,6 +24345,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s37/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s40/i_m1_0/curr_c_i_1__734 
+       (.I0(weights_3_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_1068 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s40/i_m1_0/curr_c_reg 
@@ -17948,6 +24361,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s40/i_m1_1/curr_c_i_1__733 
+       (.I0(weights_3_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_1067 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -17976,6 +24397,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s41/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s41/i_m1_0/curr_c_i_1__738 
+       (.I0(weights_3_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s41/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m1_0/set_i_4 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -17984,6 +24413,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s41/i_m1_1/curr_c_i_1__737 
+       (.I0(weights_3_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s41/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m1_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18012,6 +24449,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s42/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s42/i_m1_0/curr_c_i_1__736 
+       (.I0(weights_3_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s42/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m0_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s42/i_m1_0/curr_c_reg 
@@ -18020,6 +24465,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s42/i_m1_1/curr_c_i_1__735 
+       (.I0(weights_3_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s42/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m0_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18048,6 +24501,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s43/i_m1_0/curr_c_i_1__740 
+       (.I0(weights_3_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m1_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -18056,6 +24517,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s43/i_m1_1/curr_c_i_1__739 
+       (.I0(weights_3_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m1_1/set_i_9 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18084,6 +24553,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s50/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s50/i_m1_0/curr_c_i_1__742 
+       (.I0(weights_3_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m0_0/set_i_10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s50/i_m1_0/curr_c_reg 
@@ -18092,6 +24569,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s50/i_m1_1/curr_c_i_1__741 
+       (.I0(weights_3_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m0_1/set_i_11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18120,6 +24605,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s51/i_m1_0/curr_c_i_1__744 
+       (.I0(weights_3_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m1_0/set_i_12 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -18128,6 +24621,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s51/i_m1_1/curr_c_i_1__743 
+       (.I0(weights_3_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m1_1/set_i_13 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18470,6 +24971,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s37/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s40/i_m1_0/curr_c_i_1__760 
+       (.I0(weights_0_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_1281 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s40/i_m1_0/curr_c_reg 
@@ -18478,6 +24987,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s40/i_m1_1/curr_c_i_1__759 
+       (.I0(weights_0_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_1280 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18506,6 +25023,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s41/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s41/i_m1_0/curr_c_i_1__764 
+       (.I0(weights_0_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s41/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m1_0/set_i_4 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -18514,6 +25039,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s41/i_m1_1/curr_c_i_1__763 
+       (.I0(weights_0_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s41/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m1_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18542,6 +25075,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s42/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s42/i_m1_0/curr_c_i_1__762 
+       (.I0(weights_0_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s42/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m0_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s42/i_m1_0/curr_c_reg 
@@ -18550,6 +25091,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s42/i_m1_1/curr_c_i_1__761 
+       (.I0(weights_0_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s42/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m0_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18578,6 +25127,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s43/i_m1_0/curr_c_i_1__766 
+       (.I0(weights_0_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m1_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -18586,6 +25143,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s43/i_m1_1/curr_c_i_1__765 
+       (.I0(weights_0_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m1_1/set_i_9 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18614,6 +25179,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s50/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s50/i_m1_0/curr_c_i_1__768 
+       (.I0(weights_0_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m0_0/set_i_10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s50/i_m1_0/curr_c_reg 
@@ -18622,6 +25195,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s50/i_m1_1/curr_c_i_1__767 
+       (.I0(weights_0_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m0_1/set_i_11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18650,6 +25231,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s51/i_m1_0/curr_c_i_1__770 
+       (.I0(weights_0_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m1_0/set_i_12 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -18658,6 +25247,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s51/i_m1_1/curr_c_i_1__769 
+       (.I0(weights_0_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m1_1/set_i_13 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18690,7 +25287,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_o/i_m1_0/curr_c_i_1__1027 
-       (.I0(curr_c_i_1__63_i_1_n_4),
+       (.I0(weights_3_int_dr[22]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_o/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_o/t00 ),
         .O(\i_cmb_dr_ff/gen_decode[0].i_gate/set_i_907 ));
@@ -18753,7 +25350,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_o/i_m1_1/curr_c_i_1__1029 
-       (.I0(curr_c_i_1__63_i_1_n_4),
+       (.I0(weights_3_int_dr[22]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_o/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_o/t01 ),
         .O(\i_cmb_dr_ff/gen_decode[2].i_gate/set_i_905 ));
@@ -18812,6 +25409,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_o/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s40/i_m1_0/curr_c_i_1__782 
+       (.I0(weights_3_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_917 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s40/i_m1_0/curr_c_reg 
@@ -18820,6 +25425,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s40/i_m1_1/curr_c_i_1__781 
+       (.I0(weights_3_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_916 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18830,6 +25443,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s40/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s41/i_m1_0/curr_c_i_1__786 
+       (.I0(weights_3_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_917 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -18838,6 +25459,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s41/i_m1_1/curr_c_i_1__785 
+       (.I0(weights_3_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_916 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18866,6 +25495,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s42/t01_916 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s42/i_m1_0/curr_c_i_1__784 
+       (.I0(weights_3_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_917 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m0_0/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s42/i_m1_0/curr_c_reg 
@@ -18874,6 +25511,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s42/i_m1_1/curr_c_i_1__783 
+       (.I0(weights_3_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_916 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m0_1/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18902,6 +25547,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s43/i_m1_0/curr_c_i_1__788 
+       (.I0(weights_3_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m1_0/set_i_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -18910,6 +25563,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s43/i_m1_1/curr_c_i_1__787 
+       (.I0(weights_3_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m1_1/set_i_3 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18938,6 +25599,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s50/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s50/i_m1_0/curr_c_i_1__790 
+       (.I0(weights_3_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m0_0/set_i_4 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s50/i_m1_0/curr_c_reg 
@@ -18946,6 +25615,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s50/i_m1_1/curr_c_i_1__789 
+       (.I0(weights_3_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m0_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -18974,6 +25651,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s51/i_m1_0/curr_c_i_1__792 
+       (.I0(weights_3_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m1_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -18982,6 +25667,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s51/i_m1_1/curr_c_i_1__791 
+       (.I0(weights_3_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m1_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -19010,6 +25703,42 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_0/curr_c_i_1__1102 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t10_207 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t00_206 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s29/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_0/curr_c_i_1__1104 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t11_209 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t01_208 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s29/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_0/curr_c_i_1__1199 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s13/i_11.i_xor_dr/t00 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s13/i_11.i_xor_dr/t11 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s27/i_m0_1/set_i_926 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_0/curr_c_i_1__1200 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_1129 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1130 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m0_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -19018,6 +25747,42 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_0/t10_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_1/curr_c_i_1__1099 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t10_207 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t00_206 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m1_1/set_i_928 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_1/curr_c_i_1__1103 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t11_209 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t01_208 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m1_0/set_i_927 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_1/curr_c_i_1__1201 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s13/i_11.i_xor_dr/t00 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s13/i_11.i_xor_dr/t11 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s27/i_m1_1/set_i_925 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_1/curr_c_i_1__1202 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_1129 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1130 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s20/i_m1_1/set_i_924 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -19170,6 +25935,24 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s37/t00_1121 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_0/set_i_946 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_dr_o/i_m1_0/curr_c_i_1__852 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_975 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_974 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s35/t11_1119 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t00_1121 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_945 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_dr_o/i_m1_0/curr_c_i_1__873 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_975 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_974 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t11_1116 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s36/t01_1117 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_938 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair310" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -19190,6 +25973,15 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s34/t01_1120 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m0_1/set_i_936 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_dr_o/i_m1_0/curr_c_i_1__876 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_975 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_974 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s30/t10_1107 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s34/t00_1114 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m0_0/set_i_935 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair309" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -19199,6 +25991,15 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s34/t10_1124 ),
         .I3(\i_cmb_dr_ff/i_mux_dr_s34/t00_1114 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_934 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_dr_o/i_m1_0/curr_c_i_1__878 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_975 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_974 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t10_1122 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s36/t00_1123 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_933 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -19249,6 +26050,24 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s36/t01_1117 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m1_1/set_i_943 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_dr_o/i_m1_1/curr_c_i_1__855 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11_971 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01_970 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t11_1118 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t01_1115 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_942 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_dr_o/i_m1_1/curr_c_i_1__856 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11_971 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01_970 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t10_1124 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t00_1121 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_941 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair312" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -19279,6 +26098,15 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s36/t01_1117 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_932 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_dr_o/i_m1_1/curr_c_i_1__880 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11_971 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01_970 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s35/t11_1119 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s32/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_931 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair313" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -19289,6 +26117,15 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s32/t00 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_930 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_dr_o/i_m1_1/curr_c_i_1__882 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11_971 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01_970 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s37/t11_1113 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s36/t00_1123 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_929 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_dr_o/i_m1_1/curr_c_reg 
@@ -19297,6 +26134,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_o/t11_971 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_dr_s20/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s20/i_m0_1/set_i_839 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s20/t01_990 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -19315,6 +26161,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s23/t01_994 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_dr_s23/i_m1_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s23/i_m1_1/set_i_835 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s23/t11_989 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -19417,12 +26272,30 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_dr_s36/i_m1_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_188 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s36/t11_959 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_dr_s37/i_m0_0/curr_c_reg 
        (.C(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_189 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s37/t00_960 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_dr_s37/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_190 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s37/t01_957 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -19486,6 +26359,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s43/t00_956 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_dr_s43/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_847 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s43/t01_953 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -19577,21 +26459,51 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s51/t11_963 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_i_1__1270 
+       (.I0(weights_3_int_dr[21]),
+        .I1(weights_3_int_dr[20]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_998 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1269 
+       (.I0(weights_3_int_dr[20]),
+        .I1(weights_3_int_dr[21]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_997 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_gen_dr_s110/i_11.i_xor_dr/i_xnor_00/curr_c_reg 
-       (.C(top_nenet_net_113),
+       (.C(weights_3_int_dr[20]),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_gen_dr_s110/i_11.i_xor_dr/t00_995 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_32/i_mux_gen_dr_s110/i_11.i_xor_dr/i_xnor_11/curr_c_reg 
-       (.C(top_nenet_net_120),
+       (.C(weights_3_int_dr[21]),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -19690,6 +26602,42 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s43/t10_1111 ),
         .I3(\i_cmb_dr_ff/i_mux_dr_s41/t00_1112 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_0/set_i_1011 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/i_m1_0/curr_c_i_1__883 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t11_1101 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s42/t01_1102 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_1/set_i_1006 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/i_m1_0/curr_c_i_1__884 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s40/t11_1105 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s40/t01_1106 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_1/set_i_1005 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/i_m1_0/curr_c_i_1__885 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s40/t10_1103 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s40/t00_1104 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_0/set_i_1004 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/i_m1_0/curr_c_i_1__886 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t10_1099 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s42/t00_1100 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_0/set_i_1003 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -19843,6 +26791,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_11 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m1_0/set_i_1019 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s33/i_m1_0/curr_c_i_1__830 
+       (.I0(weights_3_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s33/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_11 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s33/i_m1_0/curr_c_reg 
@@ -19870,6 +26826,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_10 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m1_1/set_i_1020 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s33/i_m1_1/curr_c_i_1__829 
+       (.I0(weights_3_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s33/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_10 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s33/i_m1_1/curr_c_reg 
@@ -19883,7 +26847,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s34/i_m1_0/curr_c_i_1__1405 
-       (.I0(curr_c_i_1__1405_i_1_n_4),
+       (.I0(weights_3_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s34/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_1057 ));
@@ -19901,7 +26865,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s34/i_m1_0/curr_c_i_1__671 
-       (.I0(curr_c_i_1__1405_i_1_n_4),
+       (.I0(weights_3_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s34/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_1046 ));
@@ -19910,7 +26874,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s34/i_m1_0/curr_c_i_1__695 
-       (.I0(curr_c_i_1__121_i_1_n_4),
+       (.I0(weights_3_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s34/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_1042 ));
@@ -19964,7 +26928,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s34/i_m1_1/curr_c_i_1__1403 
-       (.I0(curr_c_i_1__1405_i_1_n_4),
+       (.I0(weights_3_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s34/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_1058 ));
@@ -19982,7 +26946,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s34/i_m1_1/curr_c_i_1__672 
-       (.I0(curr_c_i_1__1405_i_1_n_4),
+       (.I0(weights_3_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s34/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_1045 ));
@@ -19991,7 +26955,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s34/i_m1_1/curr_c_i_1__696 
-       (.I0(curr_c_i_1__121_i_1_n_4),
+       (.I0(weights_3_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s34/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_1041 ));
@@ -20095,6 +27059,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_1017 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s35/i_m1_0/curr_c_i_1__832 
+       (.I0(weights_3_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s35/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_7 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_0/set_i_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s35/i_m1_0/curr_c_reg 
@@ -20158,6 +27130,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_1018 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s35/i_m1_1/curr_c_i_1__831 
+       (.I0(weights_3_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s35/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_6 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_1/set_i_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s35/i_m1_1/curr_c_reg 
@@ -20189,7 +27169,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_0/curr_c_i_1__670 
-       (.I0(curr_c_i_1__1405_i_1_n_4),
+       (.I0(weights_3_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t00_877 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_0/set_i_1047 ));
@@ -20198,7 +27178,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_0/curr_c_i_1__673 
-       (.I0(curr_c_i_1__1405_i_1_n_4),
+       (.I0(weights_3_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t01_876 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_1044 ));
@@ -20207,7 +27187,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_0/curr_c_i_1__697 
-       (.I0(curr_c_i_1__121_i_1_n_4),
+       (.I0(weights_3_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_1040 ));
@@ -20234,10 +27214,18 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_0/curr_c_i_1__772 
-       (.I0(curr_c_i_1__1405_i_1_n_4),
+       (.I0(weights_3_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_1023 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_0/curr_c_i_1__826 
+       (.I0(weights_3_int_dr[4]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_7 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_0/set_i_4 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -20252,7 +27240,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_1/curr_c_i_1__669 
-       (.I0(curr_c_i_1__1405_i_1_n_4),
+       (.I0(weights_3_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t01_876 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_1/set_i_1048 ));
@@ -20261,7 +27249,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_1/curr_c_i_1__674 
-       (.I0(curr_c_i_1__1405_i_1_n_4),
+       (.I0(weights_3_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t00_877 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_1043 ));
@@ -20270,7 +27258,7 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_1/curr_c_i_1__698 
-       (.I0(curr_c_i_1__121_i_1_n_4),
+       (.I0(weights_3_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_1039 ));
@@ -20297,10 +27285,18 @@ module top_nenet
   LUT3 #(
     .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_1/curr_c_i_1__771 
-       (.I0(curr_c_i_1__1405_i_1_n_4),
+       (.I0(weights_3_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_1/t11 ),
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_1024 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_1/curr_c_i_1__825 
+       (.I0(weights_3_int_dr[4]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_6 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -20347,6 +27343,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_11 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_0/set_i_1015 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s37/i_m1_0/curr_c_i_1__834 
+       (.I0(weights_3_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s37/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_11 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s37/i_m1_0/curr_c_reg 
@@ -20374,6 +27378,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_10 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_1/set_i_1016 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s37/i_m1_1/curr_c_i_1__833 
+       (.I0(weights_3_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s37/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_10 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_1/set_i_9 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s37/i_m1_1/curr_c_reg 
@@ -20382,6 +27394,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s37/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s40/i_m1_0/curr_c_i_1__836 
+       (.I0(weights_3_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_1068 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_0/set_i_12 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -20392,6 +27412,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s40/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s40/i_m1_1/curr_c_i_1__835 
+       (.I0(weights_3_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_1067 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_1/set_i_13 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s40/i_m1_1/curr_c_reg 
@@ -20401,6 +27429,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s40/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s41/i_m1_0/curr_c_i_1__840 
+       (.I0(weights_3_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_1068 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_0/set_i_14 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -20409,6 +27445,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s41/i_m1_1/curr_c_i_1__839 
+       (.I0(weights_3_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_1067 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_1/set_i_15 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -20437,6 +27481,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s42/t01_1067 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s42/i_m1_0/curr_c_i_1__838 
+       (.I0(weights_3_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_1068 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_0/set_i_16 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s42/i_m1_0/curr_c_reg 
@@ -20445,6 +27497,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s42/i_m1_1/curr_c_i_1__837 
+       (.I0(weights_3_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_1067 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_1/set_i_17 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -20473,6 +27533,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s43/i_m1_0/curr_c_i_1__842 
+       (.I0(weights_3_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_0/set_i_18 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -20481,6 +27549,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s43/i_m1_1/curr_c_i_1__841 
+       (.I0(weights_3_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_1/set_i_19 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -20509,6 +27585,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s50/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s50/i_m1_0/curr_c_i_1__844 
+       (.I0(weights_3_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_0/set_i_20 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s50/i_m1_0/curr_c_reg 
@@ -20517,6 +27601,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s50/i_m1_1/curr_c_i_1__843 
+       (.I0(weights_3_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_1/set_i_21 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -20545,6 +27637,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s51/i_m1_0/curr_c_i_1__846 
+       (.I0(weights_3_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_0/set_i_22 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -20554,6 +27654,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s51/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s51/i_m1_1/curr_c_i_1__845 
+       (.I0(weights_3_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_1/set_i_23 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s51/i_m1_1/curr_c_reg 
@@ -20562,6 +27670,20 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s51/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_34/i_mux_dr_o/dout_3_0[0]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_34/i_mux_dr_o/t00 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_34/i_mux_dr_o/t10 ),
+        .O(dout_3_0[0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_34/i_mux_dr_o/dout_3_0[1]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_34/i_mux_dr_o/t01 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_34/i_mux_dr_o/t11 ),
+        .O(dout_3_0[1]));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -20779,6 +27901,20 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s51/t11_1071 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_35/i_mux_dr_o/dout_3_1[0]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_35/i_mux_dr_o/t00 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_35/i_mux_dr_o/t10 ),
+        .O(dout_3_1[0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_35/i_mux_dr_o/dout_3_1[1]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_35/i_mux_dr_o/t01 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_35/i_mux_dr_o/t11 ),
+        .O(dout_3_1[1]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_35/i_mux_dr_o/i_m0_0/curr_c_reg 
@@ -20805,6 +27941,12 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_35/i_mux_dr_o/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT1 #(
+    .INIT(2'h1)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_35/i_mux_dr_o/i_m1_1/curr_c_i_2 
+       (.I0(clr_n_i),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -21229,21 +28371,19 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s51/t11_1091 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_35/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_reg 
-       (.C(top_nenet_net_121),
+       (.C(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1130 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_35/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_reg 
-       (.C(top_nenet_net_121),
+       (.C(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -21285,6 +28425,42 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_0/curr_c_i_1__1105 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t10_232 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t00_231 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m0_1/set_i_1141 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_0/curr_c_i_1__1109 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t11_234 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t01_233 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_0/curr_c_i_1__1207 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s12/i_11.i_xor_dr/t00 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s12/i_11.i_xor_dr/t11 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s27/i_m0_1/set_i_1140 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_0/curr_c_i_1__1208 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t00_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_1345 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1346 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s20/i_m0_1/set_i_1139 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_0/curr_c_reg 
@@ -21293,6 +28469,42 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_0/t10_1 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_1/curr_c_i_1__1108 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t10_232 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t00_231 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s29/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_1/curr_c_i_1__1110 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_o/t11_234 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_o/t01_233 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s29/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_1/curr_c_i_1__1209 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s12/i_11.i_xor_dr/t00 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s12/i_11.i_xor_dr/t11 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s27/i_m1_1/set_i_1138 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_1/curr_c_i_1__1210 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_1/t11 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t01 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_1345 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1346 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m1_1/set_i_1137 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -21445,6 +28657,24 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s37/t00_1335 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_0/set_i_1159 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_dr_o/i_m1_0/curr_c_i_1__954 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_1188 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_1187 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s35/t11_1333 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t00_1335 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_1158 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_dr_o/i_m1_0/curr_c_i_1__975 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_1188 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_1187 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t11_1329 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s36/t01_1331 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_1151 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair353" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -21465,6 +28695,15 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s34/t01_1334 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m0_1/set_i_1149 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_dr_o/i_m1_0/curr_c_i_1__978 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_1188 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_1187 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s30/t10_1320 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s34/t00_1327 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m0_0/set_i_1148 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair352" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -21474,6 +28713,15 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s34/t10_1339 ),
         .I3(\i_cmb_dr_ff/i_mux_dr_s34/t00_1327 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_1147 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_dr_o/i_m1_0/curr_c_i_1__980 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t10_1188 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t00_1187 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t10_1336 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s36/t00_1338 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_1146 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -21524,6 +28772,24 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s36/t01_1331 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m1_1/set_i_1156 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_dr_o/i_m1_1/curr_c_i_1__957 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11_1184 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01_1183 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t11_1332 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t01_1328 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_1155 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_dr_o/i_m1_1/curr_c_i_1__958 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11_1184 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01_1183 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t10_1339 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t00_1335 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_1154 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair355" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -21554,6 +28820,15 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s36/t01_1331 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_1145 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_dr_o/i_m1_1/curr_c_i_1__982 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11_1184 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01_1183 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s35/t11_1333 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s32/t01_1330 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_1144 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair356" *) 
   LUT4 #(
     .INIT(16'hEEE0)) 
@@ -21564,6 +28839,15 @@ module top_nenet
         .I3(\i_cmb_dr_ff/i_mux_dr_s32/t00_1337 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_1143 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_dr_o/i_m1_1/curr_c_i_1__984 
+       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t11_1184 ),
+        .I1(\i_cmb_dr_ff/i_mux_dr_o/t01_1183 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s37/t11_1326 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s36/t00_1338 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_1142 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_dr_o/i_m1_1/curr_c_reg 
@@ -21572,6 +28856,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_o/t11_1184 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_dr_s20/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s20/i_m0_1/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s20/t01_1201 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -21590,6 +28883,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s23/t01_1207 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_dr_s23/i_m1_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s23/i_m1_1/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s23/t11_1200 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -21692,12 +28994,30 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_dr_s36/i_m1_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_131 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s36/t11_1172 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_dr_s37/i_m0_0/curr_c_reg 
        (.C(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_132 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s37/t00_1173 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_dr_s37/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_133 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s37/t01_1170 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -21761,6 +29081,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s43/t00_1169 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_dr_s43/i_m0_1/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_377 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s43/t01_1166 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -21852,21 +29181,51 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s51/t11_1176 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_i_1__1264 
+       (.I0(weights_0_int_dr[21]),
+        .I1(weights_0_int_dr[20]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1209 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'h8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_i_1__1263 
+       (.I0(weights_0_int_dr[20]),
+        .I1(weights_0_int_dr[21]),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_1208 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_gen_dr_s110/i_11.i_xor_dr/i_xnor_00/curr_c_reg 
-       (.C(top_nenet_net_116),
+       (.C(weights_0_int_dr[20]),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_gen_dr_s110/i_11.i_xor_dr/t00_1210 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_5/i_mux_gen_dr_s110/i_11.i_xor_dr/i_xnor_11/curr_c_reg 
-       (.C(top_nenet_net_118),
+       (.C(weights_0_int_dr[21]),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -21965,6 +29324,42 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s43/t10_1324 ),
         .I3(\i_cmb_dr_ff/i_mux_dr_s41/t00_1325 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_0/set_i_1224 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/i_m1_0/curr_c_i_1__985 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t11_1314 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s42/t01_1315 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_1/set_i_1219 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/i_m1_0/curr_c_i_1__986 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s40/t11_1318 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s40/t01_1319 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_1/set_i_1218 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/i_m1_0/curr_c_i_1__987 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s40/t10_1316 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s40/t00_1317 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_0/set_i_1217 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/i_m1_0/curr_c_i_1__988 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/i_m1_0/t10_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/t00 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t10_1312 ),
+        .I3(\i_cmb_dr_ff/i_mux_dr_s42/t00_1313 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_0/set_i_1216 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -22118,6 +29513,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_11 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m1_0/set_i_1238 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s33/i_m1_0/curr_c_i_1__932 
+       (.I0(weights_0_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s33/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_11 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s33/i_m1_0/curr_c_reg 
@@ -22145,6 +29548,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_10 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m1_1/set_i_1239 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s33/i_m1_1/curr_c_i_1__931 
+       (.I0(weights_0_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s33/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_10 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_1/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s33/i_m1_1/curr_c_reg 
@@ -22154,23 +29565,86 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s33/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair370" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/curr_c_i_1__1393 
+       (.I0(weights_0_int_dr[2]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_1270 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair371" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/curr_c_i_1__1394 
+       (.I0(weights_0_int_dr[4]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair370" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/curr_c_i_1__225 
        (.I0(weights_0_int_dr[2]),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_6 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_1259 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  (* SOFT_HLUTNM = "soft_lutpair372" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/curr_c_i_1__249 
+       (.I0(weights_0_int_dr[0]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_1255 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair372" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/curr_c_i_1__253 
+       (.I0(weights_0_int_dr[1]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_1251 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair373" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/curr_c_i_1__500 
+       (.I0(weights_0_int_dr[3]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_1240 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair371" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/curr_c_i_1__747 
        (.I0(weights_0_int_dr[4]),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_6 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_1231 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  (* SOFT_HLUTNM = "soft_lutpair373" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/curr_c_i_1__930 
+       (.I0(weights_0_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_121 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair374" *) 
   LUT3 #(
@@ -22190,13 +29664,13 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_6 ),
         .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair374" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_1/curr_c_i_1__226 
        (.I0(weights_0_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_1258 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair376" *) 
@@ -22226,13 +29700,13 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_6 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_1241 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair375" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_1/curr_c_i_1__748 
        (.I0(weights_0_int_dr[4]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s34/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_1230 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair377" *) 
@@ -22271,22 +29745,22 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s35/t01_902 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_1277 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair380" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s35/i_m1_0/curr_c_i_1__257 
        (.I0(weights_0_int_dr[1]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s35/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_1247 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair380" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s35/i_m1_0/curr_c_i_1__504 
        (.I0(weights_0_int_dr[3]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s35/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_1236 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair379" *) 
@@ -22306,6 +29780,14 @@ module top_nenet
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s35/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s35/t01_902 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_1273 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s35/i_m1_0/curr_c_i_1__934 
+       (.I0(weights_0_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s35/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_2 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -22370,6 +29852,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s35/t00_903 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_1272 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s35/i_m1_1/curr_c_i_1__933 
+       (.I0(weights_0_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s35/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_6 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_1/set_i_3 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s35/i_m1_1/curr_c_reg 
@@ -22378,6 +29868,15 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s35/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s36/i_m0_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_120 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -22406,22 +29905,22 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t01_900 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_1257 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair385" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s36/i_m1_0/curr_c_i_1__251 
        (.I0(weights_0_int_dr[0]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s36/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_1253 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair385" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
+  LUT3 #(
+    .INIT(8'hA8)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s36/i_m1_0/curr_c_i_1__498 
        (.I0(weights_0_int_dr[2]),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s36/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_1242 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair386" *) 
@@ -22441,6 +29940,14 @@ module top_nenet
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s36/i_m1_0/t10 ),
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t01_900 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_1229 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s36/i_m1_0/curr_c_i_1__928 
+       (.I0(weights_0_int_dr[4]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s36/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_7 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_0/set_i_4 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -22505,6 +30012,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/i_mux_dr_s36/t00_901 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_1228 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s36/i_m1_1/curr_c_i_1__927 
+       (.I0(weights_0_int_dr[4]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s36/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_6 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_1/set_i_5 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s36/i_m1_1/curr_c_reg 
@@ -22550,6 +30065,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_11 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_0/set_i_1234 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s37/i_m1_0/curr_c_i_1__936 
+       (.I0(weights_0_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s37/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_11 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_8 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s37/i_m1_0/curr_c_reg 
@@ -22577,6 +30100,14 @@ module top_nenet
         .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_10 ),
         .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_1/set_i_1235 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s37/i_m1_1/curr_c_i_1__935 
+       (.I0(weights_0_int_dr[5]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s37/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_10 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_1/set_i_9 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s37/i_m1_1/curr_c_reg 
@@ -22585,6 +30116,31 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s37/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s40/i_m1_0/curr_c_i_1__938 
+       (.I0(weights_0_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_1281 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_0/set_i_12 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s40/i_m1_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_0 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s40/i_m1_1/curr_c_i_1__937 
+       (.I0(weights_0_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_1280 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_1/set_i_13 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -22595,6 +30151,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s40/i_m1_1/t11 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s41/i_m1_0/curr_c_i_1__942 
+       (.I0(weights_0_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_1281 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_14 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -22603,6 +30167,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s41/i_m1_1/curr_c_i_1__941 
+       (.I0(weights_0_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_1280 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_1/set_i_15 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -22615,12 +30187,29 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s42/i_m0_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_0/set_i ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/i_mux_dr_s42/t00_1281 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s42/i_m0_1/curr_c_reg 
        (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_1/set_i ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s42/t01_1280 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s42/i_m1_0/curr_c_i_1__940 
+       (.I0(weights_0_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00_1281 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_0/set_i_16 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -22630,6 +30219,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s42/i_m1_1/curr_c_i_1__939 
+       (.I0(weights_0_int_dr[10]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01_1280 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_1/set_i_17 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -22658,6 +30255,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s43/i_m1_0/curr_c_i_1__944 
+       (.I0(weights_0_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_18 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -22666,6 +30271,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s43/i_m1_1/curr_c_i_1__943 
+       (.I0(weights_0_int_dr[11]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_1/set_i_19 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -22678,12 +30291,29 @@ module top_nenet
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/i_m0_0/curr_c_reg 
+       (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_0/set_i_12 ),
+        .CE(\<const1> ),
+        .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
+        .D(\<const1> ),
+        .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/t00 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  FDCE #(
+    .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/i_m0_1/curr_c_reg 
        (.C(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_1/set_i_13 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/t01 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/i_m1_0/curr_c_i_1__946 
+       (.I0(weights_0_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_0/set_i_20 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -22693,6 +30323,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/i_m1_1/curr_c_i_1__945 
+       (.I0(weights_0_int_dr[16]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_1/set_i_21 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -22721,6 +30359,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/i_m1_0/curr_c_i_1__948 
+       (.I0(weights_0_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_22 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -22730,6 +30376,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/i_m1_0/t10 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/i_m1_1/curr_c_i_1__947 
+       (.I0(weights_0_int_dr[17]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_1/set_i_23 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/i_m1_1/curr_c_reg 
@@ -22738,6 +30392,20 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/i_m1_1/t11 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_7/i_mux_dr_o/dout_0_0[0]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_7/i_mux_dr_o/t00 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_7/i_mux_dr_o/t10 ),
+        .O(dout_0_0[0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_7/i_mux_dr_o/dout_0_0[1]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_7/i_mux_dr_o/t01 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_7/i_mux_dr_o/t11 ),
+        .O(dout_0_0[1]));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -22954,6 +30622,20 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s51/t11_1284 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_8/i_mux_dr_o/dout_0_1[0]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_8/i_mux_dr_o/t00 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_8/i_mux_dr_o/t10 ),
+        .O(dout_0_1[0]));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT2 #(
+    .INIT(4'hE)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_8/i_mux_dr_o/dout_0_1[1]_INST_0 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_8/i_mux_dr_o/t01 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_8/i_mux_dr_o/t11 ),
+        .O(dout_0_1[1]));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -23405,21 +31087,19 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_dr_s51/t11_1304 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/curr_c_reg 
-       (.C(top_nenet_net_122),
+       (.C(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_01/set_i_235 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1346 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_8/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/curr_c_reg 
-       (.C(top_nenet_net_122),
+       (.C(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/i_xor_10/set_i_230 ),
         .CE(\<const1> ),
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
@@ -23461,24 +31141,32 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/t01_0 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair392" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/i_m1_0/curr_c_i_1__1215 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/i_m1_0/t10_3 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/t00_2 ),
-        .I2(top_nenet_net_114),
+        .I2(weights_1_int_dr[20]),
         .O(\i_cmb_dr_ff/i_mux_dr_s23/i_m0_1/set_i_1350 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  (* SOFT_HLUTNM = "soft_lutpair392" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/i_m1_0/curr_c_i_1__1216 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/i_m1_0/t10_3 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/t00_2 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s20/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair393" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/i_m1_0/curr_c_i_1__1217 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/i_m1_0/t10_3 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/t00_2 ),
-        .I2(top_nenet_net_117),
+        .I2(weights_1_int_dr[21]),
         .O(\i_cmb_dr_ff/i_mux_dr_s23/i_m0_0/set_i_1349 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair393" *) 
@@ -23500,24 +31188,32 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/i_m1_0/t10_3 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   (* SOFT_HLUTNM = "soft_lutpair394" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/i_m1_1/curr_c_i_1__1219 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/i_m1_1/t11_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/t01_0 ),
-        .I2(top_nenet_net_114),
+        .I2(weights_1_int_dr[20]),
         .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m1_1/set_i_1348 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
+  (* SOFT_HLUTNM = "soft_lutpair394" *) 
+  LUT4 #(
+    .INIT(16'hEEE0)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/i_m1_1/curr_c_i_1__1220 
+       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/i_m1_1/t11_1 ),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/t01_0 ),
+        .I2(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t10 ),
+        .I3(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t01 ),
+        .O(\i_cmb_dr_ff/i_mux_dr_s23/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair395" *) 
   LUT3 #(
     .INIT(8'hE0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/i_m1_1/curr_c_i_1__1221 
        (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/i_m1_1/t11_1 ),
         .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/t01_0 ),
-        .I2(top_nenet_net_117),
+        .I2(weights_1_int_dr[21]),
         .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m1_0/set_i_1347 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   (* SOFT_HLUTNM = "soft_lutpair395" *) 
@@ -23539,6 +31235,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_o/i_m1_1/t11_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s40/i_m1_0/curr_c_i_1__1012 
+       (.I0(weights_1_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s40/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m0_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s40/i_m1_0/curr_c_reg 
@@ -23547,6 +31251,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s40/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s40/i_m1_1/curr_c_i_1__1011 
+       (.I0(weights_1_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s40/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/i_mux_dr_s42/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m0_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -23575,6 +31287,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s41/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s41/i_m1_0/curr_c_i_1__1016 
+       (.I0(weights_1_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s41/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s41/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m1_0/set_i ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s41/i_m1_0/curr_c_reg 
@@ -23583,6 +31303,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s41/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s41/i_m1_1/curr_c_i_1__1015 
+       (.I0(weights_1_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s41/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s41/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m1_1/set_i ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -23611,6 +31339,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s42/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s42/i_m1_0/curr_c_i_1__1014 
+       (.I0(weights_1_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s42/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s42/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m0_0/set_i_0 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s42/i_m1_0/curr_c_reg 
@@ -23619,6 +31355,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s42/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s42/i_m1_1/curr_c_i_1__1013 
+       (.I0(weights_1_int_dr[8]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s42/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s42/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m0_1/set_i_1 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -23647,6 +31391,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s43/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s43/i_m1_0/curr_c_i_1__1018 
+       (.I0(weights_1_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s43/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s43/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m1_0/set_i_2 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s43/i_m1_0/curr_c_reg 
@@ -23655,6 +31407,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s43/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s43/i_m1_1/curr_c_i_1__1017 
+       (.I0(weights_1_int_dr[9]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s43/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s43/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m1_1/set_i_3 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -23683,6 +31443,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s50/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s50/i_m1_0/curr_c_i_1__1020 
+       (.I0(weights_1_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s50/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s50/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m0_0/set_i_4 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s50/i_m1_0/curr_c_reg 
@@ -23691,6 +31459,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s50/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s50/i_m1_1/curr_c_i_1__1019 
+       (.I0(weights_1_int_dr[14]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s50/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s50/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m0_1/set_i_5 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -23719,6 +31495,14 @@ module top_nenet
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s51/t01 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s51/i_m1_0/curr_c_i_1__1022 
+       (.I0(weights_1_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s51/i_m1_0/t10 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s51/t00 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m1_0/set_i_6 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
     \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s51/i_m1_0/curr_c_reg 
@@ -23727,6 +31511,14 @@ module top_nenet
         .CLR(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ),
         .D(\<const1> ),
         .Q(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s51/i_m1_0/t10 ));
+  (* BOX_TYPE = "PRIMITIVE" *) 
+  LUT3 #(
+    .INIT(8'hA8)) 
+    \i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s51/i_m1_1/curr_c_i_1__1021 
+       (.I0(weights_1_int_dr[15]),
+        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s51/i_m1_1/t11 ),
+        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s51/t01 ),
+        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m1_1/set_i_7 ));
   (* BOX_TYPE = "PRIMITIVE" *) 
   FDCE #(
     .INIT(1'b0)) 
@@ -23751,7 +31543,7 @@ module top_nenet
         .CE(\<const1> ),
         .CLR(curr_c_i_2_n_4),
         .D(\<const1> ),
-        .Q(done_0_int));
+        .Q(data0__0));
   FDCE #(
     .INIT(1'b0)) 
     \i_d2b_0/i_gate_c_o/curr_c_reg 
@@ -23775,7 +31567,7 @@ module top_nenet
         .CE(\<const1> ),
         .CLR(curr_c_i_2_n_4),
         .D(\<const1> ),
-        .Q(done_1_int));
+        .Q(data0));
   FDCE #(
     .INIT(1'b0)) 
     \i_d2b_1/i_gate_c_o/curr_c_reg 
@@ -23799,7 +31591,7 @@ module top_nenet
         .CE(\<const1> ),
         .CLR(curr_c_i_2_n_4),
         .D(\<const1> ),
-        .Q(done_2_int));
+        .Q(data0__2));
   FDCE #(
     .INIT(1'b0)) 
     \i_d2b_2/i_gate_c_o/curr_c_reg 
@@ -23823,7 +31615,7 @@ module top_nenet
         .CE(\<const1> ),
         .CLR(curr_c_i_2_n_4),
         .D(\<const1> ),
-        .Q(done_3_int));
+        .Q(data0__1));
   FDCE #(
     .INIT(1'b0)) 
     \i_d2b_3/i_gate_c_o/curr_c_reg 
@@ -23849,18 +31641,18 @@ module top_nenet
         .CE(\<const1> ),
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
         .D(p_0_in__1),
-        .Q(reg_sel_din_1[0]));
+        .Q(p_0_in));
   FDCE \reg_sel_din_1_reg[1] 
        (.C(clk_i),
         .CE(\<const1> ),
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(reg_sel_din_1[0]),
-        .Q(reg_sel_din_1[1]));
+        .D(p_0_in),
+        .Q(\reg_sel_din_1_reg_n_4_[1] ));
   FDCE \reg_sel_din_2_reg[0] 
        (.C(clk_i),
         .CE(\<const1> ),
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(reg_sel_din_1[1]),
+        .D(\reg_sel_din_1_reg_n_4_[1] ),
         .Q(reg_sel_din_2[0]));
   FDCE \reg_sel_din_2_reg[1] 
        (.C(clk_i),
@@ -23904,6598 +31696,11 @@ module top_nenet
         .CLR(\weights_0_shift[11]_i_1_n_4 ),
         .D(p_0_in__2[3]),
         .Q(p_2_in));
-  FDCE \reg_sel_start_0_reg[0] 
-       (.C(clk_i),
-        .CE(\<const1> ),
-        .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(din_i[1]),
-        .Q(reg_sel_start_0[0]));
-  FDCE \reg_sel_start_0_reg[1] 
-       (.C(clk_i),
-        .CE(\<const1> ),
-        .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(reg_sel_start_0[0]),
-        .Q(reg_sel_start_0[1]));
-  FDCE \reg_sel_start_1_reg[0] 
-       (.C(clk_i),
-        .CE(\<const1> ),
-        .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(reg_sel_start_0[1]),
-        .Q(reg_sel_start_1[0]));
-  FDCE \reg_sel_start_1_reg[1] 
-       (.C(clk_i),
-        .CE(\<const1> ),
-        .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(reg_sel_start_1[0]),
-        .Q(reg_sel_start_1[1]));
-  FDCE \reg_sel_start_2_reg[0] 
-       (.C(clk_i),
-        .CE(\<const1> ),
-        .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(reg_sel_start_1[1]),
-        .Q(reg_sel_start_2[0]));
-  FDCE \reg_sel_start_2_reg[1] 
-       (.C(clk_i),
-        .CE(\<const1> ),
-        .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(reg_sel_start_2[0]),
-        .Q(reg_sel_start_2[1]));
-  FDCE \reg_sel_start_3_reg[0] 
-       (.C(clk_i),
-        .CE(\<const1> ),
-        .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(reg_sel_start_2[1]),
-        .Q(reg_sel_start_3[0]));
-  FDCE \reg_sel_start_3_reg[1] 
-       (.C(clk_i),
-        .CE(\<const1> ),
-        .CLR(\weights_0_shift[11]_i_1_n_4 ),
-        .D(reg_sel_start_3[0]),
-        .Q(reg_sel_start_3[1]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
   LUT1 #(
     .INIT(2'h1)) 
-    top_nenet_LUT1_103
+    \weights_0_shift[11]_i_1 
        (.I0(arst_n_i),
         .O(\weights_0_shift[11]_i_1_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT1 #(
-    .INIT(2'h1)) 
-    top_nenet_LUT1_34
-       (.I0(clr_n_i),
-        .O(curr_c_i_2_n_4));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT1 #(
-    .INIT(2'h1)) 
-    top_nenet_LUT1_92
-       (.I0(clr_n_i),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_35_n_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_25/i_mux_dr_o/t01 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_25/i_mux_dr_o/t11 ),
-        .O(dout_2_0));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h6)) 
-    top_nenet_LUT2_1
-       (.I0(weights_0[9]),
-        .I1(top_nenet_net_3),
-        .O(top_nenet_net_7));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    top_nenet_LUT2_10
-       (.I0(top_nenet_net_40),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(top_nenet_net_57));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2_11
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_16/i_mux_dr_o/t01 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_16/i_mux_dr_o/t11 ),
-        .O(dout_1_0));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    top_nenet_LUT2_12
-       (.I0(weights_2[10]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(top_nenet_net_112));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    top_nenet_LUT2_13
-       (.I0(weights_3[10]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(top_nenet_net_113));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    top_nenet_LUT2_14
-       (.I0(weights_1[10]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
-        .O(top_nenet_net_114));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h4)) 
-    top_nenet_LUT2_15
-       (.I0(din_i[0]),
-        .I1(start_i),
-        .O(top_nenet_net_93));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_16
-       (.I0(din_i[0]),
-        .I1(start_i),
-        .O(top_nenet_net_92));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h4)) 
-    top_nenet_LUT2_17
-       (.I0(din_i[2]),
-        .I1(start_i),
-        .O(top_nenet_net_98));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_18
-       (.I0(din_i[2]),
-        .I1(start_i),
-        .O(top_nenet_net_97));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h4)) 
-    top_nenet_LUT2_19
-       (.I0(\dout_o[7]_INST_0_i_1_n_4 ),
-        .I1(\dout_o[4]_INST_0_i_10_n_4 ),
-        .O(top_nenet_net_99));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2_2
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_17/i_mux_dr_o/t01 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_17/i_mux_dr_o/t11 ),
-        .O(dout_1_1));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    top_nenet_LUT2_20
-       (.I0(\dout_o[6]_INST_0_i_7_n_4 ),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
-        .O(top_nenet_net_100));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    top_nenet_LUT2_21
-       (.I0(\dio_o[0]_INST_0_i_5_n_4 ),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(top_nenet_net_101));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    top_nenet_LUT2_22
-       (.I0(\dio_o[2]_INST_0_i_7_n_4 ),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(top_nenet_net_94));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    top_nenet_LUT2_23
-       (.I0(\dio_o[4]_INST_0_i_4_n_4 ),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(top_nenet_net_95));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    top_nenet_LUT2_24
-       (.I0(top_nenet_net_40),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(top_nenet_net_96));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    top_nenet_LUT2_25
-       (.I0(weights_2[11]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(top_nenet_net_115));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    top_nenet_LUT2_26
-       (.I0(start_i),
-        .I1(weights_0[10]),
-        .O(top_nenet_net_116));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    top_nenet_LUT2_27
-       (.I0(weights_1[10]),
-        .I1(\dout_o[7]_INST_0_i_1_n_4 ),
-        .O(top_nenet_net_117));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_28
-       (.I0(start_i),
-        .I1(weights_0[10]),
-        .O(top_nenet_net_118));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    top_nenet_LUT2_29
-       (.I0(weights_2[10]),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(top_nenet_net_119));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2_3
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_26/i_mux_dr_o/t01 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_26/i_mux_dr_o/t11 ),
-        .O(dout_2_1));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
-    top_nenet_LUT2_30
-       (.I0(weights_3[10]),
-        .I1(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(top_nenet_net_120));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2_31
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10 ),
-        .O(\i_cmb_dr_ff/nenet_cmb_net_33 [0]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2_32
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11 ),
-        .O(\i_cmb_dr_ff/nenet_cmb_net_33 [1]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2_33
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_307 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_308 ),
-        .O(\i_cmb_dr_ff/nenet_cmb_net_20 [1]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2_34
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_305 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_306 ),
-        .O(\i_cmb_dr_ff/nenet_cmb_net_20 [0]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2_35
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_233 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_234 ),
-        .O(\i_cmb_dr_ff/nenet_cmb_net_7 [1]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2_36
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_231 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_232 ),
-        .O(\i_cmb_dr_ff/nenet_cmb_net_7 [0]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2_37
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_208 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_209 ),
-        .O(\i_cmb_dr_ff/nenet_cmb_net_46 [1]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2_38
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_206 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_207 ),
-        .O(\i_cmb_dr_ff/nenet_cmb_net_46 [0]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_39
-       (.I0(\i_cmb_dr_ff/nenet_cmb_net_46 [1]),
-        .I1(\i_cmb_dr_ff/nenet_cmb_net_46 [0]),
-        .O(top_nenet_net_121));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2_4
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_34/i_mux_dr_o/t01 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_34/i_mux_dr_o/t11 ),
-        .O(dout_3_0));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_40
-       (.I0(\i_cmb_dr_ff/nenet_cmb_net_7 [1]),
-        .I1(\i_cmb_dr_ff/nenet_cmb_net_7 [0]),
-        .O(top_nenet_net_122));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_41
-       (.I0(\i_cmb_dr_ff/nenet_cmb_net_20 [1]),
-        .I1(\i_cmb_dr_ff/nenet_cmb_net_20 [0]),
-        .O(top_nenet_net_123));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_42
-       (.I0(\i_cmb_dr_ff/nenet_cmb_net_33 [0]),
-        .I1(\i_cmb_dr_ff/nenet_cmb_net_33 [1]),
-        .O(top_nenet_net_124));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_43
-       (.I0(top_nenet_net_92),
-        .I1(din_0_int_dr[3]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s21/i_m1_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_44
-       (.I0(top_nenet_net_93),
-        .I1(din_0_int_dr[2]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_45
-       (.I0(top_nenet_net_92),
-        .I1(din_0_int_dr[2]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_46
-       (.I0(top_nenet_net_93),
-        .I1(din_0_int_dr[3]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s23/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_47
-       (.I0(din_2_int_dr[5]),
-        .I1(weights_2_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_s20/i_m1_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_48
-       (.I0(top_nenet_net_94),
-        .I1(weights_2_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_s21/i_m1_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_49
-       (.I0(din_2_int_dr[5]),
-        .I1(top_nenet_net_94),
-        .O(top_nenet_net_126));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2_5
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_35/i_mux_dr_o/t01 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_35/i_mux_dr_o/t11 ),
-        .O(dout_3_1));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_50
-       (.I0(din_3_int_dr[3]),
-        .I1(din_3_int_dr[1]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s21/i_m1_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_51
-       (.I0(top_nenet_net_95),
-        .I1(din_3_int_dr[2]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_52
-       (.I0(din_3_int_dr[1]),
-        .I1(din_3_int_dr[2]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_53
-       (.I0(din_3_int_dr[3]),
-        .I1(top_nenet_net_95),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s23/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_54
-       (.I0(din_3_int_dr[1]),
-        .I1(top_nenet_net_95),
-        .O(top_nenet_net_127));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_55
-       (.I0(top_nenet_net_96),
-        .I1(weights_3_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s20/i_m1_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_56
-       (.I0(top_nenet_net_57),
-        .I1(weights_3_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_s21/i_m1_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_57
-       (.I0(top_nenet_net_97),
-        .I1(weights_0_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_s20/i_m1_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_58
-       (.I0(top_nenet_net_98),
-        .I1(weights_0_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_s21/i_m1_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_59
-       (.I0(din_1_int_dr[1]),
-        .I1(din_1_int_dr[3]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s21/i_m1_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2_6
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_7/i_mux_dr_o/t01 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_7/i_mux_dr_o/t11 ),
-        .O(dout_0_0));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_60
-       (.I0(din_1_int_dr[2]),
-        .I1(top_nenet_net_99),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_61
-       (.I0(din_1_int_dr[1]),
-        .I1(din_1_int_dr[2]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_62
-       (.I0(top_nenet_net_99),
-        .I1(din_1_int_dr[3]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s23/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_63
-       (.I0(din_1_int_dr[1]),
-        .I1(top_nenet_net_99),
-        .O(top_nenet_net_128));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_64
-       (.I0(din_1_int_dr[5]),
-        .I1(weights_1_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_s20/i_m1_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_65
-       (.I0(top_nenet_net_100),
-        .I1(weights_1_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_s21/i_m1_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_66
-       (.I0(din_1_int_dr[5]),
-        .I1(top_nenet_net_100),
-        .O(top_nenet_net_129));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_67
-       (.I0(top_nenet_net_101),
-        .I1(din_2_int_dr[3]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s21/i_m1_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_68
-       (.I0(curr_c_i_1__1248_i_1_n_4),
-        .I1(top_nenet_net_46),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_69
-       (.I0(curr_c_i_1__1248_i_1_n_4),
-        .I1(top_nenet_net_101),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    top_nenet_LUT2_7
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_7/i_mux_dr_o/t00 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_7/i_mux_dr_o/t10 ),
-        .O(top_nenet_net_45));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT2_70
-       (.I0(top_nenet_net_46),
-        .I1(din_2_int_dr[3]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s23/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hB)) 
-    top_nenet_LUT2_71
-       (.I0(dout_0_0),
-        .I1(top_nenet_net_45),
-        .O(\i_d2b_0/orsig_int ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h1)) 
-    top_nenet_LUT2_8
-       (.I0(\dio_o[0]_INST_0_i_5_n_4 ),
-        .I1(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(top_nenet_net_46));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'hE)) 
-    top_nenet_LUT2_9
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_8/i_mux_dr_o/t01 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_8/i_mux_dr_o/t11 ),
-        .O(dout_0_1));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'h6A)) 
-    top_nenet_LUT3
-       (.I0(weights_1[9]),
-        .I1(weights_1[0]),
-        .I2(din_1_int_dr[1]),
-        .O(top_nenet_net_27));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_1
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t00_0 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_33 [0]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s24/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_10
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t00_0 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_20 [0]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s28/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_100
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(weights_1_int_dr[8]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_101
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s42/i_m1_1/t11 ),
-        .I2(weights_1_int_dr[8]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m0_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_102
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s50/t01 ),
-        .I2(weights_1_int_dr[14]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m0_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_103
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s41/i_m1_0/t10 ),
-        .I2(weights_1_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_104
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s43/t00 ),
-        .I2(weights_1_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m1_0/set_i_2 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_105
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s51/t00 ),
-        .I2(weights_1_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m1_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_106
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s41/i_m1_1/t11 ),
-        .I2(weights_1_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_107
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s43/t01 ),
-        .I2(weights_1_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_108
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s51/t01 ),
-        .I2(weights_1_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m1_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_109
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_519 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s40/i_m1_0/t10 ),
-        .I2(weights_1_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_0/set_i_12 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_11
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t01 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_33 [0]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s28/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_110
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_519 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s42/i_m1_0/t10 ),
-        .I2(weights_1_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_0/set_i_16 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_111
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s50/t00 ),
-        .I2(curr_c_i_1__320_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_0/set_i_20 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_112
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_7 ),
-        .I2(weights_1_int_dr[4]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_113
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_518 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(weights_1_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_1/set_i_13 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_114
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_518 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s42/i_m1_1/t11 ),
-        .I2(weights_1_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_1/set_i_17 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_115
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s50/t01 ),
-        .I2(curr_c_i_1__320_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_1/set_i_21 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_116
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s36/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_6 ),
-        .I2(weights_1_int_dr[4]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m0_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_117
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s33/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_11 ),
-        .I2(weights_1_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_118
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_519 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s41/i_m1_0/t10 ),
-        .I2(weights_1_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_0/set_i_14 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_119
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s43/t00 ),
-        .I2(weights_1_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_0/set_i_18 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_12
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t01 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_33 [1]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s28/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_120
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s35/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_7 ),
-        .I2(weights_1_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_0/set_i_2 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_121
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s51/t00 ),
-        .I2(weights_1_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_0/set_i_22 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_122
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s37/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t00_11 ),
-        .I2(weights_1_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_123
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s33/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_10 ),
-        .I2(weights_1_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_124
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_518 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s41/i_m1_1/t11 ),
-        .I2(weights_1_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_1/set_i_15 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_125
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s43/t01 ),
-        .I2(weights_1_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_1/set_i_19 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_126
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s51/t01 ),
-        .I2(weights_1_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_1/set_i_23 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_127
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s35/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_6 ),
-        .I2(weights_1_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_128
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_s37/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_15/t01_10 ),
-        .I2(weights_1_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_m1_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_129
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s40/i_m1_0/t10 ),
-        .I1(curr_c_i_1__462_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_13
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t00_0 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_46 [1]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s29/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_130
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s42/t00 ),
-        .I2(curr_c_i_1__462_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m0_0/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_131
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s50/t00 ),
-        .I2(curr_c_i_1__470_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m0_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_132
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_599 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(curr_c_i_1__462_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_133
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s42/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s42/t01 ),
-        .I2(curr_c_i_1__462_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m0_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_134
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s50/t01 ),
-        .I2(curr_c_i_1__470_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m0_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_135
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s41/t00 ),
-        .I2(weights_2_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_136
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s43/t00 ),
-        .I2(weights_2_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m1_0/set_i_2 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_137
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s51/t00 ),
-        .I2(weights_2_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m1_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_138
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s41/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s41/t01 ),
-        .I2(weights_2_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_139
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s43/t01 ),
-        .I2(weights_2_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_14
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t00_0 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_46 [0]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s29/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_140
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_mux_dr_s51/t01 ),
-        .I2(weights_2_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_18/i_m1_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_141
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s40/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/t00_3 ),
-        .I2(curr_c_i_1__212_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_142
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/t00_3 ),
-        .I2(curr_c_i_1__212_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_0/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_143
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/t00 ),
-        .I2(curr_c_i_1__1291_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_145
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s42/i_m1_1/t11 ),
-        .I1(curr_c_i_1__212_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_146
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(curr_c_i_1__1291_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m0_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_147
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/t00_3 ),
-        .I2(weights_2_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_148
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s43/t00 ),
-        .I2(weights_2_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m1_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_149
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/t00 ),
-        .I2(weights_2_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m1_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_15
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t01 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_7 [1]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s29/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_150
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s41/i_m1_1/t11 ),
-        .I1(weights_2_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_151
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s43/t01 ),
-        .I2(weights_2_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m1_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_152
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_s51/t01 ),
-        .I2(weights_2_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_m1_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_154
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(weights_0_int_dr[8]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_0/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_155
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(weights_0_int_dr[14]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_156
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_593 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(weights_0_int_dr[8]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_157
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_593 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s42/i_m1_1/t11 ),
-        .I2(weights_0_int_dr[8]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_158
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s50/t01 ),
-        .I2(weights_0_int_dr[14]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m0_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_159
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(weights_0_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_16
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t01 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_7 [0]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s29/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_160
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s43/t00 ),
-        .I2(weights_0_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m1_0/set_i_2 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_161
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/t00 ),
-        .I2(weights_0_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m1_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_162
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_593 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s41/i_m1_1/t11 ),
-        .I2(weights_0_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_163
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s43/t01 ),
-        .I2(weights_0_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_164
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_mux_dr_s51/t01 ),
-        .I2(weights_0_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_2/i_m1_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_166
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(curr_c_i_1__462_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_0/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_167
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(curr_c_i_1__470_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_168
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_599 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(curr_c_i_1__462_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_169
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_599 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s42/i_m1_1/t11 ),
-        .I2(curr_c_i_1__462_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_17
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4/t00_2 ),
-        .I1(weights_0_int_dr[0]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_170
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s50/t01 ),
-        .I2(curr_c_i_1__470_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m0_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_171
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(weights_2_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_172
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s43/t00 ),
-        .I2(weights_2_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m1_0/set_i_2 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_173
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s51/t00 ),
-        .I2(weights_2_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m1_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_174
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_599 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s41/i_m1_1/t11 ),
-        .I2(weights_2_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_175
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s43/t01 ),
-        .I2(weights_2_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_176
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_mux_dr_s51/t01 ),
-        .I2(weights_2_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_20/i_m1_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_177
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s40/i_m1_0/t10 ),
-        .I1(curr_c_i_1__556_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_178
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s50/t00 ),
-        .I2(curr_c_i_1__564_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m0_0/set_i_10 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_179
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s42/t00 ),
-        .I2(curr_c_i_1__556_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m0_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_18
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/t00 ),
-        .I2(weights_0_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_180
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_767 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(curr_c_i_1__556_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_181
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s50/t01 ),
-        .I2(curr_c_i_1__564_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m0_1/set_i_11 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_182
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s42/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s42/t01 ),
-        .I2(curr_c_i_1__556_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m0_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_183
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s51/t00 ),
-        .I2(weights_2_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m1_0/set_i_12 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_184
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s41/t00 ),
-        .I2(weights_2_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m1_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_185
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s43/t00 ),
-        .I2(weights_2_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m1_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_186
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s51/t01 ),
-        .I2(weights_2_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m1_1/set_i_13 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_187
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s41/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s41/t01 ),
-        .I2(weights_2_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m1_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_188
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_mux_dr_s43/t01 ),
-        .I2(weights_2_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_21/i_m1_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_19
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s22/i_m1_1/t11 ),
-        .I1(weights_0_int_dr[0]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_1/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_190
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(curr_c_i_1__556_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_0/set_i_16 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_191
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(curr_c_i_1__564_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_0/set_i_20 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_192
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_0/t10 ),
-        .I1(curr_c_i_1__1402_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_193
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_767 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(curr_c_i_1__556_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_1/set_i_13 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_194
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_767 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s42/i_m1_1/t11 ),
-        .I2(curr_c_i_1__556_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_1/set_i_17 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_195
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s50/t01 ),
-        .I2(curr_c_i_1__564_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_1/set_i_21 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_196
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s36/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_6 ),
-        .I2(curr_c_i_1__1402_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m0_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_197
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s33/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_11 ),
-        .I2(weights_2_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_198
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(weights_2_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_14 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_199
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s43/t00 ),
-        .I2(weights_2_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_18 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_2
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t00_0 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_33 [1]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s24/i_m0_1/set_i_634 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_20
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s30/i_m1_1/t11 ),
-        .I1(weights_0_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m0_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_200
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s35/i_m1_0/t10 ),
-        .I1(weights_2_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_2 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_201
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/t00 ),
-        .I2(weights_2_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_22 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_202
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s37/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t00_11 ),
-        .I2(weights_2_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_203
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s33/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_10 ),
-        .I2(weights_2_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_204
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_767 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s41/i_m1_1/t11 ),
-        .I2(weights_2_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_1/set_i_15 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_205
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s43/t01 ),
-        .I2(weights_2_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_1/set_i_19 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_206
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s51/t01 ),
-        .I2(weights_2_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_1/set_i_23 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_207
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s35/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_6 ),
-        .I2(weights_2_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_208
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_s37/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_24/t01_10 ),
-        .I2(weights_2_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_m1_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_209
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_917 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s40/i_m1_0/t10 ),
-        .I2(curr_c_i_1__684_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_21
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/t00 ),
-        .I2(weights_0_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_0/set_i_10 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_210
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s42/t00 ),
-        .I2(curr_c_i_1__684_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m0_0/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_211
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s50/t00 ),
-        .I2(weights_3_int_dr[14]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m0_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_212
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_916 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(curr_c_i_1__684_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_213
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s42/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s42/t01 ),
-        .I2(curr_c_i_1__684_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m0_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_214
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s50/t01 ),
-        .I2(weights_3_int_dr[14]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m0_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_215
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s41/t00 ),
-        .I2(weights_3_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_216
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s43/t00 ),
-        .I2(weights_3_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m1_0/set_i_2 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_217
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s51/t00 ),
-        .I2(weights_3_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m1_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_218
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s41/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s41/t01 ),
-        .I2(weights_3_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_219
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s43/t01 ),
-        .I2(weights_3_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_22
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4/i_mux_dr_s31/t01 ),
-        .I2(weights_0_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4/i_m1_1/set_i_11 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_220
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_mux_dr_s51/t01 ),
-        .I2(weights_3_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_27/i_m1_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_221
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s40/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/t00_3 ),
-        .I2(weights_3_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_222
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/t00_3 ),
-        .I2(weights_3_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m0_0/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_223
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s50/t00 ),
-        .I2(curr_c_i_1__1301_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m0_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_224
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s40/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/t01_2 ),
-        .I2(weights_3_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_225
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s42/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/t01_2 ),
-        .I2(weights_3_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m0_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_226
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s50/t01 ),
-        .I2(curr_c_i_1__1301_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m0_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_227
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/t00_3 ),
-        .I2(weights_3_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_228
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s43/t00 ),
-        .I2(weights_3_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m1_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_229
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s51/t00 ),
-        .I2(weights_3_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m1_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_23
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s21/t01_250 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_mux_dr_s20/i_m1_0/t10 ),
-        .I2(weights_0_int_dr[18]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_1/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_230
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s41/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/t01_2 ),
-        .I2(weights_3_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_231
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s43/t01 ),
-        .I2(weights_3_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m1_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_232
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_s51/t01 ),
-        .I2(weights_3_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_m1_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_233
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_1068 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s40/i_m1_0/t10 ),
-        .I2(weights_3_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_234
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s50/t00 ),
-        .I2(curr_c_i_1__742_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m0_0/set_i_10 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_235
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s42/t00 ),
-        .I2(weights_3_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m0_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_236
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_1067 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(weights_3_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_237
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s50/t01 ),
-        .I2(curr_c_i_1__742_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m0_1/set_i_11 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_238
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s42/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s42/t01 ),
-        .I2(weights_3_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m0_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_239
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s51/t00 ),
-        .I2(weights_3_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m1_0/set_i_12 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_240
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s41/t00 ),
-        .I2(weights_3_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m1_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_241
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s43/t00 ),
-        .I2(weights_3_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m1_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_242
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s51/t01 ),
-        .I2(weights_3_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m1_1/set_i_13 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_243
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s41/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s41/t01 ),
-        .I2(weights_3_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m1_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_244
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_mux_dr_s43/t01 ),
-        .I2(weights_3_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_29/i_m1_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_245
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s40/i_m1_0/t10 ),
-        .I1(weights_0_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_246
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s50/t00 ),
-        .I2(weights_0_int_dr[16]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m0_0/set_i_10 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_247
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s42/t00 ),
-        .I2(weights_0_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m0_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_248
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_1280 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(weights_0_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_249
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s50/t01 ),
-        .I2(weights_0_int_dr[16]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m0_1/set_i_11 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_25
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s20/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t00_2 ),
-        .I2(curr_c_i_1__121_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_250
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s42/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s42/t01 ),
-        .I2(weights_0_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m0_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_251
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s51/t00 ),
-        .I2(weights_0_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m1_0/set_i_12 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_252
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s41/t00 ),
-        .I2(weights_0_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m1_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_253
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s43/t00 ),
-        .I2(weights_0_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m1_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_254
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s51/t01 ),
-        .I2(weights_0_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m1_1/set_i_13 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_255
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s41/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s41/t01 ),
-        .I2(weights_0_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m1_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_256
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_mux_dr_s43/t01 ),
-        .I2(weights_0_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_3/i_m1_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_257
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_917 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s40/i_m1_0/t10 ),
-        .I2(curr_c_i_1__684_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_258
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_917 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s42/i_m1_0/t10 ),
-        .I2(curr_c_i_1__684_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m0_0/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_259
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s50/t00 ),
-        .I2(weights_3_int_dr[14]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m0_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_26
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s30/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s30/t00 ),
-        .I2(weights_3_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m0_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_260
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_916 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(curr_c_i_1__684_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_261
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_916 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s42/i_m1_1/t11 ),
-        .I2(curr_c_i_1__684_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m0_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_262
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s50/t01 ),
-        .I2(weights_3_int_dr[14]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m0_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_263
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_917 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s41/i_m1_0/t10 ),
-        .I2(weights_3_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_264
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s43/t00 ),
-        .I2(weights_3_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m1_0/set_i_2 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_265
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s51/t00 ),
-        .I2(weights_3_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m1_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_266
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_916 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s41/i_m1_1/t11 ),
-        .I2(weights_3_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_267
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s43/t01 ),
-        .I2(weights_3_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_268
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_mux_dr_s51/t01 ),
-        .I2(weights_3_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_30/i_m1_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_269
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_1068 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s40/i_m1_0/t10 ),
-        .I2(weights_3_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_0/set_i_12 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_27
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s22/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/t01_3 ),
-        .I2(curr_c_i_1__121_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m0_1/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_270
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_1068 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s42/i_m1_0/t10 ),
-        .I2(weights_3_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_0/set_i_16 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_271
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s50/t00 ),
-        .I2(curr_c_i_1__742_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_0/set_i_20 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_272
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_7 ),
-        .I2(weights_3_int_dr[4]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_273
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_1067 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(weights_3_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_1/set_i_13 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_274
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_1067 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s42/i_m1_1/t11 ),
-        .I2(weights_3_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_1/set_i_17 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_275
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s50/t01 ),
-        .I2(curr_c_i_1__742_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_1/set_i_21 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_276
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s36/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_6 ),
-        .I2(weights_3_int_dr[4]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m0_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_277
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s33/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_11 ),
-        .I2(weights_3_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_278
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_1068 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s41/i_m1_0/t10 ),
-        .I2(weights_3_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_0/set_i_14 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_279
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s43/t00 ),
-        .I2(weights_3_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_0/set_i_18 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_28
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s30/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s30/t01 ),
-        .I2(weights_3_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m0_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_280
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s35/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_7 ),
-        .I2(weights_3_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_0/set_i_2 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_281
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s51/t00 ),
-        .I2(weights_3_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_0/set_i_22 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_282
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s37/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t00_11 ),
-        .I2(weights_3_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_283
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s33/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_10 ),
-        .I2(weights_3_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_284
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_1067 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s41/i_m1_1/t11 ),
-        .I2(weights_3_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_1/set_i_15 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_285
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s43/t01 ),
-        .I2(weights_3_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_1/set_i_19 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_286
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s51/t01 ),
-        .I2(weights_3_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_1/set_i_23 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_287
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s35/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_6 ),
-        .I2(weights_3_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_288
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_s37/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_33/t01_10 ),
-        .I2(weights_3_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_m1_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_29
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/t00 ),
-        .I2(weights_3_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m1_0/set_i_10 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_290
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(weights_0_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_0/set_i_16 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_291
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(weights_0_int_dr[16]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_0/set_i_20 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_292
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s36/i_m1_0/t10 ),
-        .I1(weights_0_int_dr[4]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_293
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_1280 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(weights_0_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_1/set_i_13 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_294
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_1280 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s42/i_m1_1/t11 ),
-        .I2(weights_0_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_1/set_i_17 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_295
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s50/t01 ),
-        .I2(weights_0_int_dr[16]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_1/set_i_21 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_296
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s36/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_6 ),
-        .I2(weights_0_int_dr[4]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m0_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_297
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s33/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_11 ),
-        .I2(weights_0_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_298
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(weights_0_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_14 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_299
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s43/t00 ),
-        .I2(weights_0_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_18 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_3
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t01 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_20 [1]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s24/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_30
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_mux_dr_s31/t01 ),
-        .I2(weights_3_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_12/i_m1_1/set_i_11 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_300
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s35/i_m1_0/t10 ),
-        .I1(weights_0_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_2 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_301
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/t00 ),
-        .I2(weights_0_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_22 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_302
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s37/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t00_11 ),
-        .I2(weights_0_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_303
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s33/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_10 ),
-        .I2(weights_0_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_304
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_1280 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s41/i_m1_1/t11 ),
-        .I2(weights_0_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_1/set_i_15 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_305
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s43/t01 ),
-        .I2(weights_0_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_1/set_i_19 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_306
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s51/t01 ),
-        .I2(weights_0_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_1/set_i_23 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_307
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s35/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_6 ),
-        .I2(weights_0_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_308
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_s37/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_6/t01_10 ),
-        .I2(weights_0_int_dr[5]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_m1_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_309
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s40/i_m1_0/t10 ),
-        .I2(weights_1_int_dr[8]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_31
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s21/t01_224 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_mux_dr_s20/i_m1_0/t10 ),
-        .I2(curr_c_i_1__136_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_13/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_310
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s42/t00 ),
-        .I2(weights_1_int_dr[8]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m0_0/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_311
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s50/t00 ),
-        .I2(weights_1_int_dr[14]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m0_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_312
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(weights_1_int_dr[8]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_313
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s42/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s42/t01 ),
-        .I2(weights_1_int_dr[8]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m0_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_314
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s50/t01 ),
-        .I2(weights_1_int_dr[14]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m0_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_315
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s41/t00 ),
-        .I2(weights_1_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_316
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s43/t00 ),
-        .I2(weights_1_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m1_0/set_i_2 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_317
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s51/t00 ),
-        .I2(weights_1_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m1_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_318
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s41/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s41/t01 ),
-        .I2(weights_1_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_319
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s43/t01 ),
-        .I2(weights_1_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_320
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_mux_dr_s51/t01 ),
-        .I2(weights_1_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_9/i_m1_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'h8A)) 
-    top_nenet_LUT3_321
-       (.I0(\i_d2b_0/done_int_1 ),
-        .I1(dout_0_2),
-        .I2(top_nenet_net_74),
-        .O(\i_d2b_0/i_ack[2].i_gate_c/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hA2)) 
-    top_nenet_LUT3_322
-       (.I0(\i_d2b_1/done_int_1 ),
-        .I1(top_nenet_net_16),
-        .I2(dout_1_2),
-        .O(\i_d2b_1/i_ack[2].i_gate_c/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hFE)) 
-    top_nenet_LUT3_323
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_16/i_mux_dr_o/t00 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_16/i_mux_dr_o/t10 ),
-        .I2(dout_1_0),
-        .O(\i_d2b_1/orsig_int ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hFE)) 
-    top_nenet_LUT3_324
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_25/i_mux_dr_o/t00 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_25/i_mux_dr_o/t10 ),
-        .I2(dout_2_0),
-        .O(\i_d2b_2/orsig_int ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hFE)) 
-    top_nenet_LUT3_325
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_34/i_mux_dr_o/t00 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_34/i_mux_dr_o/t10 ),
-        .I2(dout_3_0),
-        .O(\i_d2b_3/orsig_int ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_33
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s20/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t00_2 ),
-        .I2(curr_c_i_1__169_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_34
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s30/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s30/t00 ),
-        .I2(weights_1_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m0_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_35
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s22/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/t01_3 ),
-        .I2(curr_c_i_1__169_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m0_1/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_36
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s30/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s30/t01 ),
-        .I2(weights_1_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m0_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_37
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/t00 ),
-        .I2(weights_1_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m1_0/set_i_10 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_38
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_mux_dr_s31/t01 ),
-        .I2(weights_1_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_4/i_m1_1/set_i_11 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_39
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s21/t01_324 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_s20/i_m1_0/t10 ),
-        .I2(curr_c_i_1__184_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_4
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t01 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_20 [0]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s24/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_40
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s20/t01_325 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_mux_dr_s20/i_m1_1/t11 ),
-        .I2(curr_c_i_1__184_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_5/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_41
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_8/t00_2 ),
-        .I1(curr_c_i_1__203_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_42
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/t00 ),
-        .I2(curr_c_i_1__212_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_43
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s22/i_m1_1/t11 ),
-        .I1(curr_c_i_1__203_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_1/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_44
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s30/i_m1_1/t11 ),
-        .I1(curr_c_i_1__212_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m0_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_45
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/t00 ),
-        .I2(weights_2_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_0/set_i_10 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_46
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_mux_dr_s31/t01 ),
-        .I2(weights_2_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_8/i_m1_1/set_i_11 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_47
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s21/t01 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_s20/i_m1_0/t10 ),
-        .I2(curr_c_i_1__115_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_48
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s20/t01 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_mux_dr_s20/i_m1_1/t11 ),
-        .I2(curr_c_i_1__115_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT4_9/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_49
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s40/i_m1_0/t10 ),
-        .I1(weights_0_int_dr[8]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_5
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t00_0 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_7 [1]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_50
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s42/t00 ),
-        .I2(weights_0_int_dr[8]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m0_0/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_51
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s50/t00 ),
-        .I2(weights_0_int_dr[14]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m0_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_52
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_593 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(weights_0_int_dr[8]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_53
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s42/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s42/t01 ),
-        .I2(weights_0_int_dr[8]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m0_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_54
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s50/t01 ),
-        .I2(weights_0_int_dr[14]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m0_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_55
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s41/t00 ),
-        .I2(weights_0_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_56
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s43/t00 ),
-        .I2(weights_0_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m1_0/set_i_2 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_57
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s51/t00 ),
-        .I2(weights_0_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m1_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_58
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s41/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s41/t01 ),
-        .I2(weights_0_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_59
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s43/t01 ),
-        .I2(weights_0_int_dr[9]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m1_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_6
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t00_0 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_7 [0]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m0_1/set_i_1141 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_60
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6/i_mux_dr_s51/t01 ),
-        .I2(weights_0_int_dr[15]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6/i_m1_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_61
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s40/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/t00_3 ),
-        .I2(weights_0_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_62
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/t00_3 ),
-        .I2(weights_0_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_0/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_63
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/t00 ),
-        .I2(weights_0_int_dr[12]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_65
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s42/i_m1_1/t11 ),
-        .I1(weights_0_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_66
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(weights_0_int_dr[12]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m0_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_67
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/t00_3 ),
-        .I2(weights_0_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_68
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s43/t00 ),
-        .I2(weights_0_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m1_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_69
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/t00 ),
-        .I2(weights_0_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m1_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_7
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t01 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_46 [1]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m1_0/set_i_927 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT2 #(
-    .INIT(4'h8)) 
-    top_nenet_LUT3_70
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s41/i_m1_1/t11 ),
-        .I1(weights_0_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_71
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s43/t01 ),
-        .I2(weights_0_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m1_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_72
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_s51/t01 ),
-        .I2(weights_0_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_m1_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_73
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s40/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/t00_3 ),
-        .I2(weights_1_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_74
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/t00_3 ),
-        .I2(weights_1_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m0_0/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_75
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s50/t00 ),
-        .I2(curr_c_i_1__1281_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m0_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_76
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s40/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/t01_2 ),
-        .I2(weights_1_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_77
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s42/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/t01_2 ),
-        .I2(weights_1_int_dr[6]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m0_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_78
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s50/t01 ),
-        .I2(curr_c_i_1__1281_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m0_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_79
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/t00_3 ),
-        .I2(weights_1_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_8
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t01 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_46 [0]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m1_1/set_i_928 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_80
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s43/t00 ),
-        .I2(weights_1_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m1_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_81
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s51/t00 ),
-        .I2(weights_1_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m1_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_82
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s41/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/t01_2 ),
-        .I2(weights_1_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_83
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s43/t01 ),
-        .I2(weights_1_int_dr[7]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m1_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_84
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_s51/t01 ),
-        .I2(weights_1_int_dr[13]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_m1_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_85
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_519 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s40/i_m1_0/t10 ),
-        .I2(weights_1_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_86
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s50/t00 ),
-        .I2(curr_c_i_1__320_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m0_0/set_i_10 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_87
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s42/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s42/t00 ),
-        .I2(weights_1_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m0_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_88
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_518 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s40/i_m1_1/t11 ),
-        .I2(weights_1_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_89
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s50/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s50/t01 ),
-        .I2(curr_c_i_1__320_i_1_n_4),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m0_1/set_i_11 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_9
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t00_0 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_net_20 [1]),
-        .O(\i_cmb_dr_ff/i_mux_dr_s28/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_90
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s42/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s42/t01 ),
-        .I2(weights_1_int_dr[10]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m0_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_91
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s51/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s51/t00 ),
-        .I2(weights_1_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m1_0/set_i_12 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_92
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s41/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s41/t00 ),
-        .I2(weights_1_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m1_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_93
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s43/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s43/t00 ),
-        .I2(weights_1_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m1_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_94
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s51/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s51/t01 ),
-        .I2(weights_1_int_dr[17]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m1_1/set_i_13 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_95
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s41/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s41/t01 ),
-        .I2(weights_1_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m1_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_96
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s43/i_m1_1/t11 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_mux_dr_s43/t01 ),
-        .I2(weights_1_int_dr[11]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_11/i_m1_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_97
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s40/i_m1_0/t10 ),
-        .I2(weights_1_int_dr[8]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_98
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s42/i_m1_0/t10 ),
-        .I2(weights_1_int_dr[8]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m0_0/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hE0)) 
-    top_nenet_LUT3_99
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s50/i_m1_0/t10 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_mux_dr_s50/t00 ),
-        .I2(weights_1_int_dr[14]),
-        .O(\i_cmb_dr_ff/nenet_cmb_LUT6_12/i_m0_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'h9669)) 
-    top_nenet_LUT4
-       (.I0(weights_0[10]),
-        .I1(\dio_o[2]_INST_0_i_10_n_4 ),
-        .I2(top_nenet_net_5),
-        .I3(top_nenet_net_6),
-        .O(top_nenet_net_9));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'h0001)) 
-    top_nenet_LUT4_1
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_0 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_1 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_5 ),
-        .O(top_nenet_net_16));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_10
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t00_794 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t10_793 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_147 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_100
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t00_1195 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s34/t10_1194 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_384 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_101
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s34/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_398 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_102
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t00_687 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s34/t10_686 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_587 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_103
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t00_986 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s34/t10_985 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i_854 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_104
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t01_1199 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s34/t11_1198 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_385 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_105
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s34/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_399 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_106
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t01_691 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s34/t11_690 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_588 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_107
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t01_982 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s34/t11_981 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i_855 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_108
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_1183 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_1184 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t00_1338 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t11_1326 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_1142 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hA8)) 
-    top_nenet_LUT4_109
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t00_1193 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_373 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_11
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t00_774 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t10_773 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_151 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_110
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t00_448 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s35/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_387 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hA8)) 
-    top_nenet_LUT4_111
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t00_685 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_576 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hA8)) 
-    top_nenet_LUT4_112
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t00_984 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_843 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_113
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_970 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_971 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t00_1123 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t11_1113 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i_929 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_114
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t01_1197 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s35/t11_1171 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_374 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hA8)) 
-    top_nenet_LUT4_115
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t01_449 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_388 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_116
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t01_689 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s35/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_577 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_117
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t01_980 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s35/t11_958 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i_844 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_118
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_1187 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_1188 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t00_1338 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s36/t10_1336 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_1146 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_119
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_1187 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_1188 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s35/t11_1333 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t00_1335 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_1158 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_12
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[3].i_gate/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_2 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_120
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t11_1171 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t00_1173 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_376 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_122
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t11 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t00_665 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_579 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_123
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_679 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_680 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t00_824 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s36/t10_825 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_639 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_124
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t11_958 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t00_960 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_846 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_125
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_974 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_975 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t00_1123 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s36/t10_1122 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_933 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_126
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_974 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_975 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s35/t11_1119 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t00_1121 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_945 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_127
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_1187 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_1188 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t01_1331 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s36/t11_1329 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_1151 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_129
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t10 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t01 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_391 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_13
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t00_1094 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t10_1093 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_212 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_131
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_679 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_680 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t01_817 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s36/t11_818 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_644 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_133
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_974 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_975 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s36/t01_1117 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s36/t11_1116 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_938 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_134
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s43/t00_1169 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s43/t10_1168 ),
-        .I2(\i_cmb_dr_ff/lo_0 ),
-        .I3(\i_cmb_dr_ff/lo_3 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_135
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s40/t00_1104 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s40/t10_1103 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_0/set_i_1004 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_136
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s40/t00_1317 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s40/t10_1316 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_0/set_i_1217 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_137
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s40/t00_547 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s40/t10_546 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_0/set_i_461 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_138
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s43/t00_662 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s43/t10_661 ),
-        .I2(\i_cmb_dr_ff/lo_0_71 ),
-        .I3(\i_cmb_dr_ff/lo_3_70 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_0/set_i_47 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_139
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s40/t00_804 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s40/t10_803 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_0/set_i_704 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_14
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t00_1074 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t10_1073 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_216 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hA8)) 
-    top_nenet_LUT4_140
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s43/t11_1165 ),
-        .I1(\i_cmb_dr_ff/lo_0 ),
-        .I2(\i_cmb_dr_ff/lo_3 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_141
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s40/t01_1106 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s40/t11_1105 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_1/set_i_1005 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_142
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s40/t01_1319 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s40/t11_1318 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_1/set_i_1218 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_143
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s40/t01_549 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s40/t11_548 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_1/set_i_462 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hA8)) 
-    top_nenet_LUT4_144
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s43/t11_658 ),
-        .I1(\i_cmb_dr_ff/lo_0_71 ),
-        .I2(\i_cmb_dr_ff/lo_3_70 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_1/set_i_48 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_145
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s40/t01_806 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s40/t11_805 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s50/i_m0_1/set_i_705 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_146
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_1100 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s42/t10_1099 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_0/set_i_1003 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_147
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_1313 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s42/t10_1312 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_0/set_i_1216 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_148
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_543 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s42/t10_542 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_0/set_i_460 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_149
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t00_800 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s42/t10_799 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_0/set_i_703 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_15
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t00_1307 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t10_1306 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_238 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_150
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_1102 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s42/t11_1101 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_33/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_1/set_i_1006 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_151
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_1315 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s42/t11_1314 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_6/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_1/set_i_1219 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_152
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_545 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s42/t11_544 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_15/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_1/set_i_463 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_153
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s42/t01_802 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s42/t11_801 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_24/i_mux_dr_o/t00 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m0_1/set_i_706 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_154
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s43/t00_1169 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s43/t10_1168 ),
-        .I2(\i_cmb_dr_ff/lo_1 ),
-        .I3(\i_cmb_dr_ff/lo_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_155
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s43/t00_662 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s43/t10_661 ),
-        .I2(\i_cmb_dr_ff/lo_1_69 ),
-        .I3(\i_cmb_dr_ff/lo_2_68 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m1_0/set_i_42 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hA8)) 
-    top_nenet_LUT4_156
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s43/t11_1165 ),
-        .I1(\i_cmb_dr_ff/lo_1 ),
-        .I2(\i_cmb_dr_ff/lo_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT3 #(
-    .INIT(8'hA8)) 
-    top_nenet_LUT4_157
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s43/t11_658 ),
-        .I1(\i_cmb_dr_ff/lo_1_69 ),
-        .I2(\i_cmb_dr_ff/lo_2_68 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s51/i_m1_1/set_i_45 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hF0E0)) 
-    top_nenet_LUT4_158
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_8/i_mux_dr_o/t00 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_8/i_mux_dr_o/t10 ),
-        .I2(\i_d2b_0/done_int_0 ),
-        .I3(dout_0_1),
-        .O(\i_d2b_0/i_ack[1].i_gate_c/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hF0E0)) 
-    top_nenet_LUT4_159
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_17/i_mux_dr_o/t00 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_17/i_mux_dr_o/t10 ),
-        .I2(\i_d2b_1/done_int_0 ),
-        .I3(dout_1_1),
-        .O(\i_d2b_1/i_ack[1].i_gate_c/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_16
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t00_1287 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t10_1286 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_242 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hF0E0)) 
-    top_nenet_LUT4_160
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_26/i_mux_dr_o/t00 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_26/i_mux_dr_o/t10 ),
-        .I2(\i_d2b_2/done_int_0 ),
-        .I3(dout_2_1),
-        .O(\i_d2b_2/i_ack[1].i_gate_c/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hF0E0)) 
-    top_nenet_LUT4_161
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT6_35/i_mux_dr_o/t00 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_35/i_mux_dr_o/t10 ),
-        .I2(\i_d2b_3/done_int_0 ),
-        .I3(dout_3_1),
-        .O(\i_d2b_3/i_ack[1].i_gate_c/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_17
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t00_537 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t10_536 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_312 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_18
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t00_525 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t10_524 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_316 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_19
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s30/t00_227 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s30/t10_226 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_382 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hFFFE)) 
-    top_nenet_LUT4_2
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_2 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_4 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_6 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_3/minterm_7 ),
-        .O(dout_1_2));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_20
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s30/t00_301 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s30/t10_300 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_396 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_21
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s31/t01_144 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s31/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_585 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_22
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t00_966 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t10_965 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[3].i_gate/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_6 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_23
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s30/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s30/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_852 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_24
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t01_427 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t11_426 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[3].i_gate/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_25
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t01_919 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t11_918 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[3].i_gate/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_11 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_26
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t01_796 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t11_795 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_148 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_27
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t01_776 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t11_775 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_152 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_28
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t01_1096 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t11_1095 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_213 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_29
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t01_1076 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t11_1075 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_217 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hFFFE)) 
-    top_nenet_LUT4_3
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_2 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_4 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_6 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_7 ),
-        .O(dout_2_2));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_30
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t01_1309 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t11_1308 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_239 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_31
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t01_1289 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t11_1288 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_243 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_32
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[3].i_gate/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_3 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_33
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t01_539 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t11_538 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_313 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_34
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t01_527 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t11_526 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_317 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_35
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s31/t00_229 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s31/t10_228 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_383 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_36
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s31/t00_303 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s31/t10_302 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_397 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_37
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s30/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s30/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_586 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_38
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t01_968 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t11_967 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[3].i_gate/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_7 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_39
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s31/t00_205 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s31/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_0/t10_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t00_2 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_1/set_i_853 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hFFFE)) 
-    top_nenet_LUT4_4
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_3 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_5 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_6 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_7 ),
-        .O(dout_3_2));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_40
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[2].i_gate/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_1 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_41
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[2].i_gate/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_1 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_0 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_42
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t00_790 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t10_789 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_145 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_43
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t00_770 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t10_769 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_149 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_44
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t00_1090 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t10_1089 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_210 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_45
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t00_1070 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t10_1069 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_214 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_46
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t00_1303 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t10_1302 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_236 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_47
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t00_1283 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t10_1282 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_240 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_48
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t00_533 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t10_532 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_310 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_49
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t00_521 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t10_520 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_314 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'h0501)) 
-    top_nenet_LUT4_5
-       (.I0(p_2_in),
-        .I1(p_0_in__2[3]),
-        .I2(top_nenet_net_41),
-        .I3(top_nenet_net_42),
-        .O(dio_o[6]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_50
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s31/t00_229 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s31/t10_228 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_380 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_51
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s31/t00_303 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s31/t10_302 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_394 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_52
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t00_962 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t10_961 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[2].i_gate/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_1 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_53
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s30/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s30/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_583 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_54
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t01_919 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t11_918 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[2].i_gate/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_1 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_8 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_55
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s31/t00_205 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s31/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_0/set_i_850 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_56
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t01_425 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t11_424 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[2].i_gate/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_1 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_57
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[2].i_gate/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_1 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_1 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_58
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t01_792 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t11_791 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_146 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_59
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t01_772 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t11_771 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_11/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_150 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hFFFE)) 
-    top_nenet_LUT4_6
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_3 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_5 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_6 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_7 ),
-        .O(dout_0_2));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_60
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t01_1092 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t11_1091 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_211 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_61
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t01_1072 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t11_1071 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_15/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_215 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_62
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t01_1305 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t11_1304 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_237 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_63
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t01_1285 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t11_1284 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_3/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_241 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_64
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t01_535 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t11_534 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_311 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_65
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t01_523 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t11_522 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT4_7/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_315 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_66
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s30/t00_227 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s30/t10_226 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_1/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_381 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_67
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s30/t00_301 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s30/t10_300 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_10/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_395 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_68
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t01_964 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t11_963 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[2].i_gate/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_1 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_5 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_69
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s31/t01_144 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s31/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_19/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_584 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'h0001)) 
-    top_nenet_LUT4_7
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_0 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_1 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_1/minterm_4 ),
-        .O(top_nenet_net_74));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_70
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s30/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s30/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/i_m1_1/t11_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_28/i_mux_dr_o/t01_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_851 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_71
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t01_921 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t11_920 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[2].i_gate/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_1 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m1_1/set_i_9 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_72
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1346 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_1345 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s20/i_m0_1/set_i_1139 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_73
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1130 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_1129 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s20/i_m1_1/set_i_924 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_74
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s21/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_75
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s21/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_76
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s24/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_77
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_00.i_xor_dr/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s24/i_m1_1/set_i_631 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_78
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1130 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_1129 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_79
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t01_1346 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_00.i_xor_dr/t10_1345 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s25/i_m1_1/set_i_1137 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_8
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s50/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s50/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_1/gen_decode[3].i_gate/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_1/minterm_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_80
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_11.i_xor_dr/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_11.i_xor_dr/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s26/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_81
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t00_832 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t11_833 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s26/i_m0_1/set_i_633 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_82
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_11.i_xor_dr/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s11/i_11.i_xor_dr/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_13/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s26/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_83
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t00_832 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s10/i_11.i_xor_dr/t11_833 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_22/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s26/i_m1_1/set_i_632 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_84
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s12/i_11.i_xor_dr/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s12/i_11.i_xor_dr/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s27/i_m0_1/set_i_1140 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_85
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s13/i_11.i_xor_dr/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s13/i_11.i_xor_dr/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_0/t10_1 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t00_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s27/i_m0_1/set_i_926 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_86
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s12/i_11.i_xor_dr/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s12/i_11.i_xor_dr/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_4/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s27/i_m1_1/set_i_1138 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_87
-       (.I0(\i_cmb_dr_ff/i_mux_gen_dr_s13/i_11.i_xor_dr/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_gen_dr_s13/i_11.i_xor_dr/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/i_m1_1/t11 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT6_31/i_mux_dr_o/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s27/i_m1_1/set_i_925 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_88
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_443 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_444 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s24/t01 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s26/t11 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s30/i_m0_1/set_i_421 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_89
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_443 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_444 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s24/t10 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s26/t01 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_438 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_9
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s51/t01_921 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s51/t11_920 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT2_3/gen_decode[3].i_gate/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT2_3/minterm_0 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_o/i_m0_0/set_i_10 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_90
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_1187 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_1188 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s30/t10_1320 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s34/t00_1327 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m0_0/set_i_1148 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_91
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_974 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_975 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s30/t10_1107 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s34/t00_1114 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m0_0/set_i_935 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_92
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_1183 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_1184 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t10_1339 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t00_1335 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_1154 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_93
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_675 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_676 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s32/t10_823 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t01_814 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_636 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_94
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_970 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_971 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t10_1124 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t00_1121 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_941 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_95
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_1183 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_1184 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s32/t01_1330 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s35/t11_1333 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_1144 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_96
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_1183 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_1184 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t11_1332 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t01_1328 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_1155 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_97
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_675 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_676 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s32/t11_816 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s35/t01_821 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_637 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_98
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_970 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_971 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s32/t01 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s35/t11_1119 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_931 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT4 #(
-    .INIT(16'hEEE0)) 
-    top_nenet_LUT4_99
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_970 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_971 ),
-        .I2(\i_cmb_dr_ff/i_mux_dr_s34/t11_1118 ),
-        .I3(\i_cmb_dr_ff/i_mux_dr_s37/t01_1115 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_942 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT5 #(
-    .INIT(32'h5F93A06C)) 
-    top_nenet_LUT5
-       (.I0(weights_1[6]),
-        .I1(weights_1[3]),
-        .I2(din_1_int_dr[5]),
-        .I3(din_1_int_dr[2]),
-        .I4(top_nenet_net_27),
-        .O(top_nenet_net_30));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT5 #(
-    .INIT(32'h31207564)) 
-    top_nenet_LUT5_1
-       (.I0(p_0_in__2[2]),
-        .I1(p_0_in__2[1]),
-        .I2(done_3_int),
-        .I3(dout_3_2),
-        .I4(top_nenet_net_40),
-        .O(top_nenet_net_42));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT5 #(
-    .INIT(32'h4DDF0496)) 
-    top_nenet_LUT5_2
-       (.I0(\dout_o[6]_INST_0_i_4_n_4 ),
-        .I1(top_nenet_net_65),
-        .I2(top_nenet_net_67),
-        .I3(top_nenet_net_75),
-        .I4(top_nenet_net_76),
-        .O(top_nenet_net_78));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT5 #(
-    .INIT(32'hFE0EF202)) 
-    top_nenet_LUT5_3
-       (.I0(dout_1_reg[2]),
-        .I1(p_0_in__2[2]),
-        .I2(p_0_in__2[1]),
-        .I3(dout_1_2),
-        .I4(dout_0_2),
-        .O(top_nenet_net_80));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT5 #(
-    .INIT(32'h27227727)) 
-    top_nenet_LUT5_4
-       (.I0(p_0_in__2[1]),
-        .I1(\dout_o[6]_INST_0_i_7_n_4 ),
-        .I2(\dout_o[6]_INST_0_i_4_n_4 ),
-        .I3(top_nenet_net_65),
-        .I4(top_nenet_net_67),
-        .O(top_nenet_net_81));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h3FFF333300FF5555)) 
-    top_nenet_LUT6
-       (.I0(start_i),
-        .I1(done_1_int),
-        .I2(done_2_int),
-        .I3(done_3_int),
-        .I4(reg_sel_start_0[0]),
-        .I5(reg_sel_start_0[1]),
-        .O(\dout_o[3]_INST_0_i_1_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hF0F0ECA000008000)) 
-    top_nenet_LUT6_1
-       (.I0(din_i[0]),
-        .I1(din_i[1]),
-        .I2(weights_0[1]),
-        .I3(weights_0[4]),
-        .I4(\dout_o[3]_INST_0_i_1_n_4 ),
-        .I5(\dio_o[2]_INST_0_i_22_n_4 ),
-        .O(\dio_o[2]_INST_0_i_13_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0F0F135FFFFF7FFF)) 
-    top_nenet_LUT6_10
-       (.I0(din_i[0]),
-        .I1(din_i[2]),
-        .I2(weights_0[2]),
-        .I3(weights_0[8]),
-        .I4(\dout_o[3]_INST_0_i_1_n_4 ),
-        .I5(\dio_o[2]_INST_0_i_8_n_4 ),
-        .O(\dio_o[2]_INST_0_i_4_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_100
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_679 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_680 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
-        .O(\i_cmb_dr_ff/gen_lo[1].i_c/set_i_55 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_101
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_974 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_975 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
-        .O(\i_cmb_dr_ff/gen_lo[1].i_c/set_i_79 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_102
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_1183 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_1184 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
-        .O(\i_cmb_dr_ff/gen_lo[2].i_c/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_103
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_443 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_444 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
-        .O(\i_cmb_dr_ff/gen_lo[2].i_c/set_i_27 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_104
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_675 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_676 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
-        .O(\i_cmb_dr_ff/gen_lo[2].i_c/set_i_56 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_105
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_970 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_971 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
-        .O(\i_cmb_dr_ff/gen_lo[2].i_c/set_i_80 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_106
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_1183 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_1184 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
-        .O(\i_cmb_dr_ff/gen_lo[3].i_c/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_107
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_435 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_436 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
-        .O(\i_cmb_dr_ff/gen_lo[3].i_c/set_i_26 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_108
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_675 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_676 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
-        .O(\i_cmb_dr_ff/gen_lo[3].i_c/set_i_54 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_109
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_970 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_971 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
-        .O(\i_cmb_dr_ff/gen_lo[3].i_c/set_i_78 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h7111F77610107070)) 
-    top_nenet_LUT6_11
-       (.I0(\dio_o[2]_INST_0_i_6_n_4 ),
-        .I1(\dio_o[2]_INST_0_i_5_n_4 ),
-        .I2(\dio_o[1]_INST_0_i_7_n_4 ),
-        .I3(top_nenet_net_7),
-        .I4(\dio_o[2]_INST_0_i_4_n_4 ),
-        .I5(top_nenet_net_9),
-        .O(top_nenet_net_12));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_110
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s21/t01_830 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s26/t11_827 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s30/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_111
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s24/t11_829 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s26/t01_828 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s30/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_112
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s20/t01_1343 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t11_1340 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s30/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_113
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s20/t11 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t01_1126 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s30/i_m1_0/set_i_76 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_114
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s25/t11_1342 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t01_1341 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s30/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_115
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s25/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t11_1125 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s30/i_m1_1/set_i_77 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_116
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s20/t01_1343 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t11_1340 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s32/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_117
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s20/t11 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t01_1126 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s32/i_m0_0/set_i_95 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_118
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s25/t11_1342 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t01_1341 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s32/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_119
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s25/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t11_1125 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s32/i_m0_1/set_i_96 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h3001330130313331)) 
-    top_nenet_LUT6_12
-       (.I0(dout_2_reg[0]),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(dout_2_0),
-        .I5(dout_1_1),
-        .O(top_nenet_net_13));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_120
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s21/t01_830 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s26/t11_827 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s32/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_121
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s24/t11_829 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s26/t01_828 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s32/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_122
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s27/t01_1341 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t11_1340 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_123
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s21/t01_830 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s28/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_0/set_i_64 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_124
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s27/t01_1126 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t11_1125 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_0/set_i_94 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_125
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s20/t01_1343 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s25/t11_1342 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_126
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s26/t01_828 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s28/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_1/set_i_65 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_127
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s20/t11 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s25/t01 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m0_1/set_i_97 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_128
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s20/t01_1343 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s29/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_129
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s26/t01_828 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s26/t11_827 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_59 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0000004000550055)) 
-    top_nenet_LUT6_13
-       (.I0(p_2_in),
-        .I1(p_0_in__2[2]),
-        .I2(p_0_in__2[1]),
-        .I3(top_nenet_net_11),
-        .I4(top_nenet_net_12),
-        .I5(top_nenet_net_13),
-        .O(dio_o[0]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_130
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s20/t11 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s29/t00 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_0/set_i_87 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_131
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s27/t01_1341 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s29/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_132
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s21/t01_830 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s24/t11_829 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_1/set_i_60 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_133
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s27/t11_1125 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s29/t01 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s34/i_m1_1/set_i_88 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_134
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s21/t01_830 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s24/t11_829 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_135
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s20/t01_1343 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s25/t11_1342 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_136
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s20/t11 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s25/t01 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s35/i_m1_1/set_i_89 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_137
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s20/t01_1343 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s29/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_138
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s24/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s26/t11_827 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_63 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_139
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s20/t11 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s29/t00 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_0/set_i_93 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hC10770C1E08338E0)) 
-    top_nenet_LUT6_14
-       (.I0(weights_0[9]),
-        .I1(weights_0[10]),
-        .I2(\dio_o[2]_INST_0_i_9_n_4 ),
-        .I3(top_nenet_net_5),
-        .I4(top_nenet_net_6),
-        .I5(top_nenet_net_3),
-        .O(\dio_o[1]_INST_0_i_9_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_140
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s27/t01_1341 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s29/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_141
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s24/t01_831 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s24/t11_829 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_1/set_i_66 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_142
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s27/t11_1125 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s29/t01 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m0_1/set_i_98 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_143
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s25/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t11_1340 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_144
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s21/t01_830 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s28/t10 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_58 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_145
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s25/t10_1128 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t01_1126 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_0/set_i_86 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_146
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s25/t01_1344 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s25/t11_1342 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_147
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s26/t01_828 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s28/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_61 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_148
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s25/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s25/t11_1127 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s36/i_m1_1/set_i_90 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_149
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s25/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t11_1340 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hCCCCFF00F0F0AAAA)) 
-    top_nenet_LUT6_15
-       (.I0(din_i[3]),
-        .I1(dout_0_reg[1]),
-        .I2(dout_1_reg[1]),
-        .I3(dout_3_reg[1]),
-        .I4(reg_sel_din_2[0]),
-        .I5(reg_sel_din_2[1]),
-        .O(\dio_o[1]_INST_0_i_11_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_150
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s25/t10_1128 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t01_1126 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_0/set_i_92 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_151
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s25/t01_1344 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s25/t11_1342 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_152
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s26/t01_828 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s26/t11_827 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_67 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_153
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s25/t01 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s25/t11_1127 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m0_1/set_i_99 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_154
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s24/t00 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s26/t11_827 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_155
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s27/t01_1341 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t11_1340 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_156
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s24/t01_831 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s24/t11_829 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_62 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_157
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s27/t01_1126 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s27/t11_1125 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s37/i_m1_1/set_i_91 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_158
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s30/t00_550 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s34/t10_556 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_159
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s36/t00_564 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t10_563 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m0_0/set_i_23 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h3031333130013301)) 
-    top_nenet_LUT6_16
-       (.I0(dout_2_reg[1]),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(dout_2_1),
-        .I5(top_nenet_net_16),
-        .O(top_nenet_net_17));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_160
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s30/t01_551 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s34/t11_561 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_161
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s36/t01_559 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t11_558 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m0_1/set_i_24 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_162
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s32/t10 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t01_557 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_163
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t00_566 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t10_563 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_0/set_i_20 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_164
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s32/t11 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s35/t01_562 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_165
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t01_560 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t11_558 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s40/i_m1_1/set_i_21 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_166
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t00_566 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t10_563 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_167
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s32/t10 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s36/t00_564 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_0/set_i_36 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_168
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t01_560 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t11_558 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_169
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s32/t11 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s36/t01_559 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m0_1/set_i_37 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h000088F80000FFFF)) 
-    top_nenet_LUT6_17
-       (.I0(\dio_o[1]_INST_0_i_1_n_4 ),
-        .I1(\dio_o[1]_INST_0_i_2_n_4 ),
-        .I2(\dio_o[1]_INST_0_i_4_n_4 ),
-        .I3(\dio_o[1]_INST_0_i_5_n_4 ),
-        .I4(\dio_o[1]_INST_0_i_6_n_4 ),
-        .I5(top_nenet_net_17),
-        .O(dio_o[1]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_170
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t01_562 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s36/t10_565 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_171
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s36/t11 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t01_557 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s41/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_172
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t00_566 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s34/t10_556 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_173
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t01_560 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s34/t11_561 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_174
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s36/t10_565 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t01_557 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_175
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t01_562 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s36/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s42/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_176
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s36/t00_564 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s36/t10_565 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_177
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t01_562 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t10_563 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_0/set_i_22 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_178
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s36/t01_559 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s36/t11 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_179
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s37/t01_557 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t11_558 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m0_1/set_i_25 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h3001303133013331)) 
-    top_nenet_LUT6_18
-       (.I0(dout_2_reg[2]),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(dout_1_2),
-        .I5(dout_2_2),
-        .O(top_nenet_net_21));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_180
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t11_561 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s35/t01_562 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_0/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_181
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s35/t01_562 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t10_563 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_0/set_i_34 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_182
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s34/t10_556 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t01_557 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_1/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_183
-       (.I0(\i_cmb_dr_ff/i_mux_dr_s37/t01_557 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_s37/t11_558 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[3].i_c/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_2 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_6 ),
-        .O(\i_cmb_dr_ff/i_mux_dr_s43/i_m1_1/set_i_35 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hFFFF0000FFFE0000)) 
-    top_nenet_LUT6_184
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_0 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_1 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_3 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_5/minterm_5 ),
-        .I4(\i_d2b_2/done_int_1 ),
-        .I5(dout_2_2),
-        .O(\i_d2b_2/i_ack[2].i_gate_c/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hFFFF0000FFFE0000)) 
-    top_nenet_LUT6_185
-       (.I0(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_0 ),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_1 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_7/minterm_4 ),
-        .I4(\i_d2b_3/done_int_1 ),
-        .I5(dout_3_2),
-        .O(\i_d2b_3/i_ack[2].i_gate_c/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h333300FF0F0F5555)) 
-    top_nenet_LUT6_19
-       (.I0(din_i[4]),
-        .I1(dout_0_reg[2]),
-        .I2(dout_1_reg[2]),
-        .I3(dout_3_reg[2]),
-        .I4(reg_sel_din_2[0]),
-        .I5(reg_sel_din_2[1]),
-        .O(\dio_o[2]_INST_0_i_7_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0F0F935FF0F06CA0)) 
-    top_nenet_LUT6_2
-       (.I0(din_i[0]),
-        .I1(din_i[2]),
-        .I2(weights_0[2]),
-        .I3(weights_0[8]),
-        .I4(\dout_o[3]_INST_0_i_1_n_4 ),
-        .I5(\dio_o[2]_INST_0_i_8_n_4 ),
-        .O(\dio_o[2]_INST_0_i_14_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hA0A8A2AA8088828A)) 
-    top_nenet_LUT6_20
-       (.I0(p_0_in__2[3]),
-        .I1(p_0_in__2[2]),
-        .I2(p_0_in__2[1]),
-        .I3(done_2_int),
-        .I4(dout_2_2),
-        .I5(\dio_o[2]_INST_0_i_7_n_4 ),
-        .O(top_nenet_net_22));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0000000000405555)) 
-    top_nenet_LUT6_21
-       (.I0(p_2_in),
-        .I1(p_0_in__2[2]),
-        .I2(p_0_in__2[1]),
-        .I3(\dio_o[2]_INST_0_i_2_n_4 ),
-        .I4(top_nenet_net_21),
-        .I5(top_nenet_net_22),
-        .O(dio_o[2]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h3F0FFF0F33553355)) 
-    top_nenet_LUT6_22
-       (.I0(start_i),
-        .I1(done_1_int),
-        .I2(done_3_int),
-        .I3(reg_sel_start_2[0]),
-        .I4(done_0_int),
-        .I5(reg_sel_start_2[1]),
-        .O(\dio_o[3]_INST_0_i_1_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0115000005550440)) 
-    top_nenet_LUT6_23
-       (.I0(p_2_in),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(done_2_int),
-        .I5(\dio_o[3]_INST_0_i_1_n_4 ),
-        .O(dio_o[3]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h00FF33330F0F5555)) 
-    top_nenet_LUT6_24
-       (.I0(din_i[3]),
-        .I1(dout_0_reg[2]),
-        .I2(dout_2_reg[2]),
-        .I3(dout_3_reg[2]),
-        .I4(reg_sel_din_1[1]),
-        .I5(reg_sel_din_1[0]),
-        .O(\dout_o[6]_INST_0_i_7_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h3FFF00FF33335555)) 
-    top_nenet_LUT6_25
-       (.I0(start_i),
-        .I1(done_2_int),
-        .I2(done_3_int),
-        .I3(done_0_int),
-        .I4(reg_sel_start_1[1]),
-        .I5(reg_sel_start_1[0]),
-        .O(\dout_o[7]_INST_0_i_1_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h00FF33330F0F5555)) 
-    top_nenet_LUT6_26
-       (.I0(din_i[1]),
-        .I1(dout_0_reg[0]),
-        .I2(dout_2_reg[0]),
-        .I3(dout_3_reg[0]),
-        .I4(reg_sel_din_1[1]),
-        .I5(reg_sel_din_1[0]),
-        .O(\dout_o[4]_INST_0_i_10_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hFF00CCCCF0F0AAAA)) 
-    top_nenet_LUT6_27
-       (.I0(din_i[2]),
-        .I1(dout_0_reg[1]),
-        .I2(dout_2_reg[1]),
-        .I3(dout_3_reg[1]),
-        .I4(reg_sel_din_1[1]),
-        .I5(reg_sel_din_1[0]),
-        .O(\dout_o[5]_INST_0_i_7_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hA0000000E888C000)) 
-    top_nenet_LUT6_28
-       (.I0(weights_1[1]),
-        .I1(weights_1[4]),
-        .I2(weights_1[7]),
-        .I3(din_1_int_dr[5]),
-        .I4(din_1_int_dr[1]),
-        .I5(din_1_int_dr[2]),
-        .O(\dio_o[6]_INST_0_i_12_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hA5550FFF6999C333)) 
-    top_nenet_LUT6_29
-       (.I0(weights_1[2]),
-        .I1(weights_1[5]),
-        .I2(weights_1[8]),
-        .I3(din_1_int_dr[5]),
-        .I4(din_1_int_dr[1]),
-        .I5(din_1_int_dr[2]),
-        .O(\dio_o[6]_INST_0_i_13_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h59AAA655A65559AA)) 
-    top_nenet_LUT6_3
-       (.I0(weights_0[11]),
-        .I1(\dio_o[2]_INST_0_i_15_n_4 ),
-        .I2(\dio_o[2]_INST_0_i_16_n_4 ),
-        .I3(\dio_o[2]_INST_0_i_17_n_4 ),
-        .I4(\dio_o[2]_INST_0_i_18_n_4 ),
-        .I5(\dio_o[2]_INST_0_i_19_n_4 ),
-        .O(\dio_o[2]_INST_0_i_9_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h1155010577FF175F)) 
-    top_nenet_LUT6_30
-       (.I0(weights_1[9]),
-        .I1(weights_1[0]),
-        .I2(weights_1[3]),
-        .I3(din_1_int_dr[1]),
-        .I4(din_1_int_dr[2]),
-        .I5(\dio_o[5]_INST_0_i_11_n_4 ),
-        .O(\dio_o[6]_INST_0_i_8_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0000800000000000)) 
-    top_nenet_LUT6_31
-       (.I0(weights_1[9]),
-        .I1(weights_1[0]),
-        .I2(weights_1[3]),
-        .I3(din_1_int_dr[1]),
-        .I4(din_1_int_dr[2]),
-        .I5(\dio_o[5]_INST_0_i_11_n_4 ),
-        .O(top_nenet_net_105));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hA5550FFF6999C333)) 
-    top_nenet_LUT6_32
-       (.I0(weights_1[1]),
-        .I1(weights_1[4]),
-        .I2(weights_1[7]),
-        .I3(din_1_int_dr[5]),
-        .I4(din_1_int_dr[1]),
-        .I5(din_1_int_dr[2]),
-        .O(\dio_o[6]_INST_0_i_10_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hA995566A566AA995)) 
-    top_nenet_LUT6_33
-       (.I0(weights_1[11]),
-        .I1(\dio_o[6]_INST_0_i_14_n_4 ),
-        .I2(\dio_o[6]_INST_0_i_15_n_4 ),
-        .I3(\dio_o[6]_INST_0_i_16_n_4 ),
-        .I4(\dio_o[6]_INST_0_i_17_n_4 ),
-        .I5(\dio_o[6]_INST_0_i_18_n_4 ),
-        .O(top_nenet_net_107));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0F0F00FF33335555)) 
-    top_nenet_LUT6_34
-       (.I0(din_i[3]),
-        .I1(dout_0_reg[0]),
-        .I2(dout_1_reg[0]),
-        .I3(dout_2_reg[0]),
-        .I4(reg_sel_din_3[1]),
-        .I5(reg_sel_din_3[0]),
-        .O(\dio_o[4]_INST_0_i_4_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h030E0F0E00020C02)) 
-    top_nenet_LUT6_35
-       (.I0(dout_3_reg[0]),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(\dio_o[4]_INST_0_i_4_n_4 ),
-        .I5(dout_3_0),
-        .O(top_nenet_net_31));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h5AF0963CA50F69C3)) 
-    top_nenet_LUT6_36
-       (.I0(weights_1[1]),
-        .I1(weights_1[4]),
-        .I2(weights_1[10]),
-        .I3(din_1_int_dr[1]),
-        .I4(din_1_int_dr[2]),
-        .I5(\dio_o[6]_INST_0_i_14_n_4 ),
-        .O(top_nenet_net_26));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h8015157F7FEAEA80)) 
-    top_nenet_LUT6_37
-       (.I0(weights_1[9]),
-        .I1(weights_1[0]),
-        .I2(din_1_int_dr[1]),
-        .I3(\dio_o[5]_INST_0_i_11_n_4 ),
-        .I4(\dio_o[5]_INST_0_i_10_n_4 ),
-        .I5(top_nenet_net_26),
-        .O(top_nenet_net_28));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hA0000000E888C000)) 
-    top_nenet_LUT6_38
-       (.I0(weights_1[2]),
-        .I1(weights_1[5]),
-        .I2(weights_1[8]),
-        .I3(din_1_int_dr[5]),
-        .I4(din_1_int_dr[1]),
-        .I5(din_1_int_dr[2]),
-        .O(top_nenet_net_29));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h670711017F071701)) 
-    top_nenet_LUT6_39
-       (.I0(\dio_o[6]_INST_0_i_6_n_4 ),
-        .I1(\dio_o[6]_INST_0_i_4_n_4 ),
-        .I2(\dio_o[5]_INST_0_i_6_n_4 ),
-        .I3(top_nenet_net_28),
-        .I4(top_nenet_net_29),
-        .I5(top_nenet_net_30),
-        .O(top_nenet_net_32));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h3F7FF3B3F3B33F7F)) 
-    top_nenet_LUT6_4
-       (.I0(din_i[0]),
-        .I1(weights_0[9]),
-        .I2(weights_0[0]),
-        .I3(\dout_o[3]_INST_0_i_1_n_4 ),
-        .I4(\dio_o[2]_INST_0_i_20_n_4 ),
-        .I5(\dio_o[2]_INST_0_i_21_n_4 ),
-        .O(\dio_o[2]_INST_0_i_10_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h5555100055555400)) 
-    top_nenet_LUT6_40
-       (.I0(p_2_in),
-        .I1(p_0_in__2[1]),
-        .I2(dout_1_1),
-        .I3(\dio_o[4]_INST_0_i_3_n_4 ),
-        .I4(top_nenet_net_31),
-        .I5(top_nenet_net_32),
-        .O(dio_o[4]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h60E698F960E098F8)) 
-    top_nenet_LUT6_41
-       (.I0(\dio_o[6]_INST_0_i_6_n_4 ),
-        .I1(\dio_o[6]_INST_0_i_4_n_4 ),
-        .I2(\dio_o[5]_INST_0_i_6_n_4 ),
-        .I3(top_nenet_net_28),
-        .I4(top_nenet_net_29),
-        .I5(top_nenet_net_30),
-        .O(top_nenet_net_35));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h3031300133313301)) 
-    top_nenet_LUT6_42
-       (.I0(dout_3_reg[1]),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(top_nenet_net_16),
-        .I5(dout_3_1),
-        .O(top_nenet_net_36));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0F0F00FF33335555)) 
-    top_nenet_LUT6_43
-       (.I0(din_i[4]),
-        .I1(dout_0_reg[1]),
-        .I2(dout_1_reg[1]),
-        .I3(dout_2_reg[1]),
-        .I4(reg_sel_din_3[1]),
-        .I5(reg_sel_din_3[0]),
-        .O(top_nenet_net_34));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hCC40CC4CC040C04C)) 
-    top_nenet_LUT6_44
-       (.I0(start_i),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(dout_3_1),
-        .I5(top_nenet_net_34),
-        .O(top_nenet_net_37));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0000000040005555)) 
-    top_nenet_LUT6_45
-       (.I0(p_2_in),
-        .I1(p_0_in__2[2]),
-        .I2(p_0_in__2[1]),
-        .I3(top_nenet_net_35),
-        .I4(top_nenet_net_36),
-        .I5(top_nenet_net_37),
-        .O(dio_o[5]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h3001303133013331)) 
-    top_nenet_LUT6_46
-       (.I0(dout_3_reg[2]),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(dout_1_2),
-        .I5(dout_3_2),
-        .O(top_nenet_net_39));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h7FFF777F00000000)) 
-    top_nenet_LUT6_47
-       (.I0(p_0_in__2[2]),
-        .I1(p_0_in__2[1]),
-        .I2(\dio_o[6]_INST_0_i_6_n_4 ),
-        .I3(\dio_o[6]_INST_0_i_4_n_4 ),
-        .I4(top_nenet_net_29),
-        .I5(top_nenet_net_39),
-        .O(top_nenet_net_41));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0F0F00FF33335555)) 
-    top_nenet_LUT6_48
-       (.I0(din_i[5]),
-        .I1(dout_0_reg[2]),
-        .I2(dout_1_reg[2]),
-        .I3(dout_2_reg[2]),
-        .I4(reg_sel_din_3[1]),
-        .I5(reg_sel_din_3[0]),
-        .O(top_nenet_net_40));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0CFFCCFF1111DDDD)) 
-    top_nenet_LUT6_49
-       (.I0(start_i),
-        .I1(reg_sel_start_3[1]),
-        .I2(done_1_int),
-        .I3(done_2_int),
-        .I4(done_0_int),
-        .I5(reg_sel_start_3[0]),
-        .O(\dio_o[7]_INST_0_i_1_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hFF00EAC000008000)) 
-    top_nenet_LUT6_5
-       (.I0(din_i[0]),
-        .I1(din_i[2]),
-        .I2(weights_0[6]),
-        .I3(weights_0[0]),
-        .I4(\dout_o[3]_INST_0_i_1_n_4 ),
-        .I5(\dio_o[2]_INST_0_i_21_n_4 ),
-        .O(top_nenet_net_5));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0115000005550440)) 
-    top_nenet_LUT6_50
-       (.I0(p_2_in),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(done_3_int),
-        .I5(\dio_o[7]_INST_0_i_1_n_4 ),
-        .O(dio_o[7]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0031333100013301)) 
-    top_nenet_LUT6_51
-       (.I0(dout_0_reg[0]),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(dout_0_0),
-        .I5(top_nenet_net_45),
-        .O(\dout_o[0]_INST_0_i_3_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h00A0000088E800C0)) 
-    top_nenet_LUT6_52
-       (.I0(weights_2[6]),
-        .I1(weights_2[0]),
-        .I2(weights_2[3]),
-        .I3(curr_c_i_1__1248_i_1_n_4),
-        .I4(din_2_int_dr[5]),
-        .I5(top_nenet_net_46),
-        .O(top_nenet_net_108));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h55F5FF5FDD7D77D7)) 
-    top_nenet_LUT6_53
-       (.I0(weights_2[9]),
-        .I1(weights_2[0]),
-        .I2(weights_2[3]),
-        .I3(curr_c_i_1__1248_i_1_n_4),
-        .I4(\dout_o[1]_INST_0_i_7_n_4 ),
-        .I5(top_nenet_net_46),
-        .O(\dout_o[2]_INST_0_i_7_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hF03C00CC5A96AA66)) 
-    top_nenet_LUT6_54
-       (.I0(weights_2[1]),
-        .I1(weights_2[4]),
-        .I2(weights_2[7]),
-        .I3(curr_c_i_1__1248_i_1_n_4),
-        .I4(din_2_int_dr[5]),
-        .I5(top_nenet_net_46),
-        .O(top_nenet_net_110));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hA995566A566AA995)) 
-    top_nenet_LUT6_55
-       (.I0(weights_2[11]),
-        .I1(\dout_o[2]_INST_0_i_13_n_4 ),
-        .I2(\dout_o[2]_INST_0_i_14_n_4 ),
-        .I3(\dout_o[2]_INST_0_i_15_n_4 ),
-        .I4(\dout_o[2]_INST_0_i_16_n_4 ),
-        .I5(\dout_o[2]_INST_0_i_17_n_4 ),
-        .O(top_nenet_net_111));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0FC3FF33A5695599)) 
-    top_nenet_LUT6_56
-       (.I0(weights_2[2]),
-        .I1(weights_2[5]),
-        .I2(weights_2[8]),
-        .I3(curr_c_i_1__1248_i_1_n_4),
-        .I4(din_2_int_dr[5]),
-        .I5(top_nenet_net_46),
-        .O(\dout_o[2]_INST_0_i_11_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h00C00000A0E80088)) 
-    top_nenet_LUT6_57
-       (.I0(weights_2[1]),
-        .I1(weights_2[4]),
-        .I2(weights_2[7]),
-        .I3(curr_c_i_1__1248_i_1_n_4),
-        .I4(din_2_int_dr[5]),
-        .I5(top_nenet_net_46),
-        .O(\dout_o[2]_INST_0_i_12_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0FC3F03CA5695A96)) 
-    top_nenet_LUT6_58
-       (.I0(weights_2[1]),
-        .I1(weights_2[4]),
-        .I2(weights_2[10]),
-        .I3(curr_c_i_1__1248_i_1_n_4),
-        .I4(\dout_o[2]_INST_0_i_13_n_4 ),
-        .I5(top_nenet_net_46),
-        .O(top_nenet_net_47));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hFA7EA0E805815F17)) 
-    top_nenet_LUT6_59
-       (.I0(weights_2[9]),
-        .I1(weights_2[0]),
-        .I2(\dout_o[1]_INST_0_i_7_n_4 ),
-        .I3(top_nenet_net_46),
-        .I4(\dout_o[1]_INST_0_i_9_n_4 ),
-        .I5(top_nenet_net_47),
-        .O(top_nenet_net_48));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hF0F06CA00F0F935F)) 
-    top_nenet_LUT6_6
-       (.I0(din_i[0]),
-        .I1(din_i[1]),
-        .I2(weights_0[1]),
-        .I3(weights_0[4]),
-        .I4(\dout_o[3]_INST_0_i_1_n_4 ),
-        .I5(\dio_o[2]_INST_0_i_22_n_4 ),
-        .O(top_nenet_net_6));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h00C00000A0E80088)) 
-    top_nenet_LUT6_60
-       (.I0(weights_2[2]),
-        .I1(weights_2[5]),
-        .I2(weights_2[8]),
-        .I3(curr_c_i_1__1248_i_1_n_4),
-        .I4(din_2_int_dr[5]),
-        .I5(top_nenet_net_46),
-        .O(top_nenet_net_49));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h55A5AA5A99696696)) 
-    top_nenet_LUT6_61
-       (.I0(weights_2[9]),
-        .I1(weights_2[0]),
-        .I2(weights_2[3]),
-        .I3(curr_c_i_1__1248_i_1_n_4),
-        .I4(\dout_o[1]_INST_0_i_7_n_4 ),
-        .I5(top_nenet_net_46),
-        .O(top_nenet_net_50));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h7C54C040FD54D440)) 
-    top_nenet_LUT6_62
-       (.I0(\dout_o[1]_INST_0_i_4_n_4 ),
-        .I1(\dout_o[2]_INST_0_i_6_n_4 ),
-        .I2(\dout_o[2]_INST_0_i_4_n_4 ),
-        .I3(top_nenet_net_48),
-        .I4(top_nenet_net_49),
-        .I5(top_nenet_net_50),
-        .O(top_nenet_net_51));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h00003BB300003BBF)) 
-    top_nenet_LUT6_63
-       (.I0(din_i[0]),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(\dout_o[0]_INST_0_i_2_n_4 ),
-        .I5(top_nenet_net_51),
-        .O(dout_o[0]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0001003133013331)) 
-    top_nenet_LUT6_64
-       (.I0(dout_0_reg[1]),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(dout_0_0),
-        .I5(dout_0_1),
-        .O(\dout_o[1]_INST_0_i_6_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h283E83EB282A83AB)) 
-    top_nenet_LUT6_65
-       (.I0(\dout_o[1]_INST_0_i_4_n_4 ),
-        .I1(\dout_o[2]_INST_0_i_6_n_4 ),
-        .I2(\dout_o[2]_INST_0_i_4_n_4 ),
-        .I3(top_nenet_net_48),
-        .I4(top_nenet_net_49),
-        .I5(top_nenet_net_50),
-        .O(top_nenet_net_53));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h00003BBF00003BB3)) 
-    top_nenet_LUT6_66
-       (.I0(din_i[1]),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(\dout_o[1]_INST_0_i_2_n_4 ),
-        .I5(top_nenet_net_53),
-        .O(dout_o[1]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h2020202320232323)) 
-    top_nenet_LUT6_67
-       (.I0(din_i[2]),
-        .I1(p_0_in__2[2]),
-        .I2(p_0_in__2[1]),
-        .I3(\dout_o[2]_INST_0_i_6_n_4 ),
-        .I4(\dout_o[2]_INST_0_i_4_n_4 ),
-        .I5(top_nenet_net_49),
-        .O(top_nenet_net_55));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h00000355FFFF0355)) 
-    top_nenet_LUT6_68
-       (.I0(dout_0_reg[2]),
-        .I1(\i_cmb_dr_ff/nenet_cmb_LUT6_8/i_mux_dr_o/t00 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT6_8/i_mux_dr_o/t10 ),
-        .I3(p_0_in__2[2]),
-        .I4(p_0_in__2[1]),
-        .I5(dout_0_2),
-        .O(top_nenet_net_56));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h4444004055551151)) 
-    top_nenet_LUT6_69
-       (.I0(p_2_in),
-        .I1(p_0_in__2[3]),
-        .I2(done_0_int),
-        .I3(\dout_o[2]_INST_0_i_3_n_4 ),
-        .I4(top_nenet_net_55),
-        .I5(top_nenet_net_56),
-        .O(dout_o[2]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hCCCCFF00F0F0AAAA)) 
-    top_nenet_LUT6_7
-       (.I0(din_i[2]),
-        .I1(dout_0_reg[0]),
-        .I2(dout_1_reg[0]),
-        .I3(dout_3_reg[0]),
-        .I4(reg_sel_din_2[0]),
-        .I5(reg_sel_din_2[1]),
-        .O(\dio_o[0]_INST_0_i_5_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h1111000015510440)) 
-    top_nenet_LUT6_70
-       (.I0(p_2_in),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(done_0_int),
-        .I5(\dout_o[3]_INST_0_i_1_n_4 ),
-        .O(dout_o[3]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h995533FF69A5C30F)) 
-    top_nenet_LUT6_71
-       (.I0(weights_3[2]),
-        .I1(weights_3[5]),
-        .I2(weights_3[8]),
-        .I3(din_3_int_dr[3]),
-        .I4(din_3_int_dr[1]),
-        .I5(top_nenet_net_57),
-        .O(\dout_o[6]_INST_0_i_8_n_4 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h88000000E8A0C000)) 
-    top_nenet_LUT6_72
-       (.I0(weights_3[1]),
-        .I1(weights_3[4]),
-        .I2(weights_3[7]),
-        .I3(din_3_int_dr[3]),
-        .I4(din_3_int_dr[1]),
-        .I5(top_nenet_net_57),
-        .O(top_nenet_net_69));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h599AA665A665599A)) 
-    top_nenet_LUT6_73
-       (.I0(weights_3[11]),
-        .I1(\dout_o[6]_INST_0_i_14_n_4 ),
-        .I2(\dout_o[6]_INST_0_i_15_n_4 ),
-        .I3(\dout_o[6]_INST_0_i_16_n_4 ),
-        .I4(\dout_o[6]_INST_0_i_17_n_4 ),
-        .I5(\dout_o[6]_INST_0_i_18_n_4 ),
-        .O(top_nenet_net_58));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hA0000000E888C000)) 
-    top_nenet_LUT6_74
-       (.I0(weights_3[0]),
-        .I1(weights_3[6]),
-        .I2(weights_3[3]),
-        .I3(din_3_int_dr[3]),
-        .I4(din_3_int_dr[1]),
-        .I5(top_nenet_net_57),
-        .O(top_nenet_net_59));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h66AACC00965A3CF0)) 
-    top_nenet_LUT6_75
-       (.I0(weights_3[1]),
-        .I1(weights_3[4]),
-        .I2(weights_3[7]),
-        .I3(din_3_int_dr[3]),
-        .I4(din_3_int_dr[1]),
-        .I5(top_nenet_net_57),
-        .O(top_nenet_net_60));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h5AAAF00096663CCC)) 
-    top_nenet_LUT6_76
-       (.I0(weights_3[0]),
-        .I1(weights_3[6]),
-        .I2(weights_3[3]),
-        .I3(din_3_int_dr[3]),
-        .I4(din_3_int_dr[1]),
-        .I5(top_nenet_net_57),
-        .O(top_nenet_net_61));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h871E1E780F3C3CF0)) 
-    top_nenet_LUT6_77
-       (.I0(weights_3[9]),
-        .I1(weights_3[10]),
-        .I2(top_nenet_net_58),
-        .I3(top_nenet_net_59),
-        .I4(top_nenet_net_60),
-        .I5(top_nenet_net_61),
-        .O(top_nenet_net_63));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hA50F5AF069C3963C)) 
-    top_nenet_LUT6_78
-       (.I0(weights_3[0]),
-        .I1(weights_3[6]),
-        .I2(weights_3[9]),
-        .I3(din_3_int_dr[1]),
-        .I4(\dout_o[4]_INST_0_i_11_n_4 ),
-        .I5(top_nenet_net_57),
-        .O(top_nenet_net_64));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h8F0E0E080F0C0C00)) 
-    top_nenet_LUT6_79
-       (.I0(weights_3[9]),
-        .I1(weights_3[10]),
-        .I2(top_nenet_net_58),
-        .I3(top_nenet_net_59),
-        .I4(top_nenet_net_60),
-        .I5(top_nenet_net_61),
-        .O(top_nenet_net_65));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hC040C04CCC40CC4C)) 
-    top_nenet_LUT6_8
-       (.I0(din_i[4]),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(dout_2_0),
-        .I5(\dio_o[0]_INST_0_i_5_n_4 ),
-        .O(top_nenet_net_11));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h5AF0A50F963C69C3)) 
-    top_nenet_LUT6_80
-       (.I0(weights_3[1]),
-        .I1(weights_3[7]),
-        .I2(weights_3[10]),
-        .I3(din_3_int_dr[1]),
-        .I4(\dout_o[6]_INST_0_i_16_n_4 ),
-        .I5(top_nenet_net_57),
-        .O(top_nenet_net_62));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h7FECEC808013137F)) 
-    top_nenet_LUT6_81
-       (.I0(weights_3[0]),
-        .I1(weights_3[9]),
-        .I2(din_3_int_dr[1]),
-        .I3(\dout_o[4]_INST_0_i_11_n_4 ),
-        .I4(\dout_o[4]_INST_0_i_15_n_4 ),
-        .I5(top_nenet_net_62),
-        .O(top_nenet_net_66));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h88000000E8A0C000)) 
-    top_nenet_LUT6_82
-       (.I0(weights_3[2]),
-        .I1(weights_3[5]),
-        .I2(weights_3[8]),
-        .I3(din_3_int_dr[3]),
-        .I4(din_3_int_dr[1]),
-        .I5(top_nenet_net_57),
-        .O(top_nenet_net_67));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hAAFFAEFF00AA08AE)) 
-    top_nenet_LUT6_83
-       (.I0(\dout_o[6]_INST_0_i_4_n_4 ),
-        .I1(top_nenet_net_63),
-        .I2(top_nenet_net_64),
-        .I3(top_nenet_net_65),
-        .I4(top_nenet_net_66),
-        .I5(top_nenet_net_67),
-        .O(top_nenet_net_71));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0001003133013331)) 
-    top_nenet_LUT6_84
-       (.I0(dout_1_reg[0]),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(dout_0_1),
-        .I5(dout_1_0),
-        .O(top_nenet_net_72));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h055F8117A005E881)) 
-    top_nenet_LUT6_85
-       (.I0(weights_3[11]),
-        .I1(weights_3[8]),
-        .I2(\dout_o[4]_INST_0_i_12_n_4 ),
-        .I3(\dout_o[4]_INST_0_i_13_n_4 ),
-        .I4(top_nenet_net_57),
-        .I5(top_nenet_net_69),
-        .O(top_nenet_net_70));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h4444444455454555)) 
-    top_nenet_LUT6_86
-       (.I0(p_0_in__2[1]),
-        .I1(top_nenet_net_63),
-        .I2(top_nenet_net_64),
-        .I3(top_nenet_net_65),
-        .I4(top_nenet_net_70),
-        .I5(top_nenet_net_66),
-        .O(top_nenet_net_73));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0000444500004545)) 
-    top_nenet_LUT6_87
-       (.I0(p_2_in),
-        .I1(\dout_o[4]_INST_0_i_1_n_4 ),
-        .I2(\dout_o[4]_INST_0_i_4_n_4 ),
-        .I3(top_nenet_net_71),
-        .I4(top_nenet_net_72),
-        .I5(top_nenet_net_73),
-        .O(dout_o[4]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0031333100013301)) 
-    top_nenet_LUT6_88
-       (.I0(dout_1_reg[1]),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(dout_1_1),
-        .I5(top_nenet_net_74),
-        .O(top_nenet_net_77));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h830E0E38071C1C70)) 
-    top_nenet_LUT6_89
-       (.I0(weights_3[9]),
-        .I1(weights_3[10]),
-        .I2(top_nenet_net_58),
-        .I3(top_nenet_net_59),
-        .I4(top_nenet_net_60),
-        .I5(top_nenet_net_61),
-        .O(top_nenet_net_75));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hFF006AC000FF953F)) 
-    top_nenet_LUT6_9
-       (.I0(din_i[0]),
-        .I1(din_i[2]),
-        .I2(weights_0[6]),
-        .I3(weights_0[0]),
-        .I4(\dout_o[3]_INST_0_i_1_n_4 ),
-        .I5(\dio_o[2]_INST_0_i_21_n_4 ),
-        .O(top_nenet_net_3));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h60818106C003030C)) 
-    top_nenet_LUT6_90
-       (.I0(weights_3[9]),
-        .I1(weights_3[10]),
-        .I2(top_nenet_net_58),
-        .I3(top_nenet_net_59),
-        .I4(top_nenet_net_60),
-        .I5(top_nenet_net_61),
-        .O(top_nenet_net_76));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h0000505500005054)) 
-    top_nenet_LUT6_91
-       (.I0(p_2_in),
-        .I1(p_0_in__2[1]),
-        .I2(\dout_o[5]_INST_0_i_1_n_4 ),
-        .I3(\dout_o[5]_INST_0_i_3_n_4 ),
-        .I4(top_nenet_net_77),
-        .I5(top_nenet_net_78),
-        .O(dout_o[5]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h5515440451114000)) 
-    top_nenet_LUT6_92
-       (.I0(p_2_in),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(\dout_o[6]_INST_0_i_3_n_4 ),
-        .I4(top_nenet_net_80),
-        .I5(top_nenet_net_81),
-        .O(dout_o[6]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'h1111000015510440)) 
-    top_nenet_LUT6_93
-       (.I0(p_2_in),
-        .I1(p_0_in__2[3]),
-        .I2(p_0_in__2[2]),
-        .I3(p_0_in__2[1]),
-        .I4(done_1_int),
-        .I5(\dout_o[7]_INST_0_i_1_n_4 ),
-        .O(dout_o[7]));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_94
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_1187 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_1188 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[2].i_c/minterm_2 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_3 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_7 ),
-        .O(\i_cmb_dr_ff/gen_lo[0].i_c/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_95
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_443 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_444 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/gen_lo[0].i_c/set_i_29 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_96
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_679 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_680 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_4/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_4/minterm_6 ),
-        .O(\i_cmb_dr_ff/gen_lo[0].i_c/set_i_57 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_97
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_974 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_975 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_6/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_6/minterm_7 ),
-        .O(\i_cmb_dr_ff/gen_lo[0].i_c/set_i_81 ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_98
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t00_1187 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t10_1188 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3/gen_minterm[5].i_c/minterm_5 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_0 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_4 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3/minterm_6 ),
-        .O(\i_cmb_dr_ff/gen_lo[1].i_c/set_i ));
-  (* OPT_MODIFIED = "RESYNTH_AREA" *) 
-  LUT6 #(
-    .INIT(64'hEEEEEEEEEEEEEEE0)) 
-    top_nenet_LUT6_99
-       (.I0(\i_cmb_dr_ff/i_mux_dr_o/t01_435 ),
-        .I1(\i_cmb_dr_ff/i_mux_dr_o/t11_436 ),
-        .I2(\i_cmb_dr_ff/nenet_cmb_LUT3_2/gen_minterm[4].i_c/minterm_4 ),
-        .I3(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_1 ),
-        .I4(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_5 ),
-        .I5(\i_cmb_dr_ff/nenet_cmb_LUT3_2/minterm_7 ),
-        .O(\i_cmb_dr_ff/gen_lo[1].i_c/set_i_28 ));
   FDCE \weights_0_shift_reg[0] 
        (.C(clk_i),
         .CE(\<const1> ),

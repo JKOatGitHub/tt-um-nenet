@@ -19,7 +19,7 @@ module tt_um_nenet (
   wire start_i;
   wire clr_n_i;
   
-  wire [6:0]din_i;
+  wire [5:0]din_i;
 
   wire [7:0]dout_o;
   wire [7:0]dio_o;
