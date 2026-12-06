@@ -22,14 +22,13 @@ module tt_um_nenet (
   wire [3:0]din_i;
   wire sdin_i;
 
-  wire dtb_o;
-  wire done_o;
-  wire [5:0]dout_o;
+  wire [7:0]dout_o;
+  wire [7:0]dio_o;
 
   assign start_i  = ui_in[7];
   assign clr_n_i  = ui_in[6];
   assign dren_i   = ui_in[5];
-  assign sdin_i   = ui_in[4]; //used during shifting
+  assign dren_i   = ui_in[4];  // odstranit
   assign din_i    = ui_in[3:0];
 
   top_nenet i_design
@@ -41,16 +40,15 @@ module tt_um_nenet (
     .start_i(start_i),
     .din_i(din_i),
     .dout_o(dout_o),
-    .done_o(done_o),
-    .dtb_o(dtb_o)
+    .dio_o(dio_o)
    );
 
-  assign uo_out = {dtb_o, done_o, dout_o};
+  assign uo_out = dout_o;
 
   // All output pins must be assigned. If not used, assign to 0.
   //assign uo_out  = ui_in + uio_in;  // Example: ou_out is the sum of ui_in and uio_in
-  assign uio_out = 0;
-  assign uio_oe  = 0;
+  assign uio_out = dio_o;
+  assign uio_oe  = 8'b11111111;
 
   // List all unused inputs to prevent warnings
   wire _unused = &{ena, uio_in};
