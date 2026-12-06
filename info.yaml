@@ -26,11 +26,6 @@ project:
     - "LUT4.v"
     - "LUT5.v"
     - "LUT6.v"
-    - "MUXF7.v"
-    - "MUXF8.v"
-    - "CARRY4.v"
-    - "VCC.v"
-    - "GND.v"
     - "top_nenet.v"
     - "tt_um_nenet.v"
 
