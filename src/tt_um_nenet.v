@@ -17,10 +17,10 @@ module tt_um_nenet (
 );
 
   wire start_i;
-  wire dren_i;
   wire clr_n_i;
+  wire dren_i;
+ 
   wire [3:0]din_i;
-  wire sdin_i;
 
   wire [7:0]dout_o;
   wire [7:0]dio_o;
@@ -28,13 +28,11 @@ module tt_um_nenet (
   assign start_i  = ui_in[7];
   assign clr_n_i  = ui_in[6];
   assign dren_i   = ui_in[5];
-  assign dren_i   = ui_in[4];  // odstranit
   assign din_i    = ui_in[3:0];
 
   top_nenet i_design
    (.arst_n_i(rst_n),
     .clk_i(clk),
-    .sdin_i(sdin_i),
     .dren_i(dren_i),
     .clr_n_i(clr_n_i),
     .start_i(start_i),
@@ -51,6 +49,6 @@ module tt_um_nenet (
   assign uio_oe  = 8'b11111111;
 
   // List all unused inputs to prevent warnings
-  wire _unused = &{ena, uio_in};
+  wire _unused = &{ena, ui_in[4], uio_in};
 
 endmodule

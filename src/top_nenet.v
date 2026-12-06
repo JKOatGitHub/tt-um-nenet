@@ -1,7 +1,6 @@
 module top_nenet
    (arst_n_i,
     clk_i,
-    sdin_i,
     dren_i,
     clr_n_i,
     start_i,
@@ -10,7 +9,6 @@ module top_nenet
     dio_o);
   input arst_n_i;
   input clk_i;
-  input sdin_i;
   input dren_i;
   input clr_n_i;
   input start_i;
